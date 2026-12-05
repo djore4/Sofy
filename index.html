@@ -333,6 +333,28 @@
         .mcard .f svg{width:100%; height:100%;}
         .mcard.matched .f{box-shadow:0 0 0 4px var(--good), 0 6px 14px rgba(30,50,90,.14);}
 
+        /* ---------- Som e voz ---------- */
+        .panel.scroll{max-height:calc(100vh - 40px); overflow-y:auto; touch-action:pan-y; text-align:left;}
+        .panel.scroll h2,.panel.scroll > p{text-align:center;}
+        .panel h3{margin:18px 0 8px; font-size:1.1rem;}
+        .seg{display:grid; grid-template-columns:repeat(3,1fr); gap:6px; background:#F1F4F9; border-radius:16px; padding:5px;}
+        .seg button{border:none; background:none; border-radius:12px; padding:10px 4px; font-weight:800; font-size:.95rem; cursor:pointer;}
+        .seg button.on{background:#fff; box-shadow:0 3px 10px rgba(30,50,90,.12); color:#5a4bc9;}
+        .sw-row{display:flex; align-items:center; justify-content:space-between; background:#F1F4F9; border-radius:16px; padding:10px 14px; font-weight:800;}
+        .voices{display:flex; flex-direction:column; gap:8px;}
+        .vrow{display:flex; align-items:center; gap:10px; width:100%; border:2px solid #E6EAF0; background:#fff; border-radius:16px; padding:10px 12px;
+            cursor:pointer; text-align:left; font-size:1rem;}
+        .vrow.on{border-color:#7B6CF6; background:#F4F2FF;}
+        .vrow .vn{flex:1; min-width:0; font-weight:800; overflow:hidden; text-overflow:ellipsis;}
+        .vrow .vn small{display:block; font-weight:600; color:var(--muted); font-size:.82rem;}
+        .tag{font-size:.75rem; font-weight:800; border-radius:999px; padding:2px 8px; white-space:nowrap;}
+        .tag.pt{background:#DDF8F5; color:#028f86;} .tag.br{background:#FFF3D1; color:#a87300;} .tag.q{background:#ECE8FF; color:#5a4bc9;}
+        .vrow .play{font-size:1.2rem;}
+        .tip{background:#FFF8E6; border-radius:16px; padding:12px 14px; margin-top:14px; font-size:.92rem; line-height:1.4;}
+        .tip summary{font-weight:800; cursor:pointer;}
+        .tip ol{margin:8px 0 0; padding-left:20px;}
+        .panel .done-row{display:flex; justify-content:center; margin-top:18px;}
+
         /* ---------- Celebração ---------- */
         #cheer{position:fixed; inset:0; z-index:80; display:none; align-items:center; justify-content:center; pointer-events:none;}
         #cheer.show{display:flex;}
@@ -473,6 +495,35 @@
     </div>
     <div class="body"><div class="mem-info" id="mem-info"></div><div class="mem-grid" id="mem-grid"></div></div>
 </section>
+
+<!-- painel: som e voz (para os pais) -->
+<div class="sheet" id="voice-sheet">
+    <div class="panel scroll">
+        <h2>Som e voz</h2>
+        <p>Para os pais: escolham a voz mais calma deste dispositivo.</p>
+        <div class="sw-row"><span>Som</span><button class="btn ghost" id="mute-toggle" style="background:#fff">Ligado</button></div>
+        <h3>Ritmo da voz</h3>
+        <div class="seg" id="speed-seg">
+            <button data-speed="muito">Muito calmo</button><button data-speed="calma">Calmo</button><button data-speed="normal">Normal</button>
+        </div>
+        <h3>Voz</h3>
+        <div class="voices" id="voice-list"></div>
+        <details class="tip" id="voice-tip">
+            <summary>Como ter uma voz de Portugal mais natural</summary>
+            <b>iPhone / iPad</b>
+            <ol><li>Definições → Acessibilidade → Conteúdo falado → Vozes.</li>
+                <li>Português (Portugal) → descarregar <b>Joana (Melhorada)</b> ou <b>(Premium)</b>.</li>
+                <li>Voltar aqui e escolher essa voz.</li></ol>
+            <b style="display:block;margin-top:8px">Android</b>
+            <ol><li>Definições → Sistema → Idiomas → Saída de texto para voz.</li>
+                <li>Motor <b>Google</b> → ⚙️ → Instalar dados de voz → <b>Português (Portugal)</b>.</li>
+                <li>Escolher a voz que soar mais calma e definir Português (Portugal) como idioma.</li></ol>
+            <b style="display:block;margin-top:8px">Computador</b>
+            <ol><li>No Microsoft Edge aparecem vozes naturais de Portugal (<b>Raquel</b>, <b>Duarte</b>).</li></ol>
+        </details>
+        <div class="done-row"><button class="btn primary" id="voice-done">Feito</button></div>
+    </div>
+</div>
 
 <!-- painel: escolher nível do labirinto -->
 <div class="sheet" id="maze-levels">
@@ -1667,39 +1718,58 @@ let voices = [];
 function loadVoices(){ voices = synth ? synth.getVoices() : []; }
 loadVoices();
 if (synth && synth.onvoiceschanged !== undefined) synth.onvoiceschanged = loadVoices;
-/* escolhe a MELHOR voz disponível: pt-PT (evita pt-BR) e prefere vozes
-   de rede/premium (Google/Siri/enhanced), que soam bem menos robóticas */
+/* ---- preferências de voz (escolhidas pelos pais no painel "Som e voz") ---- */
+/* as frases já têm ritmos próprios (0.7–0.9); isto só afina. Abaixo de ~0.68 a voz
+   sintética arrasta as sílabas e soa MAIS robótica, por isso há um mínimo. */
+const SPEEDS={muito:0.88, calma:0.96, normal:1.08};
+const voicePref={ uri: localStorage.getItem('ab.voice')||'', speed: localStorage.getItem('ab.speed')||'calma' };
+const isPT=v=>{ const l=v.lang.toLowerCase().replace('_','-'); return l==='pt-pt'||/portugal/i.test(v.name); };
+const isBR=v=>{ const l=v.lang.toLowerCase().replace('_','-'); return l==='pt-br'||/brasil|brazil/i.test(v.name); };
+/* qualidade estimada: vozes "naturais"/neurais e melhoradas soam muito menos mecânicas */
+function voiceQuality(v){
+  const n=v.name.toLowerCase(); let s=0;
+  if(/(natural|neural|online|wavenet|studio)/.test(n)) s+=60;        /* ex.: Microsoft Raquel Online (Natural) */
+  if(/(premium|enhanced|melhorada|aprimorada)/.test(n)) s+=45;       /* ex.: Joana (Melhorada) no iPhone */
+  if(/(google|siri)/.test(n)) s+=20;
+  /* preferência: voz feminina (pedido do produto); masculinas ficam disponíveis no painel */
+  if(/(raquel|fernanda|joana|catarina|inês|ines|helena|female|feminina)/.test(n)) s+=25;
+  if(/(duarte|cristiano|male|masculina)/.test(n) && !/female/.test(n)) s-=15;
+  if(/(compact|espeak|e-speak|pico)/.test(n)) s-=60;                 /* vozes antigas, as mais robóticas */
+  if(v.localService===false) s+=8;
+  return s;
+}
+/* escolhe a MELHOR voz: a dos pais (se existir), senão pt-PT de melhor qualidade (evita pt-BR) */
 function pickVoice(lang){
   const want = lang.startsWith('pt') ? 'pt' : 'en';
   const cand = voices.filter(v=>v.lang.toLowerCase().startsWith(want));
   if(!cand.length) return null;
+  if(want==='pt' && voicePref.uri){ const mine=cand.find(v=>v.voiceURI===voicePref.uri); if(mine) return mine; }
   const score = v=>{
-    const n=v.name.toLowerCase(), l=v.lang.toLowerCase(); let s=0;
-    if(want==='pt'){
-      if(l==='pt-pt'||l==='pt_pt'||/portugal/i.test(v.name)) s+=100;
-      if(l.includes('pt-br')||l.includes('pt_br')||/brasil|brazil/i.test(v.name)) s-=60;
-    } else if(l.includes('en-gb')) s+=40;
-    if(/(google|natural|neural|enhanced|premium|siri|wavenet)/i.test(n)) s+=30;
-    if(/(joana|catarina|luciana|inês|ines|madalena|duarte|fernanda|raquel|helena)/i.test(n)) s+=12;
-    if(v.localService===false) s+=8;
+    let s=voiceQuality(v);
+    if(want==='pt'){ if(isPT(v)) s+=100; if(isBR(v)) s-=60; }
+    else if(v.lang.toLowerCase().includes('en-gb')) s+=40;
     return s;
   };
   return cand.slice().sort((a,b)=>score(b)-score(a))[0];
 }
+/* texto mais calmo: sem pontos de exclamação (o motor de voz "grita" menos)
+   e com pausa natural depois de vírgulas e pontos */
+function calmText(t){ return String(t).replace(/!/g,'.').replace(/\s+/g,' ').trim(); }
 /* A fala NÃO se auto-cancela: só paramos quando é mesmo para interromper
    (botão, mudança de ecrã, nova escolha). As rondas encadeiam-se por callback,
    por isso nenhuma frase é cortada a meio. */
 /* cada interrupção invalida as sequências em curso (não continuam depois de canceladas) */
 let speechGen=0;
 function stopSpeech(){ speechGen++; try{ synth && synth.cancel(); }catch(e){} }
-function speak(text, lang='pt-PT', rate=0.9, onDone){
+function speak(text, lang='pt-PT', rate=0.9, onDone, forceVoice){
   if(!text||muted||!synth){ if(onDone) setTimeout(onDone, muted&&text? 500 : 0); return; }
-  const u=new SpeechSynthesisUtterance(text); const v=pickVoice(lang); if(v) u.voice=v;
-  u.lang=lang; u.rate=rate; u.pitch=1.0;
+  const t=calmText(text), r=Math.min(1.15, Math.max(0.68, rate*(SPEEDS[voicePref.speed]||0.96)));
+  const u=new SpeechSynthesisUtterance(t); const v=forceVoice||pickVoice(lang); if(v) u.voice=v;
+  u.lang= v? v.lang : lang; u.rate=r; u.pitch=1.0;
   let done=false; const finish=()=>{ if(done) return; done=true; if(onDone) onDone(); };
   u.onend=finish; u.onerror=finish;
-  /* rede de segurança caso os eventos não disparem (alguns browsers) */
-  setTimeout(finish, Math.max(1400, text.length*95) + 1200);
+  /* rede de segurança caso os eventos não disparem (alguns browsers); mais lenta = mais tempo */
+  setTimeout(finish, (Math.max(1400, t.length*95) + 1200)/r);
   synth.speak(u);
 }
 function speakSeq(items, onDone){
@@ -1805,8 +1875,43 @@ document.getElementById('start-btn').addEventListener('click', ()=>{
 document.querySelectorAll('[data-home]').forEach(b=>{ b.addEventListener('click', ()=>{ showScreen('menu'); }); });
 /* som ligado/desligado (lembra-se da escolha) */
 const soundBtn=document.getElementById('sound-btn');
-function renderSound(){ soundBtn.innerText = muted? '🔇' : '🔊'; soundBtn.setAttribute('aria-label', muted? 'Ligar som' : 'Desligar som'); }
-soundBtn.addEventListener('click', ()=>{ muted=!muted; localStorage.setItem('ab.muted', muted?'1':'0'); stopSpeech(); renderSound(); if(!muted) speak('Som ligado.'); });
+function renderSound(){ soundBtn.innerText = muted? '🔇' : '🔊'; }
+soundBtn.addEventListener('click', openVoiceSheet);
+soundBtn.setAttribute('aria-label','Som e voz');
+
+/* ---- painel Som e voz ---- */
+const SAMPLE='Olá. Eu vou brincar contigo e ajudar-te a aprender. Vamos começar?';
+/* nomes legíveis: "Microsoft Raquel Online (Natural) - Portuguese (Portugal)" -> "Raquel" */
+function voiceLabel(v){ return v.name.replace(/^(Microsoft|Google|Apple)\s+/i,'').replace(/\s*-\s*(Portuguese|Português).*$/i,'').replace(/\s*Online\s*\(Natural\)/i,'').replace(/</g,'&lt;') || v.name; }
+function openVoiceSheet(){ renderVoiceSheet(); document.getElementById('voice-sheet').classList.add('show'); }
+function renderVoiceSheet(){
+  document.getElementById('mute-toggle').innerText = muted? 'Desligado' : 'Ligado';
+  document.querySelectorAll('#speed-seg button').forEach(b=>b.classList.toggle('on', b.dataset.speed===voicePref.speed));
+  loadVoices();
+  const list=voices.filter(v=>v.lang.toLowerCase().startsWith('pt'))
+    .sort((a,b)=>(isPT(b)-isPT(a)) || (voiceQuality(b)-voiceQuality(a)));
+  const cur=pickVoice('pt-PT'), box=document.getElementById('voice-list');
+  if(!list.length){ box.innerHTML='<p style="margin:0;color:var(--muted)">Este dispositivo não tem nenhuma voz em português. Vejam as instruções abaixo.</p>'; document.getElementById('voice-tip').open=true; return; }
+  box.innerHTML=list.map((v,i)=>`<button class="vrow${cur&&v.voiceURI===cur.voiceURI?' on':''}" data-i="${i}">
+      <span class="vn">${voiceLabel(v)}<small>${v.localService===false?'Na Internet':'No dispositivo'}</small></span>
+      ${voiceQuality(v)>=40?'<span class="tag q">Natural</span>':''}
+      <span class="tag ${isPT(v)?'pt':'br'}">${isPT(v)?'Portugal':isBR(v)?'Brasil':v.lang}</span><span class="play">▶</span></button>`).join('');
+  box.querySelectorAll('.vrow').forEach(r=>r.addEventListener('click',()=>{
+    const v=list[+r.dataset.i]; voicePref.uri=v.voiceURI; localStorage.setItem('ab.voice',v.voiceURI);
+    box.querySelectorAll('.vrow').forEach(x=>x.classList.toggle('on',x===r));
+    if(muted) return; stopSpeech(); speak(SAMPLE,'pt-PT',0.9,null,v);
+  }));
+  if(!list.some(isPT)) document.getElementById('voice-tip').open=true;
+}
+document.getElementById('mute-toggle').addEventListener('click', ()=>{
+  muted=!muted; localStorage.setItem('ab.muted', muted?'1':'0'); stopSpeech(); renderSound(); renderVoiceSheet(); if(!muted) speak('Som ligado.');
+});
+document.querySelectorAll('#speed-seg button').forEach(b=>b.addEventListener('click', ()=>{
+  voicePref.speed=b.dataset.speed; localStorage.setItem('ab.speed',voicePref.speed); renderVoiceSheet(); stopSpeech(); speak(SAMPLE);
+}));
+document.getElementById('voice-done').addEventListener('click', ()=>{ hideSheets(); stopSpeech(); });
+document.getElementById('voice-sheet').addEventListener('click', e=>{ if(e.target.id==='voice-sheet'){ hideSheets(); stopSpeech(); } });
+if(synth) synth.addEventListener && synth.addEventListener('voiceschanged', ()=>{ if(document.getElementById('voice-sheet').classList.contains('show')) renderVoiceSheet(); });
 renderSound();
 
 /* =========================================================
