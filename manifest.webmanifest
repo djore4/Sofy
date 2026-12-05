@@ -1,7 +1,7 @@
 {
   "name": "Aprender a Brincar",
   "short_name": "Brincar",
-  "description": "Jogos educativos em português de Portugal para crianças dos 3 aos 5 anos: sílabas, primeiras letras, inglês e labirintos.",
+  "description": "Jogos educativos em português de Portugal para crianças dos 2 aos 10 anos: cores, formas, contar, letras, sílabas, leitura, contas, tabuada, ortografia, horas, inglês, memória e labirintos.",
   "lang": "pt-PT",
   "start_url": "./",
   "scope": "./",
@@ -9,11 +9,34 @@
   "orientation": "any",
   "background_color": "#E9F6FF",
   "theme_color": "#7B6CF6",
-  "categories": ["education", "kids", "games"],
+  "categories": [
+    "education",
+    "kids",
+    "games"
+  ],
   "icons": [
-    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
-    { "src": "icons/logo.svg", "sizes": "any", "type": "image/svg+xml" }
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
   ]
 }

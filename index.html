@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
     <title>Aprender a Brincar</title>
-    <meta name="description" content="Jogos educativos em português de Portugal para crianças dos 3 aos 5 anos: sílabas, primeiras letras, inglês e labirintos.">
+    <meta name="description" content="Jogos educativos em português de Portugal para crianças dos 2 aos 10 anos: cores, formas, contar, letras, sílabas, leitura, contas, tabuada, ortografia, horas, inglês, memória e labirintos.">
     <meta name="theme-color" content="#7B6CF6">
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-capable" content="yes">
@@ -229,7 +229,10 @@
         @keyframes rise{from{transform:translateY(30px) scale(.96); opacity:0;} to{transform:none; opacity:1;}}
         .panel h2{margin:0 0 4px; font-size:1.8rem;}
         .panel p{margin:0 0 18px; color:var(--muted); font-size:1.05rem;}
-        .levels{display:grid; grid-template-columns:repeat(3,1fr); gap:12px;}
+        .levels{display:grid; grid-template-columns:repeat(2,1fr); gap:12px;}
+        @media (min-width:700px){ .levels{grid-template-columns:repeat(4,1fr);} .panel.wide{max-width:760px;} }
+        .lvl.master{background:linear-gradient(180deg,#9E8CFF,#7B6CF6); --sh:#5a4bc9;}
+        .lvl .rec{font-size:.75rem; background:#fff; color:var(--ink); border-radius:999px; padding:1px 8px;}
         .lvl{border:none; border-radius:24px; padding:14px 6px 14px; cursor:pointer; display:flex; flex-direction:column; align-items:center; gap:6px;
             color:#fff; font-weight:800; font-size:1.15rem; box-shadow:0 6px 0 var(--sh);}
         .lvl:active{transform:translateY(5px); box-shadow:0 1px 0 var(--sh);}
@@ -248,6 +251,87 @@
         .btn.primary{color:#fff; background:linear-gradient(180deg,#9E8CFF,#7B6CF6); box-shadow:0 6px 0 #5a4bc9;}
         .btn.ghost{background:#F1F4F9; color:var(--ink);}
         .btn:active{transform:translateY(4px);}
+
+        /* ---------- Idade ---------- */
+        #age.active{overflow-y:auto; touch-action:pan-y; justify-content:safe center;}
+        #age h1{font-size:2.1rem; margin:10px 0 4px;}
+        #age p{color:var(--muted); margin:0 0 22px; font-size:1.05rem;}
+        .ages{display:grid; grid-template-columns:repeat(3,1fr); gap:14px; width:100%; max-width:420px;}
+        .age-btn{height:92px; border:none; border-radius:28px; cursor:pointer; color:#fff; font-size:2.7rem; font-weight:900;
+            display:flex; flex-direction:column; align-items:center; justify-content:center; line-height:1; box-shadow:0 7px 0 var(--sh);}
+        .age-btn small{font-size:.8rem; font-weight:700; opacity:.9; margin-top:4px;}
+        .age-btn:active{transform:translateY(6px); box-shadow:0 1px 0 var(--sh);}
+        .age-btn.sel{outline:5px solid var(--ink); outline-offset:3px;}
+        .band0{background:linear-gradient(180deg,#5ED88A,#37c26b); --sh:#249150;}
+        .band1{background:linear-gradient(180deg,#2ad5c6,#00BFB2); --sh:#028f86;}
+        .band2{background:linear-gradient(180deg,#FFD866,#FFB91F); --sh:#c98a00;}
+        .band3{background:linear-gradient(180deg,#9E8CFF,#7B6CF6); --sh:#5a4bc9;}
+        .bands{display:flex; flex-wrap:wrap; gap:8px; justify-content:center; margin-top:22px; max-width:440px;}
+        .bands span{font-size:.85rem; font-weight:700; color:#fff; border-radius:999px; padding:4px 12px;}
+        .age-chip{border:none; cursor:pointer;}
+        .menu-head .age-chip{margin-left:auto;}
+        @media (max-width:460px){ .menu-head .brand{display:none;} .menu-head{gap:8px;} .menu-head .logo{width:46px; height:46px;} }
+        #menu .sub{margin:-10px 0 16px; color:var(--muted); font-size:1rem;}
+        .more-btn{margin:20px 0 4px; border:none; background:#fff; border-radius:999px; padding:12px 22px; font-weight:800; font-size:1rem;
+            box-shadow:var(--shadow-sm); cursor:pointer; color:var(--ink);}
+        #more-wrap{display:none; width:100%; flex-direction:column; align-items:center;}
+        #more-wrap.show{display:flex;}
+        #more-wrap h2{font-size:1.3rem; margin:14px 0 12px; color:var(--muted);}
+        .card .ages-tag{font-size:.78rem; font-weight:800; color:var(--muted); background:#F1F4F9; border-radius:999px; padding:1px 9px; margin-top:2px;}
+
+        /* ---------- Jogo de escolha genérico ---------- */
+        .qvis{background:#fff; border-radius:32px; box-shadow:var(--shadow); padding:14px; display:flex; align-items:center; justify-content:center;
+            min-width:200px; max-width:94vw;}
+        .qvis:empty{display:none;}
+        .qvis .eq{font-size:3.2rem; font-weight:900; letter-spacing:1px; padding:6px 18px; white-space:nowrap;}
+        @media (min-width:700px){ .qvis .eq{font-size:4.4rem;} }
+        .qvis .bigimg{width:190px; height:190px;} .qvis .bigimg svg{width:100%; height:100%;}
+        @media (min-width:700px){ .qvis .bigimg{width:240px; height:240px;} }
+        .count{display:flex; flex-wrap:wrap; gap:6px; justify-content:center; max-width:360px;}
+        .count .it{width:56px; height:56px; cursor:pointer; transition:transform .2s, opacity .2s; position:relative;}
+        .count .it svg{width:100%; height:100%;}
+        .count .it.done{opacity:.35; transform:scale(.86);}
+        .count .it b{position:absolute; inset:0; display:flex; align-items:center; justify-content:center; font-size:1.5rem; color:#26324a; opacity:0;}
+        .count .it.done b{opacity:1;}
+        .count.many .it{width:42px; height:42px;}
+        .dots{display:flex; align-items:center; gap:14px; font-size:2.4rem; font-weight:900; margin-top:6px;}
+        .dots .g{display:grid; grid-template-columns:repeat(5,18px); gap:5px;}
+        .dots .g i{width:18px; height:18px; border-radius:50%; background:var(--coral);} .dots .g.b i{background:var(--teal);}
+        .seq{display:flex; gap:8px; align-items:center; flex-wrap:wrap; justify-content:center;}
+        .seq .tile{min-width:58px; padding:0 6px; height:58px; border-radius:16px; background:#F5F7FB; display:flex; align-items:center; justify-content:center;
+            font-size:1.7rem; font-weight:900;}
+        .seq .tile svg{width:80%; height:80%;}
+        .seq .tile.q{background:#FFF3D1; border:3px dashed #FFB91F; color:#c98a00;}
+        @media (min-width:700px){ .seq .tile{min-width:76px; height:76px; font-size:2.2rem;} }
+        .clock{width:220px; height:220px;} @media (min-width:700px){ .clock{width:270px; height:270px;} }
+        .opt-txt{min-width:92px; height:84px; padding:0 20px; border-radius:26px; color:#fff; font-size:2.2rem; font-weight:900; border:none;
+            display:flex; align-items:center; justify-content:center; cursor:pointer;
+            background:linear-gradient(180deg,#FF8B8B,#FF5D5D); box-shadow:0 7px 0 #d94f4f;}
+        .opt-txt.word{font-size:1.65rem; text-transform:none;}
+        .opt-txt:nth-child(2){background:linear-gradient(180deg,#2ad5c6,#00BFB2); box-shadow:0 7px 0 #028f86;}
+        .opt-txt:nth-child(3){background:linear-gradient(180deg,#9E8CFF,#8E7CFF); box-shadow:0 7px 0 #6b5ad1;}
+        .opt-txt:nth-child(4){background:linear-gradient(180deg,#FFD866,#FFB91F); box-shadow:0 7px 0 #c98a00;}
+        .opt-txt:active{transform:translateY(4px);}
+        @media (min-width:700px){ .opt-txt{height:104px; min-width:120px; font-size:2.8rem;} .opt-txt.word{font-size:2rem;} }
+        .options.four{display:grid; grid-template-columns:repeat(2,auto); justify-content:center;}
+        .opt-shape{width:118px; height:118px; background:#fff; border-radius:28px; padding:12px; cursor:pointer; box-shadow:var(--shadow); border:none;}
+        .opt-shape svg{width:100%; height:100%;}
+        @media (min-width:700px){ .opt-shape{width:150px; height:150px;} }
+        .opt-shape:active{transform:translateY(4px);}
+
+        /* ---------- Memória ---------- */
+        .mem-info{color:var(--muted); font-weight:700; font-size:1.05rem; margin-bottom:12px;}
+        .mem-grid{display:grid; gap:10px; width:min(94vw,520px);}
+        .mcard{position:relative; aspect-ratio:1/1; border:none; background:none; padding:0; perspective:700px; cursor:pointer;}
+        .mcard .in{position:absolute; inset:0; transition:transform .38s; transform-style:preserve-3d;}
+        .mcard.open .in{transform:rotateY(180deg);}
+        .mcard .f,.mcard .b{position:absolute; inset:0; border-radius:20px; backface-visibility:hidden; -webkit-backface-visibility:hidden;
+            box-shadow:0 6px 14px rgba(30,50,90,.14);}
+        .mcard .b{background:linear-gradient(135deg,#9E8CFF,#7B6CF6); display:flex; align-items:center; justify-content:center;}
+        .mcard .b svg{width:42%; height:42%; opacity:.9;}
+        .mcard .f{background:#fff; transform:rotateY(180deg); padding:6%;}
+        .mcard .f svg{width:100%; height:100%;}
+        .mcard.matched .f{box-shadow:0 0 0 4px var(--good), 0 6px 14px rgba(30,50,90,.14);}
 
         /* ---------- Celebração ---------- */
         #cheer{position:fixed; inset:0; z-index:80; display:none; align-items:center; justify-content:center; pointer-events:none;}
@@ -269,9 +353,18 @@
 <section id="start" class="screen active">
     <div class="logo" data-logo></div>
     <h1>Aprender a Brincar</h1>
-    <div class="tag">Letras, palavras, inglês e labirintos — para os pequenos dos 3 aos 5 anos</div>
+    <div class="tag">Letras, números, palavras, inglês e labirintos — dos 2 aos 10 anos</div>
     <button id="start-btn" class="play-btn" aria-label="Começar"><span class="tri"></span>Jogar</button>
     <div class="foot">Sem anúncios · Sem recolha de dados · Funciona offline</div>
+</section>
+
+<!-- ============ IDADE ============ -->
+<section id="age" class="screen">
+    <div class="logo" data-logo style="width:84px;height:84px"></div>
+    <h1>Quantos anos tens?</h1>
+    <p>Os jogos adaptam-se à idade. Podes mudar quando quiseres.</p>
+    <div class="ages" id="ages"></div>
+    <div class="bands" id="bands"></div>
 </section>
 
 <!-- ============ MENU ============ -->
@@ -279,32 +372,15 @@
     <div class="menu-head">
         <div class="logo" data-logo></div>
         <div class="brand"><b>Aprender a Brincar</b><span>Olá! 👋</span></div>
+        <button class="pill age-chip" id="age-chip" aria-label="Mudar idade">🎂 <span id="age-label">4 anos</span></button>
         <div class="pill" aria-label="Estrelas ganhas"><span data-star></span><span id="star-total">0</span></div>
         <button class="icon-btn" id="sound-btn" aria-label="Som">🔊</button>
     </div>
-    <h1>Escolhe um jogo</h1>
-    <div class="cards">
-        <button class="card c1" data-go="g-syl">
-            <div class="art" data-art="icoSyl"></div>
-            <div class="name">Sílabas</div><div class="desc">Junta letras e ouve</div>
-        </button>
-        <button class="card c2" data-go="g-let">
-            <span class="badge" data-badge="let"></span>
-            <div class="art" data-art="icoLet"></div>
-            <div class="name">Primeiras Letras</div><div class="desc">Com que letra começa?</div>
-        </button>
-        <button class="card c3" data-go="g-eng">
-            <span class="badge" data-badge="eng"></span>
-            <div class="art" data-art="icoEng"></div>
-            <div class="name">Inglês</div><div class="desc">Aprende palavras novas</div>
-        </button>
-        <button class="card c4" data-go="g-maze">
-            <span class="badge new" id="maze-new">Novo</span>
-            <span class="badge" data-badge="maze"></span>
-            <div class="art" data-art="icoMaze"></div>
-            <div class="name">Labirinto</div><div class="desc">Leva o caracol ao sol</div>
-        </button>
-    </div>
+    <h1 id="menu-title">Escolhe um jogo</h1>
+    <div class="sub" id="menu-sub"></div>
+    <div class="cards" id="cards"></div>
+    <button class="more-btn" id="more-btn">Ver mais jogos ▾</button>
+    <div id="more-wrap"><h2>Outros jogos</h2><div class="cards" id="cards-more"></div></div>
     <button id="install-btn">⬇️ Instalar app</button>
 </section>
 
@@ -372,15 +448,42 @@
     <div class="body"><div class="board" id="maze-board"><div class="whiteboard" id="maze-wb"><svg id="maze-svg"></svg></div></div></div>
 </section>
 
+<!-- ============ JOGO DE ESCOLHA (motor comum) ============ -->
+<section id="g-quiz" class="screen game">
+    <div class="topbar">
+        <button class="tb-btn home" data-home aria-label="Menu" data-ico="home"></button>
+        <div class="tb-mid"><div class="tb-title" id="quiz-title">Jogo</div><div class="meter" id="quiz-meter"></div></div>
+        <button class="tb-btn ear" id="quiz-ear" aria-label="Ouvir outra vez" data-ico="ear"></button>
+    </div>
+    <div class="body"><div class="quiz">
+        <div class="prompt" id="quiz-prompt"></div>
+        <div class="round" id="quiz-round">
+            <div class="qvis" id="quiz-vis"></div>
+            <div class="options" id="quiz-opts"></div>
+        </div>
+    </div></div>
+</section>
+
+<!-- ============ MEMÓRIA ============ -->
+<section id="g-mem" class="screen game">
+    <div class="topbar">
+        <button class="tb-btn home" data-home aria-label="Menu" data-ico="home"></button>
+        <div class="tb-mid"><div class="tb-title">Memória</div></div>
+        <div class="spacer"></div>
+    </div>
+    <div class="body"><div class="mem-info" id="mem-info"></div><div class="mem-grid" id="mem-grid"></div></div>
+</section>
+
 <!-- painel: escolher nível do labirinto -->
 <div class="sheet" id="maze-levels">
-    <div class="panel">
+    <div class="panel wide">
         <h2>Escolhe o nível</h2>
         <p>Ajuda o caracol a chegar ao sol ☀️</p>
         <div class="levels">
             <button class="lvl easy" data-lvl="0"><div class="mini" data-mini="0"></div>Fácil<span class="st">★</span><span class="done" data-done="0"></span></button>
             <button class="lvl mid" data-lvl="1"><div class="mini" data-mini="1"></div>Médio<span class="st">★★</span><span class="done" data-done="1"></span></button>
             <button class="lvl hard" data-lvl="2"><div class="mini" data-mini="2"></div>Difícil<span class="st">★★★</span><span class="done" data-done="2"></span></button>
+            <button class="lvl master" data-lvl="3"><div class="mini" data-mini="3"></div>Mestre<span class="st">★★★★</span><span class="done" data-done="3"></span></button>
         </div>
     </div>
 </div>
@@ -1444,6 +1547,51 @@ const ART = {
     <polygon points="100,58 108,76 128,78 113,91 117,111 100,101 83,111 87,91 72,78 92,76" fill="#fff" opacity=".95"/>
     <ellipse cx="74" cy="56" rx="7" ry="14" fill="#fff" opacity=".4"/></svg>`,
 
+  icoCores:`<svg viewBox="0 0 200 200">
+    <g stroke="#9aa6b5" stroke-width="3" fill="none"><path d="M60 128 q-8 20 6 44"/><path d="M100 112 q8 26 -4 60"/><path d="M142 128 q10 20 -6 44"/></g>
+    <ellipse cx="60" cy="86" rx="32" ry="40" fill="#FF4D4D" stroke="#d93a3a" stroke-width="3"/><ellipse cx="142" cy="86" rx="32" ry="40" fill="#3B82F6" stroke="#2563c9" stroke-width="3"/>
+    <ellipse cx="100" cy="68" rx="34" ry="42" fill="#FFD23F" stroke="#e0aa10" stroke-width="3"/>
+    <g fill="#fff" opacity=".5"><ellipse cx="48" cy="70" rx="7" ry="12"/><ellipse cx="88" cy="50" rx="7" ry="12"/><ellipse cx="130" cy="70" rx="7" ry="12"/></g></svg>`,
+  icoFormas:`<svg viewBox="0 0 200 200"><g stroke="rgba(0,0,0,.15)" stroke-width="4" stroke-linejoin="round">
+    <circle cx="62" cy="64" r="36" fill="#FF5D5D"/><rect x="108" y="30" width="66" height="66" rx="8" fill="#00BFB2"/>
+    <polygon points="62,110 102,176 22,176" fill="#FFB91F"/>
+    <polygon points="140,108 151,138 183,138 157,156 167,186 140,168 113,186 123,156 97,138 129,138" fill="#8E7CFF"/></g></svg>`,
+  icoMem:`<svg viewBox="0 0 200 200">
+    <g transform="rotate(-10 70 100)"><rect x="28" y="40" width="84" height="116" rx="16" fill="url(#mb)" stroke="#5a4bc9" stroke-width="3"/>
+    <polygon points="70,78 77,94 94,95 81,106 85,123 70,114 55,123 59,106 46,95 63,94" fill="#fff"/></g>
+    <g transform="rotate(8 132 100)"><rect x="90" y="40" width="84" height="116" rx="16" fill="#fff" stroke="#cfd6df" stroke-width="3"/>
+    <circle cx="132" cy="98" r="26" fill="#FFC93C" stroke="#F59E0B" stroke-width="3"/><circle cx="124" cy="94" r="3.5" fill="#3a2f2a"/><circle cx="140" cy="94" r="3.5" fill="#3a2f2a"/>
+    <path d="M122 104 Q132 114 142 104" fill="none" stroke="#3a2f2a" stroke-width="3.5" stroke-linecap="round"/></g>
+    <defs><linearGradient id="mb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9E8CFF"/><stop offset="1" stop-color="#7B6CF6"/></linearGradient></defs></svg>`,
+  icoContar:`<svg viewBox="0 0 200 200">
+    <g stroke="#c0392b" stroke-width="3"><circle cx="50" cy="70" r="24" fill="#FF5D5D"/><circle cx="100" cy="70" r="24" fill="#FF5D5D"/><circle cx="150" cy="70" r="24" fill="#FF5D5D"/></g>
+    <g stroke="#4CAF50" stroke-width="5" stroke-linecap="round"><line x1="50" y1="46" x2="54" y2="36"/><line x1="100" y1="46" x2="104" y2="36"/><line x1="150" y1="46" x2="154" y2="36"/></g>
+    <rect x="62" y="108" width="76" height="76" rx="20" fill="#FFB91F" stroke="#c98a00" stroke-width="3"/>
+    <text x="100" y="168" font-family="inherit" font-size="62" font-weight="900" fill="#fff" text-anchor="middle">3</text></svg>`,
+  icoSeq:`<svg viewBox="0 0 200 200"><g stroke="rgba(0,0,0,.15)" stroke-width="3">
+    <circle cx="34" cy="100" r="20" fill="#FF5D5D"/><rect x="62" y="80" width="40" height="40" rx="6" fill="#00BFB2"/><circle cx="130" cy="100" r="20" fill="#FF5D5D"/></g>
+    <rect x="152" y="76" width="44" height="48" rx="10" fill="#FFF3D1" stroke="#FFB91F" stroke-width="3" stroke-dasharray="6 5"/>
+    <text x="174" y="113" font-family="inherit" font-size="34" font-weight="900" fill="#c98a00" text-anchor="middle">?</text></svg>`,
+  icoContas:`<svg viewBox="0 0 200 200">
+    <rect x="20" y="40" width="72" height="72" rx="18" fill="#FF6B6B"/><rect x="108" y="40" width="72" height="72" rx="18" fill="#00BFB2"/>
+    <text x="56" y="96" font-family="inherit" font-size="54" font-weight="900" fill="#fff" text-anchor="middle">+</text>
+    <text x="144" y="96" font-family="inherit" font-size="54" font-weight="900" fill="#fff" text-anchor="middle">−</text>
+    <rect x="64" y="124" width="72" height="56" rx="16" fill="#8E7CFF"/><text x="100" y="166" font-family="inherit" font-size="42" font-weight="900" fill="#fff" text-anchor="middle">=</text></svg>`,
+  icoHoras:`<svg viewBox="0 0 200 200"><circle cx="100" cy="104" r="78" fill="#fff" stroke="#FFB91F" stroke-width="12"/>
+    <g fill="#26324a"><circle cx="100" cy="40" r="5"/><circle cx="164" cy="104" r="5"/><circle cx="100" cy="168" r="5"/><circle cx="36" cy="104" r="5"/></g>
+    <line x1="100" y1="104" x2="100" y2="56" stroke="#FF5D5D" stroke-width="8" stroke-linecap="round"/>
+    <line x1="100" y1="104" x2="134" y2="120" stroke="#26324a" stroke-width="10" stroke-linecap="round"/><circle cx="100" cy="104" r="9" fill="#26324a"/>
+    <rect x="62" y="14" width="22" height="18" rx="6" fill="#FFB91F"/><rect x="116" y="14" width="22" height="18" rx="6" fill="#FFB91F"/></svg>`,
+  icoTab:`<svg viewBox="0 0 200 200"><g font-family="inherit" font-weight="900" text-anchor="middle">
+    <rect x="24" y="24" width="152" height="152" rx="26" fill="#8E7CFF"/>
+    <text x="100" y="94" font-size="58" fill="#fff">7×8</text>
+    <rect x="46" y="112" width="108" height="48" rx="14" fill="#fff"/><text x="100" y="150" font-size="38" fill="#6b5ad1">56</text></g></svg>`,
+  icoOrto:`<svg viewBox="0 0 200 200">
+    <rect x="22" y="36" width="130" height="128" rx="16" fill="#fff" stroke="#cfd6df" stroke-width="4"/>
+    <g stroke="#e3e8ef" stroke-width="3"><line x1="36" y1="120" x2="138" y2="120"/><line x1="36" y1="146" x2="138" y2="146"/></g>
+    <text x="84" y="108" font-family="inherit" font-size="70" font-weight="900" fill="#FF6B6B" text-anchor="middle">ç</text>
+    <g transform="rotate(35 160 100)"><rect x="148" y="20" width="24" height="104" rx="5" fill="#FFC93C" stroke="#E6A700" stroke-width="3"/>
+    <rect x="148" y="20" width="24" height="16" fill="#FF7AA8"/><polygon points="148,124 172,124 160,156" fill="#F6E1C4" stroke="#c9a24b" stroke-width="2"/></g></svg>`,
   tresEstrelas:`<svg viewBox="0 0 300 130"><defs>
     <linearGradient id="st" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE164"/><stop offset="1" stop-color="#FFB21F"/></linearGradient></defs>
     <g fill="url(#st)" stroke="#E6990F" stroke-width="5" stroke-linejoin="round">
@@ -1589,24 +1737,23 @@ const store = {
   get(k,d){ try{ const v=localStorage.getItem('ab.'+k); return v==null? d : JSON.parse(v); }catch(e){ return d; } },
   set(k,v){ try{ localStorage.setItem('ab.'+k, JSON.stringify(v)); }catch(e){} }
 };
-const stars = Object.assign({let:0,eng:0,maze:0}, store.get('stars',{}));
+const stars = Object.assign({}, store.get('stars',{}));
 const METER_MAX = 5;
-const meter = {let:0, eng:0};
+const meter = {};
+const NO_METER = {maze:1, mem:1};   /* estes jogos já têm o seu próprio fim/prémio */
 function renderStars(){
-  document.getElementById('star-total').innerText = stars.let+stars.eng+stars.maze;
-  document.querySelectorAll('[data-badge]').forEach(b=>{
-    const n=stars[b.dataset.badge]||0; b.style.display = n? '' : 'none'; b.innerText='★ '+n;
-  });
+  document.getElementById('star-total').innerText = Object.values(stars).reduce((a,b)=>a+b,0);
 }
 function renderMeter(g){
   const el=document.querySelector(`[data-meter="${g}"]`); if(!el) return;
-  el.innerHTML=''; for(let i=0;i<METER_MAX;i++){ const s=document.createElement('i'); if(i<meter[g]) s.className='on'; s.innerHTML=STAR(i<meter[g]); el.appendChild(s); }
+  const m=meter[g]||0;
+  el.innerHTML=''; for(let i=0;i<METER_MAX;i++){ const s=document.createElement('i'); if(i<m) s.className='on'; s.innerHTML=STAR(i<m); el.appendChild(s); }
 }
 /* soma uma estrela; devolve true quando completa o medidor (hora do prémio) */
 function addStar(g){
   stars[g]=(stars[g]||0)+1; store.set('stars',stars); renderStars();
-  if(!(g in meter)) return false;
-  meter[g]++; renderMeter(g);
+  if(NO_METER[g]) return false;
+  meter[g]=(meter[g]||0)+1; renderMeter(g);
   if(meter[g]>=METER_MAX){ meter[g]=0; return true; }
   return false;
 }
@@ -1626,8 +1773,8 @@ function showWin({title,text,nextLabel='Outra vez ▶',next,altLabel,alt}){
 function hideSheets(){ document.querySelectorAll('.sheet').forEach(s=>s.classList.remove('show')); }
 document.getElementById('win-next').addEventListener('click', ()=>{ hideSheets(); stopSpeech(); if(winNext) winNext(); });
 document.getElementById('win-alt').addEventListener('click', ()=>{ hideSheets(); stopSpeech(); if(winAlt) winAlt(); });
-function showReward(g, then){
-  if(!onScreen('g-'+g)) return;
+function showReward(g, then, screen='g-'+g){
+  if(!onScreen(screen)) return;
   renderMeter(g);
   showWin({title:'Fantástico!', text:'Ganhaste 5 estrelas! Continua assim.', nextLabel:'Continuar ▶', next:then});
   speak('Fantástico! Ganhaste cinco estrelas!');
@@ -1640,7 +1787,7 @@ function showScreen(id){
   stopSpeech(); hideSheets();
   document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));
   document.getElementById(id).classList.add('active');
-  if(id==='menu') renderStars();
+  if(id==='menu') renderMenu();
   if(id==='g-syl') setTimeout(randomCon, 350);   /* refere a letra logo na entrada */
   if(id==='g-let'){ renderMeter('let'); newLetterRound(); }
   if(id==='g-eng'){ renderMeter('eng'); newEnglishRound(); }
@@ -1651,18 +1798,101 @@ document.querySelectorAll('[data-logo]').forEach(el=>{ el.innerHTML = uniq(LOGO)
 document.querySelectorAll('[data-ico]').forEach(el=>{ el.innerHTML = UI[el.dataset.ico]; });
 document.querySelectorAll('[data-star]').forEach(el=>{ el.style.cssText='width:22px;height:22px;display:inline-block'; el.innerHTML = STAR(true); });
 let greeted=false;
-document.getElementById('start-btn').addEventListener('click', ()=>{ showScreen('menu'); if(!greeted){ greeted=true; speak('Olá! Escolhe um jogo.'); } });
-/* entrar no jogo: navega já e o próprio jogo fala o desafio (sem cortes) */
-document.querySelectorAll('.card').forEach(card=>{
-  card.addEventListener('click', ()=>{ showScreen(card.dataset.go); });
+document.getElementById('start-btn').addEventListener('click', ()=>{
+  if(!AGE){ greeted=true; showAges(); return; }
+  showScreen('menu'); if(!greeted){ greeted=true; speak('Olá! Escolhe um jogo.'); }
 });
 document.querySelectorAll('[data-home]').forEach(b=>{ b.addEventListener('click', ()=>{ showScreen('menu'); }); });
 /* som ligado/desligado (lembra-se da escolha) */
 const soundBtn=document.getElementById('sound-btn');
 function renderSound(){ soundBtn.innerText = muted? '🔇' : '🔊'; soundBtn.setAttribute('aria-label', muted? 'Ligar som' : 'Desligar som'); }
 soundBtn.addEventListener('click', ()=>{ muted=!muted; localStorage.setItem('ab.muted', muted?'1':'0'); stopSpeech(); renderSound(); if(!muted) speak('Som ligado.'); });
-renderSound(); renderStars();
-if(store.get('mazeSeen',false)) document.getElementById('maze-new').style.display='none';
+renderSound();
+
+/* =========================================================
+   IDADE E CATÁLOGO DE JOGOS
+   Cada jogo diz para que idades foi pensado; o menu mostra primeiro
+   os jogos da idade escolhida e os jogos adaptam a dificuldade a ela.
+   ========================================================= */
+const AGES=[2,3,4,5,6,7,8,9,10];
+const BANDS=[
+  {name:'Pequeninos',     from:2, to:3},
+  {name:'Pré-escolar',    from:4, to:5},
+  {name:'1.º e 2.º ano',  from:6, to:7},
+  {name:'3.º e 4.º ano',  from:8, to:10}
+];
+const bandOf=a=>BANDS.findIndex(b=>a>=b.from&&a<=b.to);
+let AGE=store.get('age',null);
+/* opções por pergunta conforme a idade (2 anos: só duas, para não frustrar) */
+const nOpts=(a=AGE)=> a<=2? 2 : a<=6? 3 : 4;
+
+const GAMES=[
+  {id:'cores',   name:'Cores',            desc:'Toca na cor certa',         ages:[2,4],  art:'icoCores',  tint:'#FFE5E2', col:'#e0554f', kind:'quiz'},
+  {id:'formas',  name:'Formas',           desc:'Círculos, estrelas e mais', ages:[2,4],  art:'icoFormas', tint:'#DDF8F5', col:'#028f86', kind:'quiz'},
+  {id:'animais', name:'Quem faz?',        desc:'Os sons dos animais',       ages:[2,4],  art:'vaca',      tint:'#E4F7D6', col:'#3f9a45', kind:'quiz'},
+  {id:'mem',     name:'Memória',          desc:'Encontra os pares',         ages:[3,10], art:'icoMem',    tint:'#ECE8FF', col:'#6b5ad1', kind:'mem'},
+  {id:'contar',  name:'Contar',           desc:'Quantos são?',              ages:[3,6],  art:'icoContar', tint:'#FFF3D1', col:'#c98a00', kind:'quiz'},
+  {id:'syl',     name:'Sílabas',          desc:'Junta letras e ouve',       ages:[3,6],  art:'icoSyl',    tint:'#DDF8F5', col:'#028f86', screen:'g-syl'},
+  {id:'let',     name:'Primeiras Letras', desc:'Com que letra começa?',     ages:[3,6],  art:'icoLet',    tint:'#FFE5E2', col:'#e0554f', screen:'g-let'},
+  {id:'eng',     name:'Inglês',           desc:'Aprende palavras novas',    ages:[3,8],  art:'icoEng',    tint:'#ECE8FF', col:'#6b5ad1', screen:'g-eng'},
+  {id:'maze',    name:'Labirinto',        desc:'Leva o caracol ao sol',     ages:[3,10], art:'icoMaze',   tint:'#FFF3D1', col:'#c98a00', screen:'g-maze'},
+  {id:'seq',     name:'Sequências',       desc:'O que vem a seguir?',       ages:[4,9],  art:'icoSeq',    tint:'#FFE5EF', col:'#d9548a', kind:'quiz'},
+  {id:'ler',     name:'Ler Palavras',     desc:'Qual é a palavra?',         ages:[5,7],  art:'livro',     tint:'#E4F1FF', col:'#2270bd', kind:'quiz'},
+  {id:'contas',  name:'Contas',           desc:'Somar e subtrair',          ages:[6,10], art:'icoContas', tint:'#DDF8F5', col:'#028f86', kind:'quiz'},
+  {id:'horas',   name:'Relógio',          desc:'Que horas são?',            ages:[6,9],  art:'icoHoras',  tint:'#FFF3D1', col:'#c98a00', kind:'quiz'},
+  {id:'tab',     name:'Tabuada',          desc:'Multiplicar e dividir',     ages:[7,10], art:'icoTab',    tint:'#ECE8FF', col:'#6b5ad1', kind:'quiz'},
+  {id:'orto',    name:'Ortografia',       desc:'Como se escreve?',          ages:[7,10], art:'icoOrto',   tint:'#FFE5E2', col:'#e0554f', kind:'quiz'}
+];
+const gameById=id=>GAMES.find(g=>g.id===id);
+const fitsAge=g=>AGE>=g.ages[0]&&AGE<=g.ages[1];
+
+function cardHTML(g){
+  const n=stars[g.id]||0;
+  const isNew = g.id==='maze'? !store.get('mazeSeen',false) : false;
+  return `<button class="card" data-game="${g.id}" style="--tint:${g.tint}">
+    ${isNew? '<span class="badge new">Novo</span>' : ''}${n? `<span class="badge">★ ${n}</span>` : ''}
+    <div class="art">${art(g.art)}</div>
+    <div class="name" style="color:${g.col}">${g.name}</div><div class="desc">${g.desc}</div>
+    <span class="ages-tag">${g.ages[0]}–${g.ages[1]} anos</span></button>`;
+}
+function renderMenu(){
+  const mine=GAMES.filter(fitsAge), rest=GAMES.filter(g=>!fitsAge(g));
+  document.getElementById('cards').innerHTML=mine.map(cardHTML).join('');
+  document.getElementById('cards-more').innerHTML=rest.map(cardHTML).join('');
+  document.getElementById('more-btn').style.display = rest.length? '' : 'none';
+  document.getElementById('age-label').innerText=AGE+' anos';
+  document.getElementById('menu-title').innerText='Jogos para '+AGE+' anos';
+  document.getElementById('menu-sub').innerText=BANDS[bandOf(AGE)].name;
+  document.querySelectorAll('[data-game]').forEach(c=>c.addEventListener('click', ()=>openGame(c.dataset.game)));
+  renderStars();
+}
+document.getElementById('more-btn').addEventListener('click', ()=>{
+  const w=document.getElementById('more-wrap'), on=!w.classList.contains('show');
+  w.classList.toggle('show',on); document.getElementById('more-btn').innerText = on? 'Esconder ▴' : 'Ver mais jogos ▾';
+});
+function openGame(id){
+  const g=gameById(id);
+  if(g.screen){ showScreen(g.screen); return; }
+  if(g.kind==='quiz'){ showScreen('g-quiz'); startQuiz(id); return; }
+  if(g.kind==='mem'){ showScreen('g-mem'); startMem(); }
+}
+
+/* ecrã da idade */
+(function buildAges(){
+  document.getElementById('ages').innerHTML=AGES.map(a=>`<button class="age-btn band${bandOf(a)}" data-age="${a}">${a}<small>anos</small></button>`).join('');
+  document.getElementById('bands').innerHTML=BANDS.map((b,i)=>`<span class="band${i}">${b.from}–${b.to}: ${b.name}</span>`).join('');
+  document.querySelectorAll('[data-age]').forEach(b=>b.addEventListener('click', ()=>{
+    AGE=+b.dataset.age; store.set('age',AGE);
+    const lv=mazeLvlForAge(); mzLvl=lv; store.set('mazeLvl',lv);
+    showScreen('menu'); speak(AGE+' anos! Escolhe um jogo.');
+  }));
+})();
+function showAges(){
+  document.querySelectorAll('[data-age]').forEach(b=>b.classList.toggle('sel', +b.dataset.age===AGE));
+  showScreen('age'); speak('Quantos anos tens?');
+}
+document.getElementById('age-chip').addEventListener('click', showAges);
+if(AGE) renderMenu();
 
 /* =========================================================
    CELEBRAÇÃO
@@ -1812,10 +2042,12 @@ function newEnglishRound(){
   if(!onScreen('g-eng')) return;
   engSolved=false; engBusy=false;
   engCur=ITEMS[drawBag(engBag)];
-  const others=shuffle(ITEMS.filter(w=>w.k!==engCur.k)).slice(0,2);
+  const others=shuffle(ITEMS.filter(w=>w.k!==engCur.k)).slice(0,Math.max(2,nOpts()-1));
+  /* a partir dos 7 anos também se lê a palavra em inglês */
+  document.getElementById('eng-prompt').innerText = AGE>=7? 'Encontra: '+engCur.en : 'Ouve e escolhe a imagem certa';
   const opts=shuffle([engCur,...others]);
   const round=document.getElementById('eng-round'); round.classList.remove('in');
-  const box=document.getElementById('eng-opts'); box.innerHTML='';
+  const box=document.getElementById('eng-opts'); box.innerHTML=''; box.classList.toggle('four', opts.length===4);
   opts.forEach(w=>{ const el=document.createElement('div'); el.className='opt-img'; el.innerHTML=art(w.k); el.dataset.k=w.k;
     el.addEventListener('click',()=>chooseEnglish(el,w)); box.appendChild(el); });
   requestAnimationFrame(()=>round.classList.add('in'));
@@ -1852,11 +2084,14 @@ function chooseEnglish(el,w){
 const MAZE_LEVELS=[
   {name:'Fácil',   cols:4, rows:5},
   {name:'Médio',   cols:6, rows:8},
-  {name:'Difícil', cols:8, rows:11}
+  {name:'Difícil', cols:8, rows:11},
+  {name:'Mestre',  cols:10, rows:14}
 ];
+/* nível sugerido para a idade (a criança pode sempre escolher outro) */
+function mazeLvlForAge(){ return !AGE||AGE<=4? 0 : AGE<=6? 1 : AGE<=8? 2 : 3; }
 const CS=100, PADX=34, TOP=170, BOT=150;       /* unidades do SVG */
-const mazeDone=Object.assign({0:0,1:0,2:0}, store.get('mazeDone',{}));
-let mzLvl=store.get('mazeLvl',0);
+const mazeDone=Object.assign({0:0,1:0,2:0,3:0}, store.get('mazeDone',{}));
+let mzLvl=store.get('mazeLvl',null); if(mzLvl==null) mzLvl=mazeLvlForAge();
 let mz=null, mzPath=[], mzWon=false, mzDrag=false, mzFace=1, mzHintT=null;
 const mzSvg=document.getElementById('maze-svg');
 
@@ -1943,7 +2178,7 @@ function wallPaths(m, hand=true){
 function mzViewBox(m){ return [m.cols*CS+2*PADX, TOP+m.rows*CS+BOT]; }
 
 function renderMaze(){
-  const m=mz, [VW,VH]=mzViewBox(m), sw=m.cols>6? 8 : 9;
+  const m=mz, [VW,VH]=mzViewBox(m), sw=m.cols>8? 7 : m.cols>6? 8 : 9;
   const start={c:m.entry,r:m.rows}, sun={c:m.exit,r:-1};
   mzSvg.setAttribute('viewBox',`0 0 ${VW} ${VH}`);
   mzSvg.innerHTML=`
@@ -1986,13 +2221,16 @@ function newMaze(lvl=mzLvl, talk=true){
   if(talk){ stopSpeech(); speak('Ajuda o caracol a chegar ao sol! Arrasta o dedo pelo caminho.'); }
 }
 function enterMaze(){
-  store.set('mazeSeen',true); document.getElementById('maze-new').style.display='none';
+  store.set('mazeSeen',true);
   newMaze(mzLvl,false);
   requestAnimationFrame(layoutMaze);
   openLevels();
 }
 function openLevels(){
-  [0,1,2].forEach(i=>{
+  const rec=mazeLvlForAge();
+  document.querySelectorAll('.lvl .rec').forEach(e=>e.remove());
+  document.querySelector(`[data-lvl="${rec}"]`).insertAdjacentHTML('beforeend','<span class="rec">Para ti</span>');
+  [0,1,2,3].forEach(i=>{
     const m=genMaze(MAZE_LEVELS[i].cols,MAZE_LEVELS[i].rows), [VW,VH]=mzViewBox(m);
     document.querySelector(`[data-mini="${i}"]`).innerHTML=
       `<svg viewBox="${PADX-10} ${TOP-10} ${VW-2*PADX+20} ${VH-TOP-BOT+20}"><path d="${wallPaths(m,false)}" fill="none" stroke="#252a33" stroke-width="${10+i*3}" stroke-linecap="round"/></svg>`;
@@ -2057,6 +2295,303 @@ function mazeWin(){
     showWin({title:'Boa!', text:'O caracol chegou ao sol! ☀️', nextLabel:'Outro labirinto ▶',
       next:()=>newMaze(mzLvl), altLabel:'Mudar nível', alt:openLevels});
   }, 1100);
+}
+
+/* =========================================================
+   MOTOR DE PERGUNTAS (cores, formas, animais, contar, sequências,
+   ler, contas, relógio, tabuada, ortografia)
+   Cada gerador devolve uma pergunta:
+   {prompt, say:[seq], vis:html, optCls, opts:[{html,ok,wrong:[seq]}], right:[seq], onVis(el)}
+   A dificuldade usa "qa" = idade da criança limitada ao intervalo do jogo
+   (um menino de 4 anos que abra a Tabuada recebe a versão mais fácil).
+   ========================================================= */
+const rint=(a,b)=>a+((Math.random()*(b-a+1))|0);
+const pick=a=>a[(Math.random()*a.length)|0];
+const PRAISE=['Boa!','Muito bem!','Isso mesmo!','Excelente!','Fantástico!'];
+let qa=4;
+const qz={id:null,q:null,solved:false,busy:false,last:{}};
+/* escolhe ao acaso sem repetir a última resposta deste jogo */
+function fresh(key, arr, f=x=>x){
+  let x, n=0; do{ x=pick(arr); n++; }while(arr.length>1 && f(x)===qz.last[key] && n<20);
+  qz.last[key]=f(x); return x;
+}
+/* opções numéricas: a certa + vizinhas plausíveis (nunca negativas, nunca repetidas) */
+function numOpts(r, n, near=[1,2,-1,-2], lo=0, hi=1e9){
+  const set=new Set([r]); const cand=shuffle(near.map(d=>r+d)).concat(shuffle([3,-3,4,-4,5,-5,10,-10].map(d=>r+d)));
+  for(const c of cand){ if(set.size>=n) break; if(c>=lo&&c<=hi) set.add(c); }
+  let k=1; while(set.size<n){ set.add(r+k+set.size); k++; }
+  return shuffle([...set]);
+}
+function withCorrect(c, pool, n, key=x=>x){
+  return shuffle([c, ...shuffle(pool.filter(x=>key(x)!==key(c))).slice(0,n-1)]);
+}
+function numWord(n,g){ return n===1? (g==='f'?'uma':'um') : n===2? (g==='f'?'duas':'dois') : String(n); }
+
+/* ---- desenhos simples gerados ---- */
+const PALETTE=['#FF5D5D','#00BFB2','#8E7CFF','#FFB91F','#FF6FA5','#37c26b','#3B82F6'];
+const SHAPES=[
+  {k:'circulo',n:'círculo',a:'o'},{k:'quadrado',n:'quadrado',a:'o'},{k:'triangulo',n:'triângulo',a:'o'},{k:'estrela',n:'estrela',a:'a'},
+  {k:'coracao',n:'coração',a:'o'},{k:'retangulo',n:'retângulo',a:'o'},{k:'losango',n:'losango',a:'o'},{k:'hexagono',n:'hexágono',a:'o'}
+];
+function shapeSVG(k,c){
+  const st=`fill="${c}" stroke="rgba(0,0,0,.18)" stroke-width="4" stroke-linejoin="round"`;
+  const body={
+    circulo:`<circle cx="50" cy="50" r="38" ${st}/>`,
+    quadrado:`<rect x="14" y="14" width="72" height="72" rx="6" ${st}/>`,
+    triangulo:`<polygon points="50,10 92,86 8,86" ${st}/>`,
+    estrela:`<polygon points="50,6 61,38 95,38 67,58 78,92 50,71 22,92 33,58 5,38 39,38" ${st}/>`,
+    coracao:`<path d="M50 88 C20 66 6 48 14 30 C22 12 44 14 50 30 C56 14 78 12 86 30 C94 48 80 66 50 88Z" ${st}/>`,
+    retangulo:`<rect x="6" y="28" width="88" height="44" rx="6" ${st}/>`,
+    losango:`<polygon points="50,6 88,50 50,94 12,50" ${st}/>`,
+    hexagono:`<polygon points="28,12 72,12 94,50 72,88 28,88 6,50" ${st}/>`
+  }[k];
+  return `<svg viewBox="0 0 100 100">${body}</svg>`;
+}
+function balloonSVG(c){
+  return `<svg viewBox="0 0 100 100"><path d="M50 70 q-7 12 2 27" fill="none" stroke="#9aa6b5" stroke-width="2.5"/>
+    <polygon points="45,69 55,69 50,75" fill="${c}" stroke="rgba(0,0,0,.2)" stroke-width="2"/>
+    <ellipse cx="50" cy="38" rx="27" ry="32" fill="${c}" stroke="rgba(0,0,0,.18)" stroke-width="3"/>
+    <ellipse cx="40" cy="27" rx="6" ry="11" fill="#fff" opacity=".5" transform="rotate(20 40 27)"/></svg>`;
+}
+function clockSVG(h,m){
+  const ha=((h%12)+m/60)*30, ma=m*6; let marks='';
+  for(let i=0;i<60;i++){ if(qa<8 && i%5) continue; const a=i*6*Math.PI/180, r1=i%5?86:82;
+    marks+=`<line x1="${(100+r1*Math.sin(a)).toFixed(1)}" y1="${(100-r1*Math.cos(a)).toFixed(1)}" x2="${(100+90*Math.sin(a)).toFixed(1)}" y2="${(100-90*Math.cos(a)).toFixed(1)}" stroke="#b9c2ce" stroke-width="${i%5?1.5:3}"/>`; }
+  for(let i=1;i<=12;i++){ const a=i*30*Math.PI/180;
+    marks+=`<text x="${(100+68*Math.sin(a)).toFixed(1)}" y="${(100-68*Math.cos(a)+8).toFixed(1)}" font-size="22" font-weight="800" text-anchor="middle" fill="#26324a" font-family="inherit">${i}</text>`; }
+  return `<svg class="clock" viewBox="0 0 200 200"><circle cx="100" cy="100" r="95" fill="#fff" stroke="#8E7CFF" stroke-width="8"/>${marks}
+    <line x1="100" y1="100" x2="100" y2="54" stroke="#26324a" stroke-width="9" stroke-linecap="round" transform="rotate(${ha} 100 100)"/>
+    <line x1="100" y1="100" x2="100" y2="26" stroke="#FF5D5D" stroke-width="6" stroke-linecap="round" transform="rotate(${ma} 100 100)"/>
+    <circle cx="100" cy="100" r="8" fill="#26324a"/></svg>`;
+}
+
+/* ---- dados ---- */
+const COLORS=[
+  {n:'vermelho',c:'#FF4D4D'},{n:'azul',c:'#3B82F6'},{n:'amarelo',c:'#FFD23F'},{n:'verde',c:'#34C759'},
+  {n:'laranja',c:'#FF9F1C'},{n:'roxo',c:'#8E5CF7'},{n:'cor-de-rosa',c:'#FF7AB6'},{n:'castanho',c:'#8B5A2B'},
+  {n:'preto',c:'#2B2B2B'},{n:'branco',c:'#FFFFFF'}
+];
+const SOUNDS=[
+  {k:'vaca',s:'Muuu',n:'a vaca'},{k:'gato',s:'Miau',n:'o gato'},{k:'cao',s:'Ão ão',n:'o cão'},{k:'pato',s:'Quá quá',n:'o pato'},
+  {k:'galo',s:'Cócórócó',n:'o galo'},{k:'porco',s:'Oinc oinc',n:'o porco'},{k:'leao',s:'Rrroar',n:'o leão'},{k:'abelha',s:'Bzzz',n:'a abelha'},
+  {k:'sapo',s:'Croac croac',n:'o sapo'},{k:'burro',s:'Ió ió',n:'o burro'},{k:'lobo',s:'Auuuu',n:'o lobo'},{k:'pombo',s:'Ru ru ru',n:'o pombo'}
+];
+const COUNTABLE=[
+  {k:'maca',s:'maçã',p:'maçãs',g:'f'},{k:'estrela',s:'estrela',p:'estrelas',g:'f'},{k:'peixe',s:'peixe',p:'peixes',g:'m'},
+  {k:'flor',s:'flor',p:'flores',g:'f'},{k:'bola',s:'bola',p:'bolas',g:'f'},{k:'pato',s:'pato',p:'patos',g:'m'},
+  {k:'banana',s:'banana',p:'bananas',g:'f'},{k:'balao',s:'balão',p:'balões',g:'m'},{k:'morango',s:'morango',p:'morangos',g:'m'}
+];
+/* ortografia (pt-PT, Acordo Ortográfico de 1990). Nível 1: 7–8 anos; nível 2: 9–10 anos.
+   Os erros escolhidos não são palavras que existam (para não haver duas respostas certas). */
+const ORTO1=[
+  ['casa','caza','cassa'],['chave','xave','chabe'],['cabeça','cabessa','cabesa'],['girafa','jirafa','girrafa'],
+  ['cenoura','senoura','cenora'],['passarinho','pasarinho','passarino'],['gelado','jelado','guelado'],['hoje','oje','hoge'],
+  ['homem','omem','homen'],['chuva','xuva','chuba'],['peixe','peiche','pexe'],['açúcar','assúcar','açucar'],
+  ['escola','iscola','escolla'],['janela','ganela','janella'],['quatro','coatro','quato'],['quinze','quinse','kinze'],
+  ['telhado','teliado','telhádo'],['galinha','galinia','galina'],['sapato','çapato','zapato'],['bicicleta','bissicleta','bicicletta']
+];
+const ORTO2=[
+  ['exame','ezame','eksame'],['táxi','táqui','tácsi'],['próximo','prócimo','próssimo'],['exceção','excessão','eceção'],
+  ['piscina','pissina','picina'],['nascer','naser','nasser'],['crescer','creser','crecer'],['hospital','ospital','hespital'],
+  ['horário','orário','horáreo'],['cozinha','cosinha','cozinnha'],['também','tambem','tanbém'],['ninguém','ningém','ninguem'],
+  ['pêssego','pêcego','pêsego'],['jeito','geito','jeitto'],['viagem','viajen','viagen'],['enxada','enchada','enxáda'],
+  ['mexer','mecher','meicher'],['chocolate','xocolate','chocolatte'],['acontecer','acontesser','aconteçer'],['atenção','atensão','atenssão'],
+  ['paciência','paciênsia','pasciência'],['húmido','úmido','húmedo'],['êxito','êzito','êsito'],['exercício','ezercício','exercíssio']
+];
+
+/* ---- geradores ---- */
+const QUIZ={
+  cores(){
+    const pool=COLORS.slice(0, qa<=2?4 : qa<=3?6 : 10), c=fresh('cores',pool,x=>x.n);
+    return {prompt:'Toca no balão '+c.n, say:[{t:'Toca no balão '+c.n+'.',r:.85}], right:[{t:'É o balão '+c.n+'.'}], optCls:'opt-shape',
+      opts:withCorrect(c,pool,nOpts(qa),x=>x.n).map(o=>({html:balloonSVG(o.c), ok:o===c,
+        wrong:[{t:'Esse balão é '+o.n+'.'},{t:'Toca no balão '+c.n+'.'}]}))};
+  },
+  formas(){
+    const pool=SHAPES.slice(0, qa<=2?4 : qa<=3?6 : 8), s=fresh('formas',pool,x=>x.k), cols=shuffle(PALETTE);
+    const art=s.a==='a'? 'a '+s.n : 'o '+s.n;
+    return {prompt:'Onde está '+art+'?', say:[{t:'Onde está '+art+'?',r:.85}], right:[{t:(s.a==='a'?'Esta é ':'Este é ')+art+'.'}], optCls:'opt-shape',
+      opts:withCorrect(s,pool,nOpts(qa),x=>x.k).map((o,i)=>({html:shapeSVG(o.k, qa<=2? cols[0] : cols[i%cols.length]), ok:o===s,
+        wrong:[{t:(o.a==='a'?'Essa é a ':'Esse é o ')+o.n+'.'}]}))};
+  },
+  animais(){
+    const s=fresh('animais',SOUNDS,x=>x.k);
+    return {prompt:`Quem faz "${s.s}"?`, say:[{t:'Quem faz'},{t:s.s,r:.7}], right:[{t:s.n.charAt(0).toUpperCase()+s.n.slice(1)+' faz '+s.s+'.'}], optCls:'opt-img',
+      opts:withCorrect(s,SOUNDS,nOpts(qa),x=>x.k).map(o=>({html:art(o.k), ok:o===s,
+        wrong:[{t:o.n.charAt(0).toUpperCase()+o.n.slice(1)+' faz '+o.s+'.'},{t:'Quem faz '+s.s+'?'}]}))};
+  },
+  contar(){
+    const max= qa<=3?5 : qa<=4?6 : qa<=5?10 : 15, N=rint(qa>=5?3:1, max), it=fresh('contar',COUNTABLE,x=>x.k);
+    const q=`Quant${it.g==='f'?'as':'os'} ${it.p} há?`;
+    let html=`<div class="count${N>10?' many':''}">`; for(let i=0;i<N;i++) html+=`<div class="it">${art(it.k)}<b></b></div>`; html+='</div>';
+    return {prompt:q, say: qa<=4? [{t:q,r:.85},{t:'Toca neles para contar.',r:.9}] : [{t:q,r:.85}], vis:html,
+      right:[{t:`Há ${numWord(N,it.g)} ${N===1?it.s:it.p}.`}], optCls:'opt-txt',
+      opts:numOpts(N,nOpts(qa),[1,-1,2,-2],1,max+2).map(n=>({html:n, ok:n===N, wrong:[{t:numWord(n,it.g)+'? Conta outra vez.'}]})),
+      onVis(el){ let c=0; el.querySelectorAll('.it').forEach(x=>x.addEventListener('click',()=>{
+        if(x.classList.contains('done')) return; c++; x.classList.add('done'); x.querySelector('b').innerText=c;
+        stopSpeech(); speak(numWord(c,it.g),'pt-PT',1); })); }};
+  },
+  seq(){
+    const useNum = qa>=8 || (qa>=6 && Math.random()<.6) || (qa===5 && Math.random()<.3);
+    if(!useNum){
+      const pats = qa<=4? ['AB','AAB'] : qa<=5? ['AB','AAB','ABB','ABC'] : ['ABC','AABB','ABBC','AABC'];
+      const pat=pick(pats), shapes=shuffle(SHAPES.slice(0,6)), cols=shuffle(PALETTE);
+      const tok={}; [...new Set(pat)].forEach((L,i)=>tok[L]={k:shapes[i].k,c:cols[i]});
+      const show=Math.min(8, pat.length*2+(pat.length<=2?2:1)), ans=tok[pat[show%pat.length]];
+      let html='<div class="seq">'; for(let i=0;i<show;i++){ const t=tok[pat[i%pat.length]]; html+=`<div class="tile">${shapeSVG(t.k,t.c)}</div>`; }
+      html+='<div class="tile q">?</div></div>';
+      const opts=Object.values(tok).concat([{k:shapes[5].k,c:cols[5]}]).slice(0,Math.max(nOpts(qa),Object.keys(tok).length));
+      return {prompt:'O que vem a seguir?', say:[{t:'O que vem a seguir?',r:.85}], vis:html, right:[{t:'O padrão repete-se.'}], optCls:'opt-shape',
+        opts:shuffle(opts).map(o=>({html:shapeSVG(o.k,o.c), ok:o===ans, wrong:[{t:'Olha bem para o padrão.'}]}))};
+    }
+    let terms=[], rule='', step;
+    if(qa<=5){ step=1; const s=rint(1,5); terms=[0,1,2,3].map(i=>s+i); rule='Vai de um em um.'; }
+    else if(qa===6){ step=pick([1,2,5,10]); const s=step>=5? step*rint(0,3) : rint(0,10); terms=[0,1,2,3].map(i=>s+i*step); rule=`Vai de ${step} em ${step}.`; }
+    else {
+      const kind = qa>=8? pick(['up','down','double','up']) : pick(['up','up','down']);
+      step = qa===7? pick([2,3,5,10]) : pick([3,4,6,7,9,11,25]);
+      if(kind==='up'){ const s=rint(0,20); terms=[0,1,2,3].map(i=>s+i*step); rule=`Vai de ${step} em ${step}.`; }
+      if(kind==='down'){ const s=step*4+rint(0,20); terms=[0,1,2,3].map(i=>s-i*step); step=-step; rule=`Vai a descer de ${-step} em ${-step}.`; }
+      if(kind==='double'){ const s=rint(1,6); terms=[0,1,2,3].map(i=>s*2**i); rule='Cada número é o dobro do anterior.'; step=null; }
+    }
+    const last=terms[terms.length-1], ans= step==null? last*2 : last+step;
+    const html='<div class="seq">'+terms.map(t=>`<div class="tile">${t}</div>`).join('')+'<div class="tile q">?</div></div>';
+    const near= step==null? [last+(last-terms[2])-ans, 2, -2, last-ans] : [step, -step, 1, -1];
+    return {prompt:'Que número vem a seguir?', say:[{t:'Que número vem a seguir?',r:.85}], vis:html, right:[{t:`Vem o ${ans}. ${rule}`}], optCls:'opt-txt',
+      opts:numOpts(ans,nOpts(qa),near).map(n=>({html:n, ok:n===ans, wrong:[{t:'Ainda não. Vê de quanto em quanto avança.'}]}))};
+  },
+  ler(){
+    const it=fresh('ler',ITEMS,x=>x.k), n=nOpts(qa);
+    const word=w=> qa<=6? w.toUpperCase() : w.toLowerCase();
+    const others=ITEMS.filter(x=>x.pt!==it.pt);
+    const same=others.filter(x=>x.pt[0]===it.pt[0]);
+    const pool = qa>=6 && same.length>=n-1 ? same : qa<=5 ? others.filter(x=>x.pt[0]!==it.pt[0]) : others;
+    const opts=shuffle([it, ...shuffle(pool).slice(0,n-1)]);
+    return {prompt:'Qual é a palavra?', say:[{t:'Lê as palavras. Qual é a certa?',r:.85}], vis:`<div class="bigimg">${art(it.k)}</div>`,
+      right:[{t:it.pt+'.'}], optCls:'opt-txt word',
+      opts:opts.map(o=>({html:word(o.pt), ok:o===it, wrong:[{t:'Esta palavra diz '+o.pt+'.'},{t:'Tenta outra vez.'}]}))};
+  },
+  contas(){
+    let a,b,op;
+    if(qa<=6){ op='+'; a=rint(0,9); b=rint(1,10-a); }
+    else if(qa===7){ op=pick(['+','−']); if(op==='+'){ a=rint(2,15); b=rint(1,20-a); } else { a=rint(6,20); b=rint(1,a-1); } }
+    else if(qa===8){ op=pick(['+','−']); if(op==='+'){ a=rint(10,80); b=rint(5,99-a); } else { a=rint(25,99); b=rint(5,a-5); } }
+    else { op=pick(['+','−']);
+      if(op==='+'){ a=rint(100,700); b=rint(20,999-a); } else { a=rint(200,999); b=rint(20,a-50); }
+      if(qa===9){ a-=a%10; b-=b%10; if(!b) b=10; } }
+    const r= op==='+'? a+b : a-b, w= op==='+'? 'mais' : 'menos';
+    let vis=`<div><div class="eq">${a} ${op} ${b} = ?</div>`;
+    if(qa<=6){ const g=(n,c)=>`<div class="g ${c}">${'<i></i>'.repeat(n)}</div>`; vis+=`<div class="dots">${a?g(a,''):''}${a?'+':''}${g(b,'b')}</div>`; }
+    vis+='</div>';
+    const near= qa>=8? [1,-1,10,-10,2] : [1,-1,2,-2];
+    return {prompt:'Quanto é?', say:[{t:`Quanto é ${a} ${w} ${b}?`,r:.85}], vis, right:[{t:`${a} ${w} ${b} é ${r}.`}], optCls:'opt-txt',
+      opts:numOpts(r,nOpts(qa),near).map(n=>({html:n, ok:n===r, wrong:[{t:'Ainda não. Tenta outra vez.'}]}))};
+  },
+  horas(){
+    const ms= qa<=6? [0] : qa===7? [0,30] : qa===8? [0,15,30,45] : [0,5,10,15,20,25,30,35,40,45,50,55];
+    const h=rint(1,12), m=pick(ms), fmt=(H,M)=>`${H}:${String(M).padStart(2,'0')}`;
+    const hw=H=> H===1?'uma' : H===2?'duas' : String(H), pre=H=> H===1? 'É uma' : 'São '+hw(H);
+    const say= m===0? (h===1?'É uma hora.':`São ${hw(h)} horas.`) : m===30? pre(h)+' e meia.' : m===15? pre(h)+' e um quarto.' : `${pre(h)} e ${m}.`;
+    const right=fmt(h,m), set=new Set([right]);
+    const cand=shuffle([ m? fmt(Math.min(12,Math.max(1,m/5)), (h*5)%60) : null, fmt(h%12+1,m), fmt((h+10)%12+1,m), fmt(h,(m+30)%60), ms.length>2? fmt(h,(m+15)%60) : null ].filter(Boolean));
+    for(const c of cand){ if(set.size>=nOpts(qa)) break; set.add(c); }
+    while(set.size<nOpts(qa)) set.add(fmt(rint(1,12),pick(ms)));
+    return {prompt:'Que horas são?', say:[{t:'Que horas são?',r:.85}], vis:clockSVG(h,m), right:[{t:say}], optCls:'opt-txt',
+      opts:shuffle([...set]).map(s=>({html:s, ok:s===right, wrong:[{t:'O ponteiro pequeno mostra a hora, o grande os minutos.'}]}))};
+  },
+  tab(){
+    const tables= qa<=7? [2,5,10] : qa===8? [2,3,4,5,10] : [2,3,4,5,6,7,8,9,10];
+    const t=pick(tables), b=rint(1,10), div= qa>=9 && Math.random()<.35;
+    let eq,sayQ,r,near,rt;
+    if(div){ const p=t*b; eq=`${p} ÷ ${t} = ?`; sayQ=`Quanto é ${p} a dividir por ${t}?`; r=b; near=[1,-1,2,-2]; rt=`${p} a dividir por ${t} é ${b}.`; }
+    else { eq=`${t} × ${b} = ?`; sayQ=`Quanto é ${t} vezes ${b}?`; r=t*b; near=[t,-t,b,-b,1,-1]; rt=`${t} vezes ${b} é ${r}.`; }
+    return {prompt:'Quanto é?', say:[{t:sayQ,r:.85}], vis:`<div class="eq">${eq}</div>`, right:[{t:rt}], optCls:'opt-txt',
+      opts:numOpts(r,nOpts(qa),near,0).map(n=>({html:n, ok:n===r, wrong:[{t:'Ainda não. Tenta outra vez.'}]}))};
+  },
+  orto(){
+    const pool= qa<=7? ORTO1 : qa===8? ORTO1.concat(ORTO2.slice(0,10)) : ORTO2.concat(ORTO2,ORTO1);
+    const row=fresh('orto',pool,x=>x[0]), w=row[0];
+    return {prompt:'Como se escreve?', say:[{t:w,r:.75},{t:'Como se escreve?',r:.9}], vis:'<div class="eq" style="font-size:3rem">🔊</div>',
+      right:[{t:'Escreve-se assim: '+w+'.'}], optCls:'opt-txt word',
+      onVis(el){ el.onclick=()=>{ if(qz.solved) return; stopSpeech(); qz.busy=false; speakSeq([{t:w,r:.75}]); }; },
+      opts:shuffle(row.map((x,i)=>({html:x, ok:i===0, wrong:[{t:'Não se escreve assim.'},{t:w,r:.75}]})))};
+  }
+};
+
+function startQuiz(id){
+  const g=gameById(id); qz.id=id;
+  qa=Math.min(Math.max(AGE||g.ages[0], g.ages[0]), g.ages[1]);
+  document.getElementById('quiz-title').innerText=g.name;
+  document.getElementById('quiz-meter').dataset.meter=id; renderMeter(id);
+  newQuizRound();
+}
+function newQuizRound(){
+  if(!onScreen('g-quiz')) return;
+  qz.solved=false; qz.busy=false;
+  const q=QUIZ[qz.id](); qz.q=q;
+  const round=document.getElementById('quiz-round'); round.classList.remove('in');
+  document.getElementById('quiz-prompt').innerText=q.prompt;
+  const vis=document.getElementById('quiz-vis'); vis.innerHTML=q.vis||''; vis.onclick=null;
+  if(q.onVis) q.onVis(vis);
+  const box=document.getElementById('quiz-opts'); box.innerHTML=''; box.classList.toggle('four', q.opts.length===4);
+  q.opts.forEach(o=>{ const el=document.createElement('button'); el.className=q.optCls; el.innerHTML=o.html;
+    el.addEventListener('click',()=>chooseQuiz(el,o)); box.appendChild(el); });
+  requestAnimationFrame(()=>round.classList.add('in'));
+  setTimeout(()=>{ if(onScreen('g-quiz') && qz.q===q) speakSeq(q.say); }, 520);
+}
+document.getElementById('quiz-ear').addEventListener('click', ()=>{ if(qz.solved||!qz.q) return; stopSpeech(); qz.busy=false; speakSeq(qz.q.say); });
+function chooseQuiz(el,o){
+  if(qz.solved||qz.busy) return;
+  if(o.ok){
+    qz.solved=true; qz.busy=true;
+    el.classList.add('pick-right');
+    document.querySelectorAll('#quiz-opts > *').forEach(x=>{ if(x!==el) x.classList.add('dim'); });
+    celebrate();
+    const reward=addStar(qz.id);
+    stopSpeech();
+    speakSeq([{t:pick(PRAISE)}, ...qz.q.right], ()=> reward ? showReward(qz.id, newQuizRound, 'g-quiz') : setTimeout(newQuizRound, 900));
+  } else {
+    qz.busy=true;
+    el.classList.add('shake'); setTimeout(()=>el.classList.remove('shake'),450);
+    stopSpeech(); speakSeq(o.wrong||[{t:'Tenta outra vez.'}], ()=>{ qz.busy=false; });
+  }
+}
+
+/* =========================================================
+   MEMÓRIA (pares de cartas; número de pares cresce com a idade)
+   ========================================================= */
+const mem={open:[],lock:false,moves:0,pairs:0,total:0};
+const CARD_BACK='<svg viewBox="0 0 24 24"><polygon points="12,1.8 15,8.6 22.4,9.2 16.8,14.1 18.5,21.4 12,17.6 5.5,21.4 7.2,14.1 1.6,9.2 9,8.6" fill="#fff"/></svg>';
+function startMem(){
+  const a=Math.min(Math.max(AGE||3,3),10);
+  const P= a<=3? 3 : a<=5? 4 : a<=7? 6 : 8, cols= P===3? 3 : 4;
+  Object.assign(mem,{open:[],lock:false,moves:0,pairs:0,total:P,speakNames:a<=5});
+  const items=shuffle(ITEMS).slice(0,P), deck=shuffle([...items,...items]);
+  const grid=document.getElementById('mem-grid');
+  grid.style.gridTemplateColumns=`repeat(${cols},1fr)`;
+  grid.style.width = P===3? 'min(90vw,400px)' : P===4? 'min(94vw,480px)' : 'min(94vw,min(520px,calc(100vh - 230px)))';
+  grid.innerHTML=deck.map(it=>`<button class="mcard" data-k="${it.k}" aria-label="Carta"><div class="in"><div class="b">${CARD_BACK}</div><div class="f">${art(it.k)}</div></div></button>`).join('');
+  grid.querySelectorAll('.mcard').forEach(c=>c.addEventListener('click',()=>flipMem(c)));
+  memInfo(); stopSpeech(); speak('Encontra os pares iguais!');
+}
+function memInfo(){ document.getElementById('mem-info').innerText=`Pares: ${mem.pairs} de ${mem.total}  ·  Jogadas: ${mem.moves}`; }
+function flipMem(c){
+  if(mem.lock||c.classList.contains('open')) return;
+  c.classList.add('open'); mem.open.push(c);
+  if(mem.speakNames){ const it=ITEMS.find(x=>x.k===c.dataset.k); stopSpeech(); speak(it.pt); }
+  if(mem.open.length<2) return;
+  mem.moves++; const [a,b]=mem.open; mem.open=[];
+  if(a.dataset.k===b.dataset.k){
+    a.classList.add('matched'); b.classList.add('matched'); mem.pairs++; memInfo(); burst(10);
+    if(mem.pairs===mem.total){
+      addStar('mem'); celebrate();
+      setTimeout(()=>{ if(!onScreen('g-mem')) return; stopSpeech(); speak('Muito bem! Encontraste todos os pares!');
+        showWin({title:'Muito bem!', text:`Encontraste todos os pares em ${mem.moves} jogadas.`, nextLabel:'Jogar outra vez ▶', next:startMem}); }, 700);
+    }
+  } else {
+    memInfo(); mem.lock=true;
+    setTimeout(()=>{ a.classList.remove('open'); b.classList.remove('open'); mem.lock=false; }, 950);
+  }
 }
 </script>
 </body>
