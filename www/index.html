@@ -506,6 +506,7 @@
         <div class="seg" id="speed-seg">
             <button data-speed="muito">Muito calmo</button><button data-speed="calma">Calmo</button><button data-speed="normal">Normal</button>
         </div>
+        <p id="speed-note" style="margin:6px 0 0;font-size:.85rem;color:var(--muted);text-align:left">O ritmo aplica-se às vozes do dispositivo; a voz da app já foi gravada com um ritmo calmo.</p>
         <h3>Voz</h3>
         <div class="voices" id="voice-list"></div>
         <details class="tip" id="voice-tip">
@@ -1743,7 +1744,7 @@ function pickVoice(lang){
   const want = lang.startsWith('pt') ? 'pt' : 'en';
   const cand = voices.filter(v=>v.lang.toLowerCase().startsWith(want));
   if(!cand.length) return null;
-  if(want==='pt' && voicePref.uri){ const mine=cand.find(v=>v.voiceURI===voicePref.uri); if(mine) return mine; }
+  if(want==='pt' && voicePref.uri && voicePref.uri!=='app'){ const mine=cand.find(v=>v.voiceURI===voicePref.uri); if(mine) return mine; }
   const score = v=>{
     let s=voiceQuality(v);
     if(want==='pt'){ if(isPT(v)) s+=100; if(isBR(v)) s-=60; }
@@ -1760,9 +1761,73 @@ function calmText(t){ return String(t).replace(/!/g,'.').replace(/\s+/g,' ').tri
    por isso nenhuma frase é cortada a meio. */
 /* cada interrupção invalida as sequências em curso (não continuam depois de canceladas) */
 let speechGen=0;
-function stopSpeech(){ speechGen++; try{ synth && synth.cancel(); }catch(e){} }
+function stopSpeech(){ speechGen++; stopClips(); try{ synth && synth.cancel(); }catch(e){} }
+/* =========================================================
+   VOZ DA APP (áudio gravado: Raquel, pt-PT, Azure Neural)
+   As frases dividem-se em pedaços reutilizáveis: texto entre números e cada
+   número (0–1000) é um clip. Se todos os pedaços existirem, tocam seguidos
+   sem falhas (Web Audio); senão usa-se a voz do dispositivo para essa frase.
+   ========================================================= */
+const AUD={ids:null, voice:''};
+/* id estável de um pedaço (FNV-1a 32 bits); o script de geração usa este mesmo id */
+function clipId(key){ let h=0x811c9dc5; for(let i=0;i<key.length;i++){ h^=key.charCodeAt(i); h=Math.imul(h,0x01000193)>>>0; } return h.toString(16).padStart(8,'0'); }
+const clipLang=lang=> lang.startsWith('en')? 'en' : 'pt';
+/* divide uma frase em pedaços: [{t:'Quanto é', gap:0}, {t:'347'}, {t:'mais'}, ...] */
+function speechChunks(text){
+  const out=[];
+  calmText(text).split(/(\d+)/).forEach(part=>{
+    if(!part) return;
+    if(/^\d+$/.test(part)){ out.push({t:part, gap:0.05}); return; }
+    const lead=part.match(/^[\s.,;:?!…]*/)[0], t=part.slice(lead.length).trim();
+    const gap= /[.?!…]/.test(lead)? 0.32 : /[,;:]/.test(lead)? 0.14 : 0.05;
+    if(/[A-Za-zÀ-ÿ]/.test(t)) out.push({t, gap}); else if(out.length && gap>0.05) out[out.length-1].tail=gap;
+  });
+  return out;
+}
+const chunkKey=(lang,t)=> clipLang(lang)+'|'+t.toLowerCase();
+fetch('audio/index.json').then(r=>r.ok? r.json() : null).then(j=>{ if(j&&j.ids){ AUD.ids=new Set(j.ids); AUD.voice=j.voice||''; } }).catch(()=>{});
+const useAppVoice=()=> !!AUD.ids && (!voicePref.uri || voicePref.uri==='app');
+const AC=window.AudioContext||window.webkitAudioContext; let actx=null;
+function audioCtx(){ if(!actx&&AC){ try{ actx=new AC(); }catch(e){} } if(actx&&actx.state==='suspended') actx.resume(); return actx; }
+/* desbloqueia o áudio no primeiro toque (iOS/Android exigem um gesto) */
+['pointerdown','touchstart','keydown'].forEach(ev=>document.addEventListener(ev, audioCtx, {capture:true, passive:true}));
+const bufCache=new Map();                         /* pequena cache LRU de clips descodificados */
+function loadClip(path){
+  if(bufCache.has(path)){ const p=bufCache.get(path); bufCache.delete(path); bufCache.set(path,p); return p; }
+  const p=fetch(path).then(r=>{ if(!r.ok) throw new Error('clip'); return r.arrayBuffer(); })
+    .then(b=>new Promise((ok,ko)=>audioCtx().decodeAudioData(b,ok,ko)));
+  p.catch(()=>bufCache.delete(path));
+  bufCache.set(path,p); if(bufCache.size>160) bufCache.delete(bufCache.keys().next().value);
+  return p;
+}
+let liveSources=[];
+function stopClips(){ liveSources.forEach(s=>{ try{ s.stop(); }catch(e){} }); liveSources=[]; }
+/* tenta dizer com a voz da app; devolve false se faltar algum pedaço (usa-se TTS) */
+function speakClips(text, lang, onDone, onFail){
+  if(!useAppVoice() || !audioCtx()) return false;
+  const parts=speechChunks(text); if(!parts.length) return false;
+  const ids=parts.map(p=>clipId(chunkKey(lang,p.t)));
+  if(!ids.every(id=>AUD.ids.has(id))) return false;
+  const gen=speechGen, dir=clipLang(lang);
+  Promise.all(ids.map(id=>loadClip(`audio/${dir}/${id}.mp3`))).then(bufs=>{
+    if(gen!==speechGen) return;
+    const ctx=audioCtx(); let t=ctx.currentTime+0.03;
+    bufs.forEach((b,i)=>{
+      if(i) t+= Math.max(parts[i].gap, parts[i-1].tail||0);
+      const src=ctx.createBufferSource(); src.buffer=b; src.connect(ctx.destination); src.start(t); t+=b.duration; liveSources.push(src);
+      if(i===bufs.length-1) src.onended=()=>{ liveSources=liveSources.filter(x=>!bufs.includes(x.buffer)); if(gen===speechGen && onDone) onDone(); };
+    });
+  }).catch(()=>{ if(gen===speechGen) onFail(); });
+  return true;
+}
 function speak(text, lang='pt-PT', rate=0.9, onDone, forceVoice){
-  if(!text||muted||!synth){ if(onDone) setTimeout(onDone, muted&&text? 500 : 0); return; }
+  if(!text||muted){ if(onDone) setTimeout(onDone, muted&&text? 500 : 0); return; }
+  if(!forceVoice && speakClips(text, lang, onDone, ()=>speakTTS(text, lang, rate, onDone))) return;
+  speakTTS(text, lang, rate, onDone, forceVoice);
+}
+/* voz do dispositivo (Web Speech) — reserva quando falta áudio ou por escolha dos pais */
+function speakTTS(text, lang='pt-PT', rate=0.9, onDone, forceVoice){
+  if(!synth){ if(onDone) setTimeout(onDone, 0); return; }
   const t=calmText(text), r=Math.min(1.15, Math.max(0.68, rate*(SPEEDS[voicePref.speed]||0.96)));
   const u=new SpeechSynthesisUtterance(t); const v=forceVoice||pickVoice(lang); if(v) u.voice=v;
   u.lang= v? v.lang : lang; u.rate=r; u.pitch=1.0;
@@ -1890,15 +1955,21 @@ function renderVoiceSheet(){
   loadVoices();
   const list=voices.filter(v=>v.lang.toLowerCase().startsWith('pt'))
     .sort((a,b)=>(isPT(b)-isPT(a)) || (voiceQuality(b)-voiceQuality(a)));
-  const cur=pickVoice('pt-PT'), box=document.getElementById('voice-list');
-  if(!list.length){ box.innerHTML='<p style="margin:0;color:var(--muted)">Este dispositivo não tem nenhuma voz em português. Vejam as instruções abaixo.</p>'; document.getElementById('voice-tip').open=true; return; }
-  box.innerHTML=list.map((v,i)=>`<button class="vrow${cur&&v.voiceURI===cur.voiceURI?' on':''}" data-i="${i}">
+  const cur= useAppVoice()? null : pickVoice('pt-PT'), box=document.getElementById('voice-list');
+  const appRow = AUD.ids? `<button class="vrow${useAppVoice()?' on':''}" data-app="1"><span class="vn">Raquel<small>Voz da app · funciona sem Internet</small></span>
+      <span class="tag q">Recomendada</span><span class="tag pt">Portugal</span><span class="play">▶</span></button>` : '';
+  document.getElementById('speed-seg').style.opacity = useAppVoice()? .45 : 1;
+  document.getElementById('speed-note').style.display = useAppVoice()? '' : 'none';
+  if(!list.length && !appRow){ box.innerHTML='<p style="margin:0;color:var(--muted)">Este dispositivo não tem nenhuma voz em português. Vejam as instruções abaixo.</p>'; document.getElementById('voice-tip').open=true; return; }
+  box.innerHTML=appRow+(appRow&&list.length? '<div style="font-size:.85rem;color:var(--muted);font-weight:700;margin:6px 2px 0">Vozes do dispositivo</div>' : '')+list.map((v,i)=>`<button class="vrow${cur&&v.voiceURI===cur.voiceURI?' on':''}" data-i="${i}">
       <span class="vn">${voiceLabel(v)}<small>${v.localService===false?'Na Internet':'No dispositivo'}</small></span>
       ${voiceQuality(v)>=40?'<span class="tag q">Natural</span>':''}
       <span class="tag ${isPT(v)?'pt':'br'}">${isPT(v)?'Portugal':isBR(v)?'Brasil':v.lang}</span><span class="play">▶</span></button>`).join('');
-  box.querySelectorAll('.vrow').forEach(r=>r.addEventListener('click',()=>{
+  const app=box.querySelector('[data-app]');
+  if(app) app.addEventListener('click',()=>{ voicePref.uri='app'; localStorage.setItem('ab.voice','app'); renderVoiceSheet(); if(!muted){ stopSpeech(); speak(SAMPLE); } });
+  box.querySelectorAll('.vrow:not([data-app])').forEach(r=>r.addEventListener('click',()=>{
     const v=list[+r.dataset.i]; voicePref.uri=v.voiceURI; localStorage.setItem('ab.voice',v.voiceURI);
-    box.querySelectorAll('.vrow').forEach(x=>x.classList.toggle('on',x===r));
+    box.querySelectorAll('.vrow').forEach(x=>x.classList.toggle('on',x===r)); renderVoiceSheet();
     if(muted) return; stopSpeech(); speak(SAMPLE,'pt-PT',0.9,null,v);
   }));
   if(!list.some(isPT)) document.getElementById('voice-tip').open=true;

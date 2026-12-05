@@ -1,0 +1,8357 @@
+[
+ {
+  "id": "81118cd6",
+  "lang": "en",
+  "text": "apple"
+ },
+ {
+  "id": "506af593",
+  "lang": "en",
+  "text": "ball"
+ },
+ {
+  "id": "1a1dce7d",
+  "lang": "en",
+  "text": "balloon"
+ },
+ {
+  "id": "dc13b58f",
+  "lang": "en",
+  "text": "banana"
+ },
+ {
+  "id": "359ac1ce",
+  "lang": "en",
+  "text": "bee"
+ },
+ {
+  "id": "028d85bf",
+  "lang": "en",
+  "text": "bell"
+ },
+ {
+  "id": "558ce123",
+  "lang": "en",
+  "text": "bicycle"
+ },
+ {
+  "id": "c28efb25",
+  "lang": "en",
+  "text": "butterfly"
+ },
+ {
+  "id": "8372822c",
+  "lang": "en",
+  "text": "car"
+ },
+ {
+  "id": "81727f06",
+  "lang": "en",
+  "text": "cat"
+ },
+ {
+  "id": "65f53317",
+  "lang": "en",
+  "text": "cloud"
+ },
+ {
+  "id": "808c1559",
+  "lang": "en",
+  "text": "cow"
+ },
+ {
+  "id": "e4f4ba5d",
+  "lang": "en",
+  "text": "dinosaur"
+ },
+ {
+  "id": "91b134a0",
+  "lang": "en",
+  "text": "dog"
+ },
+ {
+  "id": "d33d9fc6",
+  "lang": "en",
+  "text": "drum"
+ },
+ {
+  "id": "e759e7db",
+  "lang": "en",
+  "text": "duck"
+ },
+ {
+  "id": "46f47804",
+  "lang": "en",
+  "text": "fish"
+ },
+ {
+  "id": "c2e7f949",
+  "lang": "en",
+  "text": "flower"
+ },
+ {
+  "id": "eec2c5b8",
+  "lang": "en",
+  "text": "frog"
+ },
+ {
+  "id": "74f4019a",
+  "lang": "en",
+  "text": "giraffe"
+ },
+ {
+  "id": "7058b48c",
+  "lang": "en",
+  "text": "guitar"
+ },
+ {
+  "id": "e3eccc66",
+  "lang": "en",
+  "text": "heart"
+ },
+ {
+  "id": "9e766612",
+  "lang": "en",
+  "text": "house"
+ },
+ {
+  "id": "9fe2b737",
+  "lang": "en",
+  "text": "ice cream"
+ },
+ {
+  "id": "6fa6c5cd",
+  "lang": "en",
+  "text": "king"
+ },
+ {
+  "id": "bd91a2f9",
+  "lang": "en",
+  "text": "lemon"
+ },
+ {
+  "id": "16dd2a64",
+  "lang": "en",
+  "text": "lion"
+ },
+ {
+  "id": "3edf90cf",
+  "lang": "en",
+  "text": "moon"
+ },
+ {
+  "id": "68a5a2e1",
+  "lang": "en",
+  "text": "mouse"
+ },
+ {
+  "id": "b37ab8ca",
+  "lang": "en",
+  "text": "penguin"
+ },
+ {
+  "id": "bd1b47de",
+  "lang": "en",
+  "text": "pig"
+ },
+ {
+  "id": "ab43eba6",
+  "lang": "en",
+  "text": "robot"
+ },
+ {
+  "id": "f9c92b1f",
+  "lang": "en",
+  "text": "seal"
+ },
+ {
+  "id": "8db4c917",
+  "lang": "en",
+  "text": "shark"
+ },
+ {
+  "id": "4fd8108a",
+  "lang": "en",
+  "text": "star"
+ },
+ {
+  "id": "45f0ebfb",
+  "lang": "en",
+  "text": "strawberry"
+ },
+ {
+  "id": "474c42e4",
+  "lang": "en",
+  "text": "sun"
+ },
+ {
+  "id": "7463e695",
+  "lang": "en",
+  "text": "tiger"
+ },
+ {
+  "id": "8ea771be",
+  "lang": "en",
+  "text": "tree"
+ },
+ {
+  "id": "bfa22b46",
+  "lang": "en",
+  "text": "wolf"
+ },
+ {
+  "id": "3e52c5d5",
+  "lang": "pt",
+  "text": "0"
+ },
+ {
+  "id": "3d52c442",
+  "lang": "pt",
+  "text": "1"
+ },
+ {
+  "id": "fb4b3f76",
+  "lang": "pt",
+  "text": "10"
+ },
+ {
+  "id": "dd749b32",
+  "lang": "pt",
+  "text": "100"
+ },
+ {
+  "id": "a0900426",
+  "lang": "pt",
+  "text": "1000"
+ },
+ {
+  "id": "de749cc5",
+  "lang": "pt",
+  "text": "101"
+ },
+ {
+  "id": "db74980c",
+  "lang": "pt",
+  "text": "102"
+ },
+ {
+  "id": "dc74999f",
+  "lang": "pt",
+  "text": "103"
+ },
+ {
+  "id": "d97494e6",
+  "lang": "pt",
+  "text": "104"
+ },
+ {
+  "id": "da749679",
+  "lang": "pt",
+  "text": "105"
+ },
+ {
+  "id": "d77491c0",
+  "lang": "pt",
+  "text": "106"
+ },
+ {
+  "id": "d8749353",
+  "lang": "pt",
+  "text": "107"
+ },
+ {
+  "id": "e574a7ca",
+  "lang": "pt",
+  "text": "108"
+ },
+ {
+  "id": "e674a95d",
+  "lang": "pt",
+  "text": "109"
+ },
+ {
+  "id": "fc4b4109",
+  "lang": "pt",
+  "text": "11"
+ },
+ {
+  "id": "6377acbb",
+  "lang": "pt",
+  "text": "110"
+ },
+ {
+  "id": "6277ab28",
+  "lang": "pt",
+  "text": "111"
+ },
+ {
+  "id": "6577afe1",
+  "lang": "pt",
+  "text": "112"
+ },
+ {
+  "id": "6477ae4e",
+  "lang": "pt",
+  "text": "113"
+ },
+ {
+  "id": "6777b307",
+  "lang": "pt",
+  "text": "114"
+ },
+ {
+  "id": "6677b174",
+  "lang": "pt",
+  "text": "115"
+ },
+ {
+  "id": "6977b62d",
+  "lang": "pt",
+  "text": "116"
+ },
+ {
+  "id": "6877b49a",
+  "lang": "pt",
+  "text": "117"
+ },
+ {
+  "id": "5b77a023",
+  "lang": "pt",
+  "text": "118"
+ },
+ {
+  "id": "5a779e90",
+  "lang": "pt",
+  "text": "119"
+ },
+ {
+  "id": "f94b3c50",
+  "lang": "pt",
+  "text": "12"
+ },
+ {
+  "id": "d1700b20",
+  "lang": "pt",
+  "text": "120"
+ },
+ {
+  "id": "d2700cb3",
+  "lang": "pt",
+  "text": "121"
+ },
+ {
+  "id": "d3700e46",
+  "lang": "pt",
+  "text": "122"
+ },
+ {
+  "id": "d4700fd9",
+  "lang": "pt",
+  "text": "123"
+ },
+ {
+  "id": "d570116c",
+  "lang": "pt",
+  "text": "124"
+ },
+ {
+  "id": "d67012ff",
+  "lang": "pt",
+  "text": "125"
+ },
+ {
+  "id": "d7701492",
+  "lang": "pt",
+  "text": "126"
+ },
+ {
+  "id": "d8701625",
+  "lang": "pt",
+  "text": "127"
+ },
+ {
+  "id": "d97017b8",
+  "lang": "pt",
+  "text": "128"
+ },
+ {
+  "id": "da70194b",
+  "lang": "pt",
+  "text": "129"
+ },
+ {
+  "id": "fa4b3de3",
+  "lang": "pt",
+  "text": "13"
+ },
+ {
+  "id": "d7725329",
+  "lang": "pt",
+  "text": "130"
+ },
+ {
+  "id": "d6725196",
+  "lang": "pt",
+  "text": "131"
+ },
+ {
+  "id": "d5725003",
+  "lang": "pt",
+  "text": "132"
+ },
+ {
+  "id": "d4724e70",
+  "lang": "pt",
+  "text": "133"
+ },
+ {
+  "id": "db725975",
+  "lang": "pt",
+  "text": "134"
+ },
+ {
+  "id": "da7257e2",
+  "lang": "pt",
+  "text": "135"
+ },
+ {
+  "id": "d972564f",
+  "lang": "pt",
+  "text": "136"
+ },
+ {
+  "id": "d87254bc",
+  "lang": "pt",
+  "text": "137"
+ },
+ {
+  "id": "df725fc1",
+  "lang": "pt",
+  "text": "138"
+ },
+ {
+  "id": "de725e2e",
+  "lang": "pt",
+  "text": "139"
+ },
+ {
+  "id": "ff4b45c2",
+  "lang": "pt",
+  "text": "14"
+ },
+ {
+  "id": "d57f1bf6",
+  "lang": "pt",
+  "text": "140"
+ },
+ {
+  "id": "d67f1d89",
+  "lang": "pt",
+  "text": "141"
+ },
+ {
+  "id": "d37f18d0",
+  "lang": "pt",
+  "text": "142"
+ },
+ {
+  "id": "d47f1a63",
+  "lang": "pt",
+  "text": "143"
+ },
+ {
+  "id": "d97f2242",
+  "lang": "pt",
+  "text": "144"
+ },
+ {
+  "id": "da7f23d5",
+  "lang": "pt",
+  "text": "145"
+ },
+ {
+  "id": "d77f1f1c",
+  "lang": "pt",
+  "text": "146"
+ },
+ {
+  "id": "d87f20af",
+  "lang": "pt",
+  "text": "147"
+ },
+ {
+  "id": "dd7f288e",
+  "lang": "pt",
+  "text": "148"
+ },
+ {
+  "id": "de7f2a21",
+  "lang": "pt",
+  "text": "149"
+ },
+ {
+  "id": "004b4755",
+  "lang": "pt",
+  "text": "15"
+ },
+ {
+  "id": "db8163ff",
+  "lang": "pt",
+  "text": "150"
+ },
+ {
+  "id": "da81626c",
+  "lang": "pt",
+  "text": "151"
+ },
+ {
+  "id": "dd816725",
+  "lang": "pt",
+  "text": "152"
+ },
+ {
+  "id": "dc816592",
+  "lang": "pt",
+  "text": "153"
+ },
+ {
+  "id": "d7815db3",
+  "lang": "pt",
+  "text": "154"
+ },
+ {
+  "id": "d6815c20",
+  "lang": "pt",
+  "text": "155"
+ },
+ {
+  "id": "d98160d9",
+  "lang": "pt",
+  "text": "156"
+ },
+ {
+  "id": "d8815f46",
+  "lang": "pt",
+  "text": "157"
+ },
+ {
+  "id": "e3817097",
+  "lang": "pt",
+  "text": "158"
+ },
+ {
+  "id": "e2816f04",
+  "lang": "pt",
+  "text": "159"
+ },
+ {
+  "id": "fd4b429c",
+  "lang": "pt",
+  "text": "16"
+ },
+ {
+  "id": "6979f4c4",
+  "lang": "pt",
+  "text": "160"
+ },
+ {
+  "id": "6a79f657",
+  "lang": "pt",
+  "text": "161"
+ },
+ {
+  "id": "6b79f7ea",
+  "lang": "pt",
+  "text": "162"
+ },
+ {
+  "id": "6c79f97d",
+  "lang": "pt",
+  "text": "163"
+ },
+ {
+  "id": "6579ee78",
+  "lang": "pt",
+  "text": "164"
+ },
+ {
+  "id": "6679f00b",
+  "lang": "pt",
+  "text": "165"
+ },
+ {
+  "id": "6779f19e",
+  "lang": "pt",
+  "text": "166"
+ },
+ {
+  "id": "6879f331",
+  "lang": "pt",
+  "text": "167"
+ },
+ {
+  "id": "6179e82c",
+  "lang": "pt",
+  "text": "168"
+ },
+ {
+  "id": "6279e9bf",
+  "lang": "pt",
+  "text": "169"
+ },
+ {
+  "id": "fe4b442f",
+  "lang": "pt",
+  "text": "17"
+ },
+ {
+  "id": "6f7c3ccd",
+  "lang": "pt",
+  "text": "170"
+ },
+ {
+  "id": "6e7c3b3a",
+  "lang": "pt",
+  "text": "171"
+ },
+ {
+  "id": "6d7c39a7",
+  "lang": "pt",
+  "text": "172"
+ },
+ {
+  "id": "6c7c3814",
+  "lang": "pt",
+  "text": "173"
+ },
+ {
+  "id": "6b7c3681",
+  "lang": "pt",
+  "text": "174"
+ },
+ {
+  "id": "6a7c34ee",
+  "lang": "pt",
+  "text": "175"
+ },
+ {
+  "id": "697c335b",
+  "lang": "pt",
+  "text": "176"
+ },
+ {
+  "id": "687c31c8",
+  "lang": "pt",
+  "text": "177"
+ },
+ {
+  "id": "677c3035",
+  "lang": "pt",
+  "text": "178"
+ },
+ {
+  "id": "667c2ea2",
+  "lang": "pt",
+  "text": "179"
+ },
+ {
+  "id": "034b4c0e",
+  "lang": "pt",
+  "text": "18"
+ },
+ {
+  "id": "6d89059a",
+  "lang": "pt",
+  "text": "180"
+ },
+ {
+  "id": "6e89072d",
+  "lang": "pt",
+  "text": "181"
+ },
+ {
+  "id": "6b890274",
+  "lang": "pt",
+  "text": "182"
+ },
+ {
+  "id": "6c890407",
+  "lang": "pt",
+  "text": "183"
+ },
+ {
+  "id": "6988ff4e",
+  "lang": "pt",
+  "text": "184"
+ },
+ {
+  "id": "6a8900e1",
+  "lang": "pt",
+  "text": "185"
+ },
+ {
+  "id": "6788fc28",
+  "lang": "pt",
+  "text": "186"
+ },
+ {
+  "id": "6888fdbb",
+  "lang": "pt",
+  "text": "187"
+ },
+ {
+  "id": "6588f902",
+  "lang": "pt",
+  "text": "188"
+ },
+ {
+  "id": "6688fa95",
+  "lang": "pt",
+  "text": "189"
+ },
+ {
+  "id": "044b4da1",
+  "lang": "pt",
+  "text": "19"
+ },
+ {
+  "id": "538b1b43",
+  "lang": "pt",
+  "text": "190"
+ },
+ {
+  "id": "528b19b0",
+  "lang": "pt",
+  "text": "191"
+ },
+ {
+  "id": "558b1e69",
+  "lang": "pt",
+  "text": "192"
+ },
+ {
+  "id": "548b1cd6",
+  "lang": "pt",
+  "text": "193"
+ },
+ {
+  "id": "578b218f",
+  "lang": "pt",
+  "text": "194"
+ },
+ {
+  "id": "568b1ffc",
+  "lang": "pt",
+  "text": "195"
+ },
+ {
+  "id": "598b24b5",
+  "lang": "pt",
+  "text": "196"
+ },
+ {
+  "id": "588b2322",
+  "lang": "pt",
+  "text": "197"
+ },
+ {
+  "id": "5b8b27db",
+  "lang": "pt",
+  "text": "198"
+ },
+ {
+  "id": "5a8b2648",
+  "lang": "pt",
+  "text": "199"
+ },
+ {
+  "id": "3c52c2af",
+  "lang": "pt",
+  "text": "2"
+ },
+ {
+  "id": "9548604d",
+  "lang": "pt",
+  "text": "20"
+ },
+ {
+  "id": "7defe4c7",
+  "lang": "pt",
+  "text": "200"
+ },
+ {
+  "id": "7cefe334",
+  "lang": "pt",
+  "text": "201"
+ },
+ {
+  "id": "7fefe7ed",
+  "lang": "pt",
+  "text": "202"
+ },
+ {
+  "id": "7eefe65a",
+  "lang": "pt",
+  "text": "203"
+ },
+ {
+  "id": "79efde7b",
+  "lang": "pt",
+  "text": "204"
+ },
+ {
+  "id": "78efdce8",
+  "lang": "pt",
+  "text": "205"
+ },
+ {
+  "id": "7befe1a1",
+  "lang": "pt",
+  "text": "206"
+ },
+ {
+  "id": "7aefe00e",
+  "lang": "pt",
+  "text": "207"
+ },
+ {
+  "id": "75efd82f",
+  "lang": "pt",
+  "text": "208"
+ },
+ {
+  "id": "74efd69c",
+  "lang": "pt",
+  "text": "209"
+ },
+ {
+  "id": "94485eba",
+  "lang": "pt",
+  "text": "21"
+ },
+ {
+  "id": "f7ecd33e",
+  "lang": "pt",
+  "text": "210"
+ },
+ {
+  "id": "f8ecd4d1",
+  "lang": "pt",
+  "text": "211"
+ },
+ {
+  "id": "f5ecd018",
+  "lang": "pt",
+  "text": "212"
+ },
+ {
+  "id": "f6ecd1ab",
+  "lang": "pt",
+  "text": "213"
+ },
+ {
+  "id": "fbecd98a",
+  "lang": "pt",
+  "text": "214"
+ },
+ {
+  "id": "fcecdb1d",
+  "lang": "pt",
+  "text": "215"
+ },
+ {
+  "id": "f9ecd664",
+  "lang": "pt",
+  "text": "216"
+ },
+ {
+  "id": "faecd7f7",
+  "lang": "pt",
+  "text": "217"
+ },
+ {
+  "id": "efecc6a6",
+  "lang": "pt",
+  "text": "218"
+ },
+ {
+  "id": "f0ecc839",
+  "lang": "pt",
+  "text": "219"
+ },
+ {
+  "id": "93485d27",
+  "lang": "pt",
+  "text": "22"
+ },
+ {
+  "id": "f1ea8b35",
+  "lang": "pt",
+  "text": "220"
+ },
+ {
+  "id": "f0ea89a2",
+  "lang": "pt",
+  "text": "221"
+ },
+ {
+  "id": "efea880f",
+  "lang": "pt",
+  "text": "222"
+ },
+ {
+  "id": "eeea867c",
+  "lang": "pt",
+  "text": "223"
+ },
+ {
+  "id": "edea84e9",
+  "lang": "pt",
+  "text": "224"
+ },
+ {
+  "id": "ecea8356",
+  "lang": "pt",
+  "text": "225"
+ },
+ {
+  "id": "ebea81c3",
+  "lang": "pt",
+  "text": "226"
+ },
+ {
+  "id": "eaea8030",
+  "lang": "pt",
+  "text": "227"
+ },
+ {
+  "id": "f9ea97cd",
+  "lang": "pt",
+  "text": "228"
+ },
+ {
+  "id": "f8ea963a",
+  "lang": "pt",
+  "text": "229"
+ },
+ {
+  "id": "92485b94",
+  "lang": "pt",
+  "text": "23"
+ },
+ {
+  "id": "ebe8432c",
+  "lang": "pt",
+  "text": "230"
+ },
+ {
+  "id": "ece844bf",
+  "lang": "pt",
+  "text": "231"
+ },
+ {
+  "id": "ede84652",
+  "lang": "pt",
+  "text": "232"
+ },
+ {
+  "id": "eee847e5",
+  "lang": "pt",
+  "text": "233"
+ },
+ {
+  "id": "e7e83ce0",
+  "lang": "pt",
+  "text": "234"
+ },
+ {
+  "id": "e8e83e73",
+  "lang": "pt",
+  "text": "235"
+ },
+ {
+  "id": "e9e84006",
+  "lang": "pt",
+  "text": "236"
+ },
+ {
+  "id": "eae84199",
+  "lang": "pt",
+  "text": "237"
+ },
+ {
+  "id": "f3e84fc4",
+  "lang": "pt",
+  "text": "238"
+ },
+ {
+  "id": "f4e85157",
+  "lang": "pt",
+  "text": "239"
+ },
+ {
+  "id": "91485a01",
+  "lang": "pt",
+  "text": "24"
+ },
+ {
+  "id": "e5e5fb23",
+  "lang": "pt",
+  "text": "240"
+ },
+ {
+  "id": "e4e5f990",
+  "lang": "pt",
+  "text": "241"
+ },
+ {
+  "id": "e7e5fe49",
+  "lang": "pt",
+  "text": "242"
+ },
+ {
+  "id": "e6e5fcb6",
+  "lang": "pt",
+  "text": "243"
+ },
+ {
+  "id": "e9e6016f",
+  "lang": "pt",
+  "text": "244"
+ },
+ {
+  "id": "e8e5ffdc",
+  "lang": "pt",
+  "text": "245"
+ },
+ {
+  "id": "ebe60495",
+  "lang": "pt",
+  "text": "246"
+ },
+ {
+  "id": "eae60302",
+  "lang": "pt",
+  "text": "247"
+ },
+ {
+  "id": "ede607bb",
+  "lang": "pt",
+  "text": "248"
+ },
+ {
+  "id": "ece60628",
+  "lang": "pt",
+  "text": "249"
+ },
+ {
+  "id": "9048586e",
+  "lang": "pt",
+  "text": "25"
+ },
+ {
+  "id": "7fe31bfa",
+  "lang": "pt",
+  "text": "250"
+ },
+ {
+  "id": "80e31d8d",
+  "lang": "pt",
+  "text": "251"
+ },
+ {
+  "id": "7de318d4",
+  "lang": "pt",
+  "text": "252"
+ },
+ {
+  "id": "7ee31a67",
+  "lang": "pt",
+  "text": "253"
+ },
+ {
+  "id": "7be315ae",
+  "lang": "pt",
+  "text": "254"
+ },
+ {
+  "id": "7ce31741",
+  "lang": "pt",
+  "text": "255"
+ },
+ {
+  "id": "79e31288",
+  "lang": "pt",
+  "text": "256"
+ },
+ {
+  "id": "7ae3141b",
+  "lang": "pt",
+  "text": "257"
+ },
+ {
+  "id": "77e30f62",
+  "lang": "pt",
+  "text": "258"
+ },
+ {
+  "id": "78e310f5",
+  "lang": "pt",
+  "text": "259"
+ },
+ {
+  "id": "8f4856db",
+  "lang": "pt",
+  "text": "26"
+ },
+ {
+  "id": "79e0d3f1",
+  "lang": "pt",
+  "text": "260"
+ },
+ {
+  "id": "78e0d25e",
+  "lang": "pt",
+  "text": "261"
+ },
+ {
+  "id": "77e0d0cb",
+  "lang": "pt",
+  "text": "262"
+ },
+ {
+  "id": "76e0cf38",
+  "lang": "pt",
+  "text": "263"
+ },
+ {
+  "id": "7de0da3d",
+  "lang": "pt",
+  "text": "264"
+ },
+ {
+  "id": "7ce0d8aa",
+  "lang": "pt",
+  "text": "265"
+ },
+ {
+  "id": "7be0d717",
+  "lang": "pt",
+  "text": "266"
+ },
+ {
+  "id": "7ae0d584",
+  "lang": "pt",
+  "text": "267"
+ },
+ {
+  "id": "71e0c759",
+  "lang": "pt",
+  "text": "268"
+ },
+ {
+  "id": "70e0c5c6",
+  "lang": "pt",
+  "text": "269"
+ },
+ {
+  "id": "8e485548",
+  "lang": "pt",
+  "text": "27"
+ },
+ {
+  "id": "73de8be8",
+  "lang": "pt",
+  "text": "270"
+ },
+ {
+  "id": "74de8d7b",
+  "lang": "pt",
+  "text": "271"
+ },
+ {
+  "id": "75de8f0e",
+  "lang": "pt",
+  "text": "272"
+ },
+ {
+  "id": "76de90a1",
+  "lang": "pt",
+  "text": "273"
+ },
+ {
+  "id": "77de9234",
+  "lang": "pt",
+  "text": "274"
+ },
+ {
+  "id": "78de93c7",
+  "lang": "pt",
+  "text": "275"
+ },
+ {
+  "id": "79de955a",
+  "lang": "pt",
+  "text": "276"
+ },
+ {
+  "id": "7ade96ed",
+  "lang": "pt",
+  "text": "277"
+ },
+ {
+  "id": "6bde7f50",
+  "lang": "pt",
+  "text": "278"
+ },
+ {
+  "id": "6cde80e3",
+  "lang": "pt",
+  "text": "279"
+ },
+ {
+  "id": "8d4853b5",
+  "lang": "pt",
+  "text": "28"
+ },
+ {
+  "id": "eddb7a5f",
+  "lang": "pt",
+  "text": "280"
+ },
+ {
+  "id": "ecdb78cc",
+  "lang": "pt",
+  "text": "281"
+ },
+ {
+  "id": "efdb7d85",
+  "lang": "pt",
+  "text": "282"
+ },
+ {
+  "id": "eedb7bf2",
+  "lang": "pt",
+  "text": "283"
+ },
+ {
+  "id": "e9db7413",
+  "lang": "pt",
+  "text": "284"
+ },
+ {
+  "id": "e8db7280",
+  "lang": "pt",
+  "text": "285"
+ },
+ {
+  "id": "ebdb7739",
+  "lang": "pt",
+  "text": "286"
+ },
+ {
+  "id": "eadb75a6",
+  "lang": "pt",
+  "text": "287"
+ },
+ {
+  "id": "f5db86f7",
+  "lang": "pt",
+  "text": "288"
+ },
+ {
+  "id": "f4db8564",
+  "lang": "pt",
+  "text": "289"
+ },
+ {
+  "id": "8c485222",
+  "lang": "pt",
+  "text": "29"
+ },
+ {
+  "id": "e7d93256",
+  "lang": "pt",
+  "text": "290"
+ },
+ {
+  "id": "e8d933e9",
+  "lang": "pt",
+  "text": "291"
+ },
+ {
+  "id": "e5d92f30",
+  "lang": "pt",
+  "text": "292"
+ },
+ {
+  "id": "e6d930c3",
+  "lang": "pt",
+  "text": "293"
+ },
+ {
+  "id": "ebd938a2",
+  "lang": "pt",
+  "text": "294"
+ },
+ {
+  "id": "ecd93a35",
+  "lang": "pt",
+  "text": "295"
+ },
+ {
+  "id": "e9d9357c",
+  "lang": "pt",
+  "text": "296"
+ },
+ {
+  "id": "ead9370f",
+  "lang": "pt",
+  "text": "297"
+ },
+ {
+  "id": "efd93eee",
+  "lang": "pt",
+  "text": "298"
+ },
+ {
+  "id": "f0d94081",
+  "lang": "pt",
+  "text": "299"
+ },
+ {
+  "id": "3b52c11c",
+  "lang": "pt",
+  "text": "3"
+ },
+ {
+  "id": "8f461844",
+  "lang": "pt",
+  "text": "30"
+ },
+ {
+  "id": "ff587e9c",
+  "lang": "pt",
+  "text": "300"
+ },
+ {
+  "id": "0058802f",
+  "lang": "pt",
+  "text": "301"
+ },
+ {
+  "id": "015881c2",
+  "lang": "pt",
+  "text": "302"
+ },
+ {
+  "id": "02588355",
+  "lang": "pt",
+  "text": "303"
+ },
+ {
+  "id": "fb587850",
+  "lang": "pt",
+  "text": "304"
+ },
+ {
+  "id": "fc5879e3",
+  "lang": "pt",
+  "text": "305"
+ },
+ {
+  "id": "fd587b76",
+  "lang": "pt",
+  "text": "306"
+ },
+ {
+  "id": "fe587d09",
+  "lang": "pt",
+  "text": "307"
+ },
+ {
+  "id": "07588b34",
+  "lang": "pt",
+  "text": "308"
+ },
+ {
+  "id": "08588cc7",
+  "lang": "pt",
+  "text": "309"
+ },
+ {
+  "id": "904619d7",
+  "lang": "pt",
+  "text": "31"
+ },
+ {
+  "id": "055ac6a5",
+  "lang": "pt",
+  "text": "310"
+ },
+ {
+  "id": "045ac512",
+  "lang": "pt",
+  "text": "311"
+ },
+ {
+  "id": "035ac37f",
+  "lang": "pt",
+  "text": "312"
+ },
+ {
+  "id": "025ac1ec",
+  "lang": "pt",
+  "text": "313"
+ },
+ {
+  "id": "015ac059",
+  "lang": "pt",
+  "text": "314"
+ },
+ {
+  "id": "005abec6",
+  "lang": "pt",
+  "text": "315"
+ },
+ {
+  "id": "ff5abd33",
+  "lang": "pt",
+  "text": "316"
+ },
+ {
+  "id": "fe5abba0",
+  "lang": "pt",
+  "text": "317"
+ },
+ {
+  "id": "0d5ad33d",
+  "lang": "pt",
+  "text": "318"
+ },
+ {
+  "id": "0c5ad1aa",
+  "lang": "pt",
+  "text": "319"
+ },
+ {
+  "id": "91461b6a",
+  "lang": "pt",
+  "text": "32"
+ },
+ {
+  "id": "0b5d0eae",
+  "lang": "pt",
+  "text": "320"
+ },
+ {
+  "id": "0c5d1041",
+  "lang": "pt",
+  "text": "321"
+ },
+ {
+  "id": "095d0b88",
+  "lang": "pt",
+  "text": "322"
+ },
+ {
+  "id": "0a5d0d1b",
+  "lang": "pt",
+  "text": "323"
+ },
+ {
+  "id": "0f5d14fa",
+  "lang": "pt",
+  "text": "324"
+ },
+ {
+  "id": "105d168d",
+  "lang": "pt",
+  "text": "325"
+ },
+ {
+  "id": "0d5d11d4",
+  "lang": "pt",
+  "text": "326"
+ },
+ {
+  "id": "0e5d1367",
+  "lang": "pt",
+  "text": "327"
+ },
+ {
+  "id": "035d0216",
+  "lang": "pt",
+  "text": "328"
+ },
+ {
+  "id": "045d03a9",
+  "lang": "pt",
+  "text": "329"
+ },
+ {
+  "id": "92461cfd",
+  "lang": "pt",
+  "text": "33"
+ },
+ {
+  "id": "115f56b7",
+  "lang": "pt",
+  "text": "330"
+ },
+ {
+  "id": "105f5524",
+  "lang": "pt",
+  "text": "331"
+ },
+ {
+  "id": "135f59dd",
+  "lang": "pt",
+  "text": "332"
+ },
+ {
+  "id": "125f584a",
+  "lang": "pt",
+  "text": "333"
+ },
+ {
+  "id": "0d5f506b",
+  "lang": "pt",
+  "text": "334"
+ },
+ {
+  "id": "0c5f4ed8",
+  "lang": "pt",
+  "text": "335"
+ },
+ {
+  "id": "0f5f5391",
+  "lang": "pt",
+  "text": "336"
+ },
+ {
+  "id": "0e5f51fe",
+  "lang": "pt",
+  "text": "337"
+ },
+ {
+  "id": "095f4a1f",
+  "lang": "pt",
+  "text": "338"
+ },
+ {
+  "id": "085f488c",
+  "lang": "pt",
+  "text": "339"
+ },
+ {
+  "id": "8b4611f8",
+  "lang": "pt",
+  "text": "34"
+ },
+ {
+  "id": "074dfdd8",
+  "lang": "pt",
+  "text": "340"
+ },
+ {
+  "id": "084dff6b",
+  "lang": "pt",
+  "text": "341"
+ },
+ {
+  "id": "094e00fe",
+  "lang": "pt",
+  "text": "342"
+ },
+ {
+  "id": "0a4e0291",
+  "lang": "pt",
+  "text": "343"
+ },
+ {
+  "id": "0b4e0424",
+  "lang": "pt",
+  "text": "344"
+ },
+ {
+  "id": "0c4e05b7",
+  "lang": "pt",
+  "text": "345"
+ },
+ {
+  "id": "0d4e074a",
+  "lang": "pt",
+  "text": "346"
+ },
+ {
+  "id": "0e4e08dd",
+  "lang": "pt",
+  "text": "347"
+ },
+ {
+  "id": "ff4df140",
+  "lang": "pt",
+  "text": "348"
+ },
+ {
+  "id": "004df2d3",
+  "lang": "pt",
+  "text": "349"
+ },
+ {
+  "id": "8c46138b",
+  "lang": "pt",
+  "text": "35"
+ },
+ {
+  "id": "8d510f61",
+  "lang": "pt",
+  "text": "350"
+ },
+ {
+  "id": "8c510dce",
+  "lang": "pt",
+  "text": "351"
+ },
+ {
+  "id": "8b510c3b",
+  "lang": "pt",
+  "text": "352"
+ },
+ {
+  "id": "8a510aa8",
+  "lang": "pt",
+  "text": "353"
+ },
+ {
+  "id": "915115ad",
+  "lang": "pt",
+  "text": "354"
+ },
+ {
+  "id": "9051141a",
+  "lang": "pt",
+  "text": "355"
+ },
+ {
+  "id": "8f511287",
+  "lang": "pt",
+  "text": "356"
+ },
+ {
+  "id": "8e5110f4",
+  "lang": "pt",
+  "text": "357"
+ },
+ {
+  "id": "855102c9",
+  "lang": "pt",
+  "text": "358"
+ },
+ {
+  "id": "84510136",
+  "lang": "pt",
+  "text": "359"
+ },
+ {
+  "id": "8d46151e",
+  "lang": "pt",
+  "text": "36"
+ },
+ {
+  "id": "9353576a",
+  "lang": "pt",
+  "text": "360"
+ },
+ {
+  "id": "945358fd",
+  "lang": "pt",
+  "text": "361"
+ },
+ {
+  "id": "91535444",
+  "lang": "pt",
+  "text": "362"
+ },
+ {
+  "id": "925355d7",
+  "lang": "pt",
+  "text": "363"
+ },
+ {
+  "id": "8f53511e",
+  "lang": "pt",
+  "text": "364"
+ },
+ {
+  "id": "905352b1",
+  "lang": "pt",
+  "text": "365"
+ },
+ {
+  "id": "8d534df8",
+  "lang": "pt",
+  "text": "366"
+ },
+ {
+  "id": "8e534f8b",
+  "lang": "pt",
+  "text": "367"
+ },
+ {
+  "id": "8b534ad2",
+  "lang": "pt",
+  "text": "368"
+ },
+ {
+  "id": "8c534c65",
+  "lang": "pt",
+  "text": "369"
+ },
+ {
+  "id": "8e4616b1",
+  "lang": "pt",
+  "text": "37"
+ },
+ {
+  "id": "79556d13",
+  "lang": "pt",
+  "text": "370"
+ },
+ {
+  "id": "78556b80",
+  "lang": "pt",
+  "text": "371"
+ },
+ {
+  "id": "7b557039",
+  "lang": "pt",
+  "text": "372"
+ },
+ {
+  "id": "7a556ea6",
+  "lang": "pt",
+  "text": "373"
+ },
+ {
+  "id": "7d55735f",
+  "lang": "pt",
+  "text": "374"
+ },
+ {
+  "id": "7c5571cc",
+  "lang": "pt",
+  "text": "375"
+ },
+ {
+  "id": "7f557685",
+  "lang": "pt",
+  "text": "376"
+ },
+ {
+  "id": "7e5574f2",
+  "lang": "pt",
+  "text": "377"
+ },
+ {
+  "id": "815579ab",
+  "lang": "pt",
+  "text": "378"
+ },
+ {
+  "id": "80557818",
+  "lang": "pt",
+  "text": "379"
+ },
+ {
+  "id": "87460bac",
+  "lang": "pt",
+  "text": "38"
+ },
+ {
+  "id": "8f444694",
+  "lang": "pt",
+  "text": "380"
+ },
+ {
+  "id": "90444827",
+  "lang": "pt",
+  "text": "381"
+ },
+ {
+  "id": "914449ba",
+  "lang": "pt",
+  "text": "382"
+ },
+ {
+  "id": "92444b4d",
+  "lang": "pt",
+  "text": "383"
+ },
+ {
+  "id": "8b444048",
+  "lang": "pt",
+  "text": "384"
+ },
+ {
+  "id": "8c4441db",
+  "lang": "pt",
+  "text": "385"
+ },
+ {
+  "id": "8d44436e",
+  "lang": "pt",
+  "text": "386"
+ },
+ {
+  "id": "8e444501",
+  "lang": "pt",
+  "text": "387"
+ },
+ {
+  "id": "874439fc",
+  "lang": "pt",
+  "text": "388"
+ },
+ {
+  "id": "88443b8f",
+  "lang": "pt",
+  "text": "389"
+ },
+ {
+  "id": "88460d3f",
+  "lang": "pt",
+  "text": "39"
+ },
+ {
+  "id": "95468e9d",
+  "lang": "pt",
+  "text": "390"
+ },
+ {
+  "id": "94468d0a",
+  "lang": "pt",
+  "text": "391"
+ },
+ {
+  "id": "93468b77",
+  "lang": "pt",
+  "text": "392"
+ },
+ {
+  "id": "924689e4",
+  "lang": "pt",
+  "text": "393"
+ },
+ {
+  "id": "91468851",
+  "lang": "pt",
+  "text": "394"
+ },
+ {
+  "id": "904686be",
+  "lang": "pt",
+  "text": "395"
+ },
+ {
+  "id": "8f46852b",
+  "lang": "pt",
+  "text": "396"
+ },
+ {
+  "id": "8e468398",
+  "lang": "pt",
+  "text": "397"
+ },
+ {
+  "id": "8d468205",
+  "lang": "pt",
+  "text": "398"
+ },
+ {
+  "id": "8c468072",
+  "lang": "pt",
+  "text": "399"
+ },
+ {
+  "id": "3a52bf89",
+  "lang": "pt",
+  "text": "4"
+ },
+ {
+  "id": "8943d03b",
+  "lang": "pt",
+  "text": "40"
+ },
+ {
+  "id": "20c08151",
+  "lang": "pt",
+  "text": "400"
+ },
+ {
+  "id": "1fc07fbe",
+  "lang": "pt",
+  "text": "401"
+ },
+ {
+  "id": "1ec07e2b",
+  "lang": "pt",
+  "text": "402"
+ },
+ {
+  "id": "1dc07c98",
+  "lang": "pt",
+  "text": "403"
+ },
+ {
+  "id": "24c0879d",
+  "lang": "pt",
+  "text": "404"
+ },
+ {
+  "id": "23c0860a",
+  "lang": "pt",
+  "text": "405"
+ },
+ {
+  "id": "22c08477",
+  "lang": "pt",
+  "text": "406"
+ },
+ {
+  "id": "21c082e4",
+  "lang": "pt",
+  "text": "407"
+ },
+ {
+  "id": "18c074b9",
+  "lang": "pt",
+  "text": "408"
+ },
+ {
+  "id": "17c07326",
+  "lang": "pt",
+  "text": "409"
+ },
+ {
+  "id": "8843cea8",
+  "lang": "pt",
+  "text": "41"
+ },
+ {
+  "id": "1abe3948",
+  "lang": "pt",
+  "text": "410"
+ },
+ {
+  "id": "1bbe3adb",
+  "lang": "pt",
+  "text": "411"
+ },
+ {
+  "id": "1cbe3c6e",
+  "lang": "pt",
+  "text": "412"
+ },
+ {
+  "id": "1dbe3e01",
+  "lang": "pt",
+  "text": "413"
+ },
+ {
+  "id": "1ebe3f94",
+  "lang": "pt",
+  "text": "414"
+ },
+ {
+  "id": "1fbe4127",
+  "lang": "pt",
+  "text": "415"
+ },
+ {
+  "id": "20be42ba",
+  "lang": "pt",
+  "text": "416"
+ },
+ {
+  "id": "21be444d",
+  "lang": "pt",
+  "text": "417"
+ },
+ {
+  "id": "12be2cb0",
+  "lang": "pt",
+  "text": "418"
+ },
+ {
+  "id": "13be2e43",
+  "lang": "pt",
+  "text": "419"
+ },
+ {
+  "id": "8b43d361",
+  "lang": "pt",
+  "text": "42"
+ },
+ {
+  "id": "8cc5a883",
+  "lang": "pt",
+  "text": "420"
+ },
+ {
+  "id": "8bc5a6f0",
+  "lang": "pt",
+  "text": "421"
+ },
+ {
+  "id": "8ec5aba9",
+  "lang": "pt",
+  "text": "422"
+ },
+ {
+  "id": "8dc5aa16",
+  "lang": "pt",
+  "text": "423"
+ },
+ {
+  "id": "90c5aecf",
+  "lang": "pt",
+  "text": "424"
+ },
+ {
+  "id": "8fc5ad3c",
+  "lang": "pt",
+  "text": "425"
+ },
+ {
+  "id": "92c5b1f5",
+  "lang": "pt",
+  "text": "426"
+ },
+ {
+  "id": "91c5b062",
+  "lang": "pt",
+  "text": "427"
+ },
+ {
+  "id": "94c5b51b",
+  "lang": "pt",
+  "text": "428"
+ },
+ {
+  "id": "93c5b388",
+  "lang": "pt",
+  "text": "429"
+ },
+ {
+  "id": "8a43d1ce",
+  "lang": "pt",
+  "text": "43"
+ },
+ {
+  "id": "a6c392da",
+  "lang": "pt",
+  "text": "430"
+ },
+ {
+  "id": "a7c3946d",
+  "lang": "pt",
+  "text": "431"
+ },
+ {
+  "id": "a4c38fb4",
+  "lang": "pt",
+  "text": "432"
+ },
+ {
+  "id": "a5c39147",
+  "lang": "pt",
+  "text": "433"
+ },
+ {
+  "id": "a2c38c8e",
+  "lang": "pt",
+  "text": "434"
+ },
+ {
+  "id": "a3c38e21",
+  "lang": "pt",
+  "text": "435"
+ },
+ {
+  "id": "a0c38968",
+  "lang": "pt",
+  "text": "436"
+ },
+ {
+  "id": "a1c38afb",
+  "lang": "pt",
+  "text": "437"
+ },
+ {
+  "id": "9ec38642",
+  "lang": "pt",
+  "text": "438"
+ },
+ {
+  "id": "9fc387d5",
+  "lang": "pt",
+  "text": "439"
+ },
+ {
+  "id": "8d43d687",
+  "lang": "pt",
+  "text": "44"
+ },
+ {
+  "id": "18cb0215",
+  "lang": "pt",
+  "text": "440"
+ },
+ {
+  "id": "17cb0082",
+  "lang": "pt",
+  "text": "441"
+ },
+ {
+  "id": "16cafeef",
+  "lang": "pt",
+  "text": "442"
+ },
+ {
+  "id": "15cafd5c",
+  "lang": "pt",
+  "text": "443"
+ },
+ {
+  "id": "14cafbc9",
+  "lang": "pt",
+  "text": "444"
+ },
+ {
+  "id": "13cafa36",
+  "lang": "pt",
+  "text": "445"
+ },
+ {
+  "id": "12caf8a3",
+  "lang": "pt",
+  "text": "446"
+ },
+ {
+  "id": "11caf710",
+  "lang": "pt",
+  "text": "447"
+ },
+ {
+  "id": "20cb0ead",
+  "lang": "pt",
+  "text": "448"
+ },
+ {
+  "id": "1fcb0d1a",
+  "lang": "pt",
+  "text": "449"
+ },
+ {
+  "id": "8c43d4f4",
+  "lang": "pt",
+  "text": "45"
+ },
+ {
+  "id": "92c7f08c",
+  "lang": "pt",
+  "text": "450"
+ },
+ {
+  "id": "93c7f21f",
+  "lang": "pt",
+  "text": "451"
+ },
+ {
+  "id": "94c7f3b2",
+  "lang": "pt",
+  "text": "452"
+ },
+ {
+  "id": "95c7f545",
+  "lang": "pt",
+  "text": "453"
+ },
+ {
+  "id": "8ec7ea40",
+  "lang": "pt",
+  "text": "454"
+ },
+ {
+  "id": "8fc7ebd3",
+  "lang": "pt",
+  "text": "455"
+ },
+ {
+  "id": "90c7ed66",
+  "lang": "pt",
+  "text": "456"
+ },
+ {
+  "id": "91c7eef9",
+  "lang": "pt",
+  "text": "457"
+ },
+ {
+  "id": "9ac7fd24",
+  "lang": "pt",
+  "text": "458"
+ },
+ {
+  "id": "9bc7feb7",
+  "lang": "pt",
+  "text": "459"
+ },
+ {
+  "id": "8f43d9ad",
+  "lang": "pt",
+  "text": "46"
+ },
+ {
+  "id": "24cf9227",
+  "lang": "pt",
+  "text": "460"
+ },
+ {
+  "id": "23cf9094",
+  "lang": "pt",
+  "text": "461"
+ },
+ {
+  "id": "26cf954d",
+  "lang": "pt",
+  "text": "462"
+ },
+ {
+  "id": "25cf93ba",
+  "lang": "pt",
+  "text": "463"
+ },
+ {
+  "id": "20cf8bdb",
+  "lang": "pt",
+  "text": "464"
+ },
+ {
+  "id": "1fcf8a48",
+  "lang": "pt",
+  "text": "465"
+ },
+ {
+  "id": "22cf8f01",
+  "lang": "pt",
+  "text": "466"
+ },
+ {
+  "id": "21cf8d6e",
+  "lang": "pt",
+  "text": "467"
+ },
+ {
+  "id": "1ccf858f",
+  "lang": "pt",
+  "text": "468"
+ },
+ {
+  "id": "1bcf83fc",
+  "lang": "pt",
+  "text": "469"
+ },
+ {
+  "id": "8e43d81a",
+  "lang": "pt",
+  "text": "47"
+ },
+ {
+  "id": "1ecd4a1e",
+  "lang": "pt",
+  "text": "470"
+ },
+ {
+  "id": "1fcd4bb1",
+  "lang": "pt",
+  "text": "471"
+ },
+ {
+  "id": "1ccd46f8",
+  "lang": "pt",
+  "text": "472"
+ },
+ {
+  "id": "1dcd488b",
+  "lang": "pt",
+  "text": "473"
+ },
+ {
+  "id": "22cd506a",
+  "lang": "pt",
+  "text": "474"
+ },
+ {
+  "id": "23cd51fd",
+  "lang": "pt",
+  "text": "475"
+ },
+ {
+  "id": "20cd4d44",
+  "lang": "pt",
+  "text": "476"
+ },
+ {
+  "id": "21cd4ed7",
+  "lang": "pt",
+  "text": "477"
+ },
+ {
+  "id": "16cd3d86",
+  "lang": "pt",
+  "text": "478"
+ },
+ {
+  "id": "17cd3f19",
+  "lang": "pt",
+  "text": "479"
+ },
+ {
+  "id": "8143c3a3",
+  "lang": "pt",
+  "text": "48"
+ },
+ {
+  "id": "10ace069",
+  "lang": "pt",
+  "text": "480"
+ },
+ {
+  "id": "0facded6",
+  "lang": "pt",
+  "text": "481"
+ },
+ {
+  "id": "0eacdd43",
+  "lang": "pt",
+  "text": "482"
+ },
+ {
+  "id": "0dacdbb0",
+  "lang": "pt",
+  "text": "483"
+ },
+ {
+  "id": "14ace6b5",
+  "lang": "pt",
+  "text": "484"
+ },
+ {
+  "id": "13ace522",
+  "lang": "pt",
+  "text": "485"
+ },
+ {
+  "id": "12ace38f",
+  "lang": "pt",
+  "text": "486"
+ },
+ {
+  "id": "11ace1fc",
+  "lang": "pt",
+  "text": "487"
+ },
+ {
+  "id": "18aced01",
+  "lang": "pt",
+  "text": "488"
+ },
+ {
+  "id": "17aceb6e",
+  "lang": "pt",
+  "text": "489"
+ },
+ {
+  "id": "8043c210",
+  "lang": "pt",
+  "text": "49"
+ },
+ {
+  "id": "0aaa9860",
+  "lang": "pt",
+  "text": "490"
+ },
+ {
+  "id": "0baa99f3",
+  "lang": "pt",
+  "text": "491"
+ },
+ {
+  "id": "0caa9b86",
+  "lang": "pt",
+  "text": "492"
+ },
+ {
+  "id": "0daa9d19",
+  "lang": "pt",
+  "text": "493"
+ },
+ {
+  "id": "0eaa9eac",
+  "lang": "pt",
+  "text": "494"
+ },
+ {
+  "id": "0faaa03f",
+  "lang": "pt",
+  "text": "495"
+ },
+ {
+  "id": "10aaa1d2",
+  "lang": "pt",
+  "text": "496"
+ },
+ {
+  "id": "11aaa365",
+  "lang": "pt",
+  "text": "497"
+ },
+ {
+  "id": "12aaa4f8",
+  "lang": "pt",
+  "text": "498"
+ },
+ {
+  "id": "13aaa68b",
+  "lang": "pt",
+  "text": "499"
+ },
+ {
+  "id": "3952bdf6",
+  "lang": "pt",
+  "text": "5"
+ },
+ {
+  "id": "0340beb2",
+  "lang": "pt",
+  "text": "50"
+ },
+ {
+  "id": "a0ebe6a6",
+  "lang": "pt",
+  "text": "500"
+ },
+ {
+  "id": "a1ebe839",
+  "lang": "pt",
+  "text": "501"
+ },
+ {
+  "id": "9eebe380",
+  "lang": "pt",
+  "text": "502"
+ },
+ {
+  "id": "9febe513",
+  "lang": "pt",
+  "text": "503"
+ },
+ {
+  "id": "a4ebecf2",
+  "lang": "pt",
+  "text": "504"
+ },
+ {
+  "id": "a5ebee85",
+  "lang": "pt",
+  "text": "505"
+ },
+ {
+  "id": "a2ebe9cc",
+  "lang": "pt",
+  "text": "506"
+ },
+ {
+  "id": "a3ebeb5f",
+  "lang": "pt",
+  "text": "507"
+ },
+ {
+  "id": "a8ebf33e",
+  "lang": "pt",
+  "text": "508"
+ },
+ {
+  "id": "a9ebf4d1",
+  "lang": "pt",
+  "text": "509"
+ },
+ {
+  "id": "0440c045",
+  "lang": "pt",
+  "text": "51"
+ },
+ {
+  "id": "26eef82f",
+  "lang": "pt",
+  "text": "510"
+ },
+ {
+  "id": "25eef69c",
+  "lang": "pt",
+  "text": "511"
+ },
+ {
+  "id": "28eefb55",
+  "lang": "pt",
+  "text": "512"
+ },
+ {
+  "id": "27eef9c2",
+  "lang": "pt",
+  "text": "513"
+ },
+ {
+  "id": "22eef1e3",
+  "lang": "pt",
+  "text": "514"
+ },
+ {
+  "id": "21eef050",
+  "lang": "pt",
+  "text": "515"
+ },
+ {
+  "id": "24eef509",
+  "lang": "pt",
+  "text": "516"
+ },
+ {
+  "id": "23eef376",
+  "lang": "pt",
+  "text": "517"
+ },
+ {
+  "id": "2eef04c7",
+  "lang": "pt",
+  "text": "518"
+ },
+ {
+  "id": "2def0334",
+  "lang": "pt",
+  "text": "519"
+ },
+ {
+  "id": "0140bb8c",
+  "lang": "pt",
+  "text": "52"
+ },
+ {
+  "id": "b4e788f4",
+  "lang": "pt",
+  "text": "520"
+ },
+ {
+  "id": "b5e78a87",
+  "lang": "pt",
+  "text": "521"
+ },
+ {
+  "id": "b6e78c1a",
+  "lang": "pt",
+  "text": "522"
+ },
+ {
+  "id": "b7e78dad",
+  "lang": "pt",
+  "text": "523"
+ },
+ {
+  "id": "b0e782a8",
+  "lang": "pt",
+  "text": "524"
+ },
+ {
+  "id": "b1e7843b",
+  "lang": "pt",
+  "text": "525"
+ },
+ {
+  "id": "b2e785ce",
+  "lang": "pt",
+  "text": "526"
+ },
+ {
+  "id": "b3e78761",
+  "lang": "pt",
+  "text": "527"
+ },
+ {
+  "id": "ace77c5c",
+  "lang": "pt",
+  "text": "528"
+ },
+ {
+  "id": "ade77def",
+  "lang": "pt",
+  "text": "529"
+ },
+ {
+  "id": "0240bd1f",
+  "lang": "pt",
+  "text": "53"
+ },
+ {
+  "id": "bae9d0fd",
+  "lang": "pt",
+  "text": "530"
+ },
+ {
+  "id": "b9e9cf6a",
+  "lang": "pt",
+  "text": "531"
+ },
+ {
+  "id": "b8e9cdd7",
+  "lang": "pt",
+  "text": "532"
+ },
+ {
+  "id": "b7e9cc44",
+  "lang": "pt",
+  "text": "533"
+ },
+ {
+  "id": "b6e9cab1",
+  "lang": "pt",
+  "text": "534"
+ },
+ {
+  "id": "b5e9c91e",
+  "lang": "pt",
+  "text": "535"
+ },
+ {
+  "id": "b4e9c78b",
+  "lang": "pt",
+  "text": "536"
+ },
+ {
+  "id": "b3e9c5f8",
+  "lang": "pt",
+  "text": "537"
+ },
+ {
+  "id": "b2e9c465",
+  "lang": "pt",
+  "text": "538"
+ },
+ {
+  "id": "b1e9c2d2",
+  "lang": "pt",
+  "text": "539"
+ },
+ {
+  "id": "ff40b866",
+  "lang": "pt",
+  "text": "54"
+ },
+ {
+  "id": "28e22f62",
+  "lang": "pt",
+  "text": "540"
+ },
+ {
+  "id": "29e230f5",
+  "lang": "pt",
+  "text": "541"
+ },
+ {
+  "id": "26e22c3c",
+  "lang": "pt",
+  "text": "542"
+ },
+ {
+  "id": "27e22dcf",
+  "lang": "pt",
+  "text": "543"
+ },
+ {
+  "id": "24e22916",
+  "lang": "pt",
+  "text": "544"
+ },
+ {
+  "id": "25e22aa9",
+  "lang": "pt",
+  "text": "545"
+ },
+ {
+  "id": "22e225f0",
+  "lang": "pt",
+  "text": "546"
+ },
+ {
+  "id": "23e22783",
+  "lang": "pt",
+  "text": "547"
+ },
+ {
+  "id": "30e23bfa",
+  "lang": "pt",
+  "text": "548"
+ },
+ {
+  "id": "31e23d8d",
+  "lang": "pt",
+  "text": "549"
+ },
+ {
+  "id": "0040b9f9",
+  "lang": "pt",
+  "text": "55"
+ },
+ {
+  "id": "2ee4776b",
+  "lang": "pt",
+  "text": "550"
+ },
+ {
+  "id": "2de475d8",
+  "lang": "pt",
+  "text": "551"
+ },
+ {
+  "id": "30e47a91",
+  "lang": "pt",
+  "text": "552"
+ },
+ {
+  "id": "2fe478fe",
+  "lang": "pt",
+  "text": "553"
+ },
+ {
+  "id": "32e47db7",
+  "lang": "pt",
+  "text": "554"
+ },
+ {
+  "id": "31e47c24",
+  "lang": "pt",
+  "text": "555"
+ },
+ {
+  "id": "34e480dd",
+  "lang": "pt",
+  "text": "556"
+ },
+ {
+  "id": "33e47f4a",
+  "lang": "pt",
+  "text": "557"
+ },
+ {
+  "id": "26e46ad3",
+  "lang": "pt",
+  "text": "558"
+ },
+ {
+  "id": "25e46940",
+  "lang": "pt",
+  "text": "559"
+ },
+ {
+  "id": "fd40b540",
+  "lang": "pt",
+  "text": "56"
+ },
+ {
+  "id": "1cdd9f50",
+  "lang": "pt",
+  "text": "560"
+ },
+ {
+  "id": "1ddda0e3",
+  "lang": "pt",
+  "text": "561"
+ },
+ {
+  "id": "1edda276",
+  "lang": "pt",
+  "text": "562"
+ },
+ {
+  "id": "1fdda409",
+  "lang": "pt",
+  "text": "563"
+ },
+ {
+  "id": "20dda59c",
+  "lang": "pt",
+  "text": "564"
+ },
+ {
+  "id": "21dda72f",
+  "lang": "pt",
+  "text": "565"
+ },
+ {
+  "id": "22dda8c2",
+  "lang": "pt",
+  "text": "566"
+ },
+ {
+  "id": "23ddaa55",
+  "lang": "pt",
+  "text": "567"
+ },
+ {
+  "id": "24ddabe8",
+  "lang": "pt",
+  "text": "568"
+ },
+ {
+  "id": "25ddad7b",
+  "lang": "pt",
+  "text": "569"
+ },
+ {
+  "id": "fe40b6d3",
+  "lang": "pt",
+  "text": "57"
+ },
+ {
+  "id": "22dfe759",
+  "lang": "pt",
+  "text": "570"
+ },
+ {
+  "id": "21dfe5c6",
+  "lang": "pt",
+  "text": "571"
+ },
+ {
+  "id": "20dfe433",
+  "lang": "pt",
+  "text": "572"
+ },
+ {
+  "id": "1fdfe2a0",
+  "lang": "pt",
+  "text": "573"
+ },
+ {
+  "id": "26dfeda5",
+  "lang": "pt",
+  "text": "574"
+ },
+ {
+  "id": "25dfec12",
+  "lang": "pt",
+  "text": "575"
+ },
+ {
+  "id": "24dfea7f",
+  "lang": "pt",
+  "text": "576"
+ },
+ {
+  "id": "23dfe8ec",
+  "lang": "pt",
+  "text": "577"
+ },
+ {
+  "id": "2adff3f1",
+  "lang": "pt",
+  "text": "578"
+ },
+ {
+  "id": "29dff25e",
+  "lang": "pt",
+  "text": "579"
+ },
+ {
+  "id": "0b40cb4a",
+  "lang": "pt",
+  "text": "58"
+ },
+ {
+  "id": "3100510e",
+  "lang": "pt",
+  "text": "580"
+ },
+ {
+  "id": "320052a1",
+  "lang": "pt",
+  "text": "581"
+ },
+ {
+  "id": "2f004de8",
+  "lang": "pt",
+  "text": "582"
+ },
+ {
+  "id": "30004f7b",
+  "lang": "pt",
+  "text": "583"
+ },
+ {
+  "id": "3500575a",
+  "lang": "pt",
+  "text": "584"
+ },
+ {
+  "id": "360058ed",
+  "lang": "pt",
+  "text": "585"
+ },
+ {
+  "id": "33005434",
+  "lang": "pt",
+  "text": "586"
+ },
+ {
+  "id": "340055c7",
+  "lang": "pt",
+  "text": "587"
+ },
+ {
+  "id": "29004476",
+  "lang": "pt",
+  "text": "588"
+ },
+ {
+  "id": "2a004609",
+  "lang": "pt",
+  "text": "589"
+ },
+ {
+  "id": "0c40ccdd",
+  "lang": "pt",
+  "text": "59"
+ },
+ {
+  "id": "37029917",
+  "lang": "pt",
+  "text": "590"
+ },
+ {
+  "id": "36029784",
+  "lang": "pt",
+  "text": "591"
+ },
+ {
+  "id": "39029c3d",
+  "lang": "pt",
+  "text": "592"
+ },
+ {
+  "id": "38029aaa",
+  "lang": "pt",
+  "text": "593"
+ },
+ {
+  "id": "330292cb",
+  "lang": "pt",
+  "text": "594"
+ },
+ {
+  "id": "32029138",
+  "lang": "pt",
+  "text": "595"
+ },
+ {
+  "id": "350295f1",
+  "lang": "pt",
+  "text": "596"
+ },
+ {
+  "id": "3402945e",
+  "lang": "pt",
+  "text": "597"
+ },
+ {
+  "id": "2f028c7f",
+  "lang": "pt",
+  "text": "598"
+ },
+ {
+  "id": "2e028aec",
+  "lang": "pt",
+  "text": "599"
+ },
+ {
+  "id": "3852bc63",
+  "lang": "pt",
+  "text": "6"
+ },
+ {
+  "id": "fd3e76a9",
+  "lang": "pt",
+  "text": "60"
+ },
+ {
+  "id": "4254b2db",
+  "lang": "pt",
+  "text": "600"
+ },
+ {
+  "id": "4154b148",
+  "lang": "pt",
+  "text": "601"
+ },
+ {
+  "id": "4454b601",
+  "lang": "pt",
+  "text": "602"
+ },
+ {
+  "id": "4354b46e",
+  "lang": "pt",
+  "text": "603"
+ },
+ {
+  "id": "4654b927",
+  "lang": "pt",
+  "text": "604"
+ },
+ {
+  "id": "4554b794",
+  "lang": "pt",
+  "text": "605"
+ },
+ {
+  "id": "4854bc4d",
+  "lang": "pt",
+  "text": "606"
+ },
+ {
+  "id": "4754baba",
+  "lang": "pt",
+  "text": "607"
+ },
+ {
+  "id": "3a54a643",
+  "lang": "pt",
+  "text": "608"
+ },
+ {
+  "id": "3954a4b0",
+  "lang": "pt",
+  "text": "609"
+ },
+ {
+  "id": "fc3e7516",
+  "lang": "pt",
+  "text": "61"
+ },
+ {
+  "id": "3c526ad2",
+  "lang": "pt",
+  "text": "610"
+ },
+ {
+  "id": "3d526c65",
+  "lang": "pt",
+  "text": "611"
+ },
+ {
+  "id": "3a5267ac",
+  "lang": "pt",
+  "text": "612"
+ },
+ {
+  "id": "3b52693f",
+  "lang": "pt",
+  "text": "613"
+ },
+ {
+  "id": "38526486",
+  "lang": "pt",
+  "text": "614"
+ },
+ {
+  "id": "39526619",
+  "lang": "pt",
+  "text": "615"
+ },
+ {
+  "id": "36526160",
+  "lang": "pt",
+  "text": "616"
+ },
+ {
+  "id": "375262f3",
+  "lang": "pt",
+  "text": "617"
+ },
+ {
+  "id": "4452776a",
+  "lang": "pt",
+  "text": "618"
+ },
+ {
+  "id": "455278fd",
+  "lang": "pt",
+  "text": "619"
+ },
+ {
+  "id": "fb3e7383",
+  "lang": "pt",
+  "text": "62"
+ },
+ {
+  "id": "365022c9",
+  "lang": "pt",
+  "text": "620"
+ },
+ {
+  "id": "35502136",
+  "lang": "pt",
+  "text": "621"
+ },
+ {
+  "id": "34501fa3",
+  "lang": "pt",
+  "text": "622"
+ },
+ {
+  "id": "33501e10",
+  "lang": "pt",
+  "text": "623"
+ },
+ {
+  "id": "3a502915",
+  "lang": "pt",
+  "text": "624"
+ },
+ {
+  "id": "39502782",
+  "lang": "pt",
+  "text": "625"
+ },
+ {
+  "id": "385025ef",
+  "lang": "pt",
+  "text": "626"
+ },
+ {
+  "id": "3750245c",
+  "lang": "pt",
+  "text": "627"
+ },
+ {
+  "id": "3e502f61",
+  "lang": "pt",
+  "text": "628"
+ },
+ {
+  "id": "3d502dce",
+  "lang": "pt",
+  "text": "629"
+ },
+ {
+  "id": "fa3e71f0",
+  "lang": "pt",
+  "text": "63"
+ },
+ {
+  "id": "b04d1140",
+  "lang": "pt",
+  "text": "630"
+ },
+ {
+  "id": "b14d12d3",
+  "lang": "pt",
+  "text": "631"
+ },
+ {
+  "id": "b24d1466",
+  "lang": "pt",
+  "text": "632"
+ },
+ {
+  "id": "b34d15f9",
+  "lang": "pt",
+  "text": "633"
+ },
+ {
+  "id": "b44d178c",
+  "lang": "pt",
+  "text": "634"
+ },
+ {
+  "id": "b54d191f",
+  "lang": "pt",
+  "text": "635"
+ },
+ {
+  "id": "b64d1ab2",
+  "lang": "pt",
+  "text": "636"
+ },
+ {
+  "id": "b74d1c45",
+  "lang": "pt",
+  "text": "637"
+ },
+ {
+  "id": "b84d1dd8",
+  "lang": "pt",
+  "text": "638"
+ },
+ {
+  "id": "b94d1f6b",
+  "lang": "pt",
+  "text": "639"
+ },
+ {
+  "id": "013e7cf5",
+  "lang": "pt",
+  "text": "64"
+ },
+ {
+  "id": "ba5e6a1f",
+  "lang": "pt",
+  "text": "640"
+ },
+ {
+  "id": "b95e688c",
+  "lang": "pt",
+  "text": "641"
+ },
+ {
+  "id": "bc5e6d45",
+  "lang": "pt",
+  "text": "642"
+ },
+ {
+  "id": "bb5e6bb2",
+  "lang": "pt",
+  "text": "643"
+ },
+ {
+  "id": "b65e63d3",
+  "lang": "pt",
+  "text": "644"
+ },
+ {
+  "id": "b55e6240",
+  "lang": "pt",
+  "text": "645"
+ },
+ {
+  "id": "b85e66f9",
+  "lang": "pt",
+  "text": "646"
+ },
+ {
+  "id": "b75e6566",
+  "lang": "pt",
+  "text": "647"
+ },
+ {
+  "id": "c25e76b7",
+  "lang": "pt",
+  "text": "648"
+ },
+ {
+  "id": "c15e7524",
+  "lang": "pt",
+  "text": "649"
+ },
+ {
+  "id": "003e7b62",
+  "lang": "pt",
+  "text": "65"
+ },
+ {
+  "id": "b45c2216",
+  "lang": "pt",
+  "text": "650"
+ },
+ {
+  "id": "b55c23a9",
+  "lang": "pt",
+  "text": "651"
+ },
+ {
+  "id": "b25c1ef0",
+  "lang": "pt",
+  "text": "652"
+ },
+ {
+  "id": "b35c2083",
+  "lang": "pt",
+  "text": "653"
+ },
+ {
+  "id": "b85c2862",
+  "lang": "pt",
+  "text": "654"
+ },
+ {
+  "id": "b95c29f5",
+  "lang": "pt",
+  "text": "655"
+ },
+ {
+  "id": "b65c253c",
+  "lang": "pt",
+  "text": "656"
+ },
+ {
+  "id": "b75c26cf",
+  "lang": "pt",
+  "text": "657"
+ },
+ {
+  "id": "bc5c2eae",
+  "lang": "pt",
+  "text": "658"
+ },
+ {
+  "id": "bd5c3041",
+  "lang": "pt",
+  "text": "659"
+ },
+ {
+  "id": "ff3e79cf",
+  "lang": "pt",
+  "text": "66"
+ },
+ {
+  "id": "ce5a0c6d",
+  "lang": "pt",
+  "text": "660"
+ },
+ {
+  "id": "cd5a0ada",
+  "lang": "pt",
+  "text": "661"
+ },
+ {
+  "id": "cc5a0947",
+  "lang": "pt",
+  "text": "662"
+ },
+ {
+  "id": "cb5a07b4",
+  "lang": "pt",
+  "text": "663"
+ },
+ {
+  "id": "ca5a0621",
+  "lang": "pt",
+  "text": "664"
+ },
+ {
+  "id": "c95a048e",
+  "lang": "pt",
+  "text": "665"
+ },
+ {
+  "id": "c85a02fb",
+  "lang": "pt",
+  "text": "666"
+ },
+ {
+  "id": "c75a0168",
+  "lang": "pt",
+  "text": "667"
+ },
+ {
+  "id": "c659ffd5",
+  "lang": "pt",
+  "text": "668"
+ },
+ {
+  "id": "c559fe42",
+  "lang": "pt",
+  "text": "669"
+ },
+ {
+  "id": "fe3e783c",
+  "lang": "pt",
+  "text": "67"
+ },
+ {
+  "id": "4856fae4",
+  "lang": "pt",
+  "text": "670"
+ },
+ {
+  "id": "4956fc77",
+  "lang": "pt",
+  "text": "671"
+ },
+ {
+  "id": "4a56fe0a",
+  "lang": "pt",
+  "text": "672"
+ },
+ {
+  "id": "4b56ff9d",
+  "lang": "pt",
+  "text": "673"
+ },
+ {
+  "id": "4456f498",
+  "lang": "pt",
+  "text": "674"
+ },
+ {
+  "id": "4556f62b",
+  "lang": "pt",
+  "text": "675"
+ },
+ {
+  "id": "4656f7be",
+  "lang": "pt",
+  "text": "676"
+ },
+ {
+  "id": "4756f951",
+  "lang": "pt",
+  "text": "677"
+ },
+ {
+  "id": "4056ee4c",
+  "lang": "pt",
+  "text": "678"
+ },
+ {
+  "id": "4156efdf",
+  "lang": "pt",
+  "text": "679"
+ },
+ {
+  "id": "053e8341",
+  "lang": "pt",
+  "text": "68"
+ },
+ {
+  "id": "b268eae3",
+  "lang": "pt",
+  "text": "680"
+ },
+ {
+  "id": "b168e950",
+  "lang": "pt",
+  "text": "681"
+ },
+ {
+  "id": "b468ee09",
+  "lang": "pt",
+  "text": "682"
+ },
+ {
+  "id": "b368ec76",
+  "lang": "pt",
+  "text": "683"
+ },
+ {
+  "id": "b668f12f",
+  "lang": "pt",
+  "text": "684"
+ },
+ {
+  "id": "b568ef9c",
+  "lang": "pt",
+  "text": "685"
+ },
+ {
+  "id": "b868f455",
+  "lang": "pt",
+  "text": "686"
+ },
+ {
+  "id": "b768f2c2",
+  "lang": "pt",
+  "text": "687"
+ },
+ {
+  "id": "ba68f77b",
+  "lang": "pt",
+  "text": "688"
+ },
+ {
+  "id": "b968f5e8",
+  "lang": "pt",
+  "text": "689"
+ },
+ {
+  "id": "043e81ae",
+  "lang": "pt",
+  "text": "69"
+ },
+ {
+  "id": "4c660bba",
+  "lang": "pt",
+  "text": "690"
+ },
+ {
+  "id": "4d660d4d",
+  "lang": "pt",
+  "text": "691"
+ },
+ {
+  "id": "4a660894",
+  "lang": "pt",
+  "text": "692"
+ },
+ {
+  "id": "4b660a27",
+  "lang": "pt",
+  "text": "693"
+ },
+ {
+  "id": "4866056e",
+  "lang": "pt",
+  "text": "694"
+ },
+ {
+  "id": "49660701",
+  "lang": "pt",
+  "text": "695"
+ },
+ {
+  "id": "46660248",
+  "lang": "pt",
+  "text": "696"
+ },
+ {
+  "id": "476603db",
+  "lang": "pt",
+  "text": "697"
+ },
+ {
+  "id": "4465ff22",
+  "lang": "pt",
+  "text": "698"
+ },
+ {
+  "id": "456600b5",
+  "lang": "pt",
+  "text": "699"
+ },
+ {
+  "id": "3752bad0",
+  "lang": "pt",
+  "text": "7"
+ },
+ {
+  "id": "f73c2ea0",
+  "lang": "pt",
+  "text": "70"
+ },
+ {
+  "id": "c3bd4cb0",
+  "lang": "pt",
+  "text": "700"
+ },
+ {
+  "id": "c4bd4e43",
+  "lang": "pt",
+  "text": "701"
+ },
+ {
+  "id": "c5bd4fd6",
+  "lang": "pt",
+  "text": "702"
+ },
+ {
+  "id": "c6bd5169",
+  "lang": "pt",
+  "text": "703"
+ },
+ {
+  "id": "c7bd52fc",
+  "lang": "pt",
+  "text": "704"
+ },
+ {
+  "id": "c8bd548f",
+  "lang": "pt",
+  "text": "705"
+ },
+ {
+  "id": "c9bd5622",
+  "lang": "pt",
+  "text": "706"
+ },
+ {
+  "id": "cabd57b5",
+  "lang": "pt",
+  "text": "707"
+ },
+ {
+  "id": "cbbd5948",
+  "lang": "pt",
+  "text": "708"
+ },
+ {
+  "id": "ccbd5adb",
+  "lang": "pt",
+  "text": "709"
+ },
+ {
+  "id": "f83c3033",
+  "lang": "pt",
+  "text": "71"
+ },
+ {
+  "id": "c9bf94b9",
+  "lang": "pt",
+  "text": "710"
+ },
+ {
+  "id": "c8bf9326",
+  "lang": "pt",
+  "text": "711"
+ },
+ {
+  "id": "c7bf9193",
+  "lang": "pt",
+  "text": "712"
+ },
+ {
+  "id": "c6bf9000",
+  "lang": "pt",
+  "text": "713"
+ },
+ {
+  "id": "cdbf9b05",
+  "lang": "pt",
+  "text": "714"
+ },
+ {
+  "id": "ccbf9972",
+  "lang": "pt",
+  "text": "715"
+ },
+ {
+  "id": "cbbf97df",
+  "lang": "pt",
+  "text": "716"
+ },
+ {
+  "id": "cabf964c",
+  "lang": "pt",
+  "text": "717"
+ },
+ {
+  "id": "d1bfa151",
+  "lang": "pt",
+  "text": "718"
+ },
+ {
+  "id": "d0bf9fbe",
+  "lang": "pt",
+  "text": "719"
+ },
+ {
+  "id": "f93c31c6",
+  "lang": "pt",
+  "text": "72"
+ },
+ {
+  "id": "4fc2a642",
+  "lang": "pt",
+  "text": "720"
+ },
+ {
+  "id": "50c2a7d5",
+  "lang": "pt",
+  "text": "721"
+ },
+ {
+  "id": "4dc2a31c",
+  "lang": "pt",
+  "text": "722"
+ },
+ {
+  "id": "4ec2a4af",
+  "lang": "pt",
+  "text": "723"
+ },
+ {
+  "id": "4bc29ff6",
+  "lang": "pt",
+  "text": "724"
+ },
+ {
+  "id": "4cc2a189",
+  "lang": "pt",
+  "text": "725"
+ },
+ {
+  "id": "49c29cd0",
+  "lang": "pt",
+  "text": "726"
+ },
+ {
+  "id": "4ac29e63",
+  "lang": "pt",
+  "text": "727"
+ },
+ {
+  "id": "57c2b2da",
+  "lang": "pt",
+  "text": "728"
+ },
+ {
+  "id": "58c2b46d",
+  "lang": "pt",
+  "text": "729"
+ },
+ {
+  "id": "fa3c3359",
+  "lang": "pt",
+  "text": "73"
+ },
+ {
+  "id": "55c4ee4b",
+  "lang": "pt",
+  "text": "730"
+ },
+ {
+  "id": "54c4ecb8",
+  "lang": "pt",
+  "text": "731"
+ },
+ {
+  "id": "57c4f171",
+  "lang": "pt",
+  "text": "732"
+ },
+ {
+  "id": "56c4efde",
+  "lang": "pt",
+  "text": "733"
+ },
+ {
+  "id": "59c4f497",
+  "lang": "pt",
+  "text": "734"
+ },
+ {
+  "id": "58c4f304",
+  "lang": "pt",
+  "text": "735"
+ },
+ {
+  "id": "5bc4f7bd",
+  "lang": "pt",
+  "text": "736"
+ },
+ {
+  "id": "5ac4f62a",
+  "lang": "pt",
+  "text": "737"
+ },
+ {
+  "id": "4dc4e1b3",
+  "lang": "pt",
+  "text": "738"
+ },
+ {
+  "id": "4cc4e020",
+  "lang": "pt",
+  "text": "739"
+ },
+ {
+  "id": "fb3c34ec",
+  "lang": "pt",
+  "text": "74"
+ },
+ {
+  "id": "5bc73654",
+  "lang": "pt",
+  "text": "740"
+ },
+ {
+  "id": "5cc737e7",
+  "lang": "pt",
+  "text": "741"
+ },
+ {
+  "id": "5dc7397a",
+  "lang": "pt",
+  "text": "742"
+ },
+ {
+  "id": "5ec73b0d",
+  "lang": "pt",
+  "text": "743"
+ },
+ {
+  "id": "57c73008",
+  "lang": "pt",
+  "text": "744"
+ },
+ {
+  "id": "58c7319b",
+  "lang": "pt",
+  "text": "745"
+ },
+ {
+  "id": "59c7332e",
+  "lang": "pt",
+  "text": "746"
+ },
+ {
+  "id": "5ac734c1",
+  "lang": "pt",
+  "text": "747"
+ },
+ {
+  "id": "53c729bc",
+  "lang": "pt",
+  "text": "748"
+ },
+ {
+  "id": "54c72b4f",
+  "lang": "pt",
+  "text": "749"
+ },
+ {
+  "id": "fc3c367f",
+  "lang": "pt",
+  "text": "75"
+ },
+ {
+  "id": "61c97e5d",
+  "lang": "pt",
+  "text": "750"
+ },
+ {
+  "id": "60c97cca",
+  "lang": "pt",
+  "text": "751"
+ },
+ {
+  "id": "5fc97b37",
+  "lang": "pt",
+  "text": "752"
+ },
+ {
+  "id": "5ec979a4",
+  "lang": "pt",
+  "text": "753"
+ },
+ {
+  "id": "5dc97811",
+  "lang": "pt",
+  "text": "754"
+ },
+ {
+  "id": "5cc9767e",
+  "lang": "pt",
+  "text": "755"
+ },
+ {
+  "id": "5bc974eb",
+  "lang": "pt",
+  "text": "756"
+ },
+ {
+  "id": "5ac97358",
+  "lang": "pt",
+  "text": "757"
+ },
+ {
+  "id": "59c971c5",
+  "lang": "pt",
+  "text": "758"
+ },
+ {
+  "id": "58c97032",
+  "lang": "pt",
+  "text": "759"
+ },
+ {
+  "id": "fd3c3812",
+  "lang": "pt",
+  "text": "76"
+ },
+ {
+  "id": "c7cc5d86",
+  "lang": "pt",
+  "text": "760"
+ },
+ {
+  "id": "c8cc5f19",
+  "lang": "pt",
+  "text": "761"
+ },
+ {
+  "id": "c5cc5a60",
+  "lang": "pt",
+  "text": "762"
+ },
+ {
+  "id": "c6cc5bf3",
+  "lang": "pt",
+  "text": "763"
+ },
+ {
+  "id": "cbcc63d2",
+  "lang": "pt",
+  "text": "764"
+ },
+ {
+  "id": "cccc6565",
+  "lang": "pt",
+  "text": "765"
+ },
+ {
+  "id": "c9cc60ac",
+  "lang": "pt",
+  "text": "766"
+ },
+ {
+  "id": "cacc623f",
+  "lang": "pt",
+  "text": "767"
+ },
+ {
+  "id": "cfcc6a1e",
+  "lang": "pt",
+  "text": "768"
+ },
+ {
+  "id": "d0cc6bb1",
+  "lang": "pt",
+  "text": "769"
+ },
+ {
+  "id": "fe3c39a5",
+  "lang": "pt",
+  "text": "77"
+ },
+ {
+  "id": "cdcea58f",
+  "lang": "pt",
+  "text": "770"
+ },
+ {
+  "id": "cccea3fc",
+  "lang": "pt",
+  "text": "771"
+ },
+ {
+  "id": "cfcea8b5",
+  "lang": "pt",
+  "text": "772"
+ },
+ {
+  "id": "cecea722",
+  "lang": "pt",
+  "text": "773"
+ },
+ {
+  "id": "c9ce9f43",
+  "lang": "pt",
+  "text": "774"
+ },
+ {
+  "id": "c8ce9db0",
+  "lang": "pt",
+  "text": "775"
+ },
+ {
+  "id": "cbcea269",
+  "lang": "pt",
+  "text": "776"
+ },
+ {
+  "id": "cacea0d6",
+  "lang": "pt",
+  "text": "777"
+ },
+ {
+  "id": "d5ceb227",
+  "lang": "pt",
+  "text": "778"
+ },
+ {
+  "id": "d4ceb094",
+  "lang": "pt",
+  "text": "779"
+ },
+ {
+  "id": "ff3c3b38",
+  "lang": "pt",
+  "text": "78"
+ },
+ {
+  "id": "d3d0ed98",
+  "lang": "pt",
+  "text": "780"
+ },
+ {
+  "id": "d4d0ef2b",
+  "lang": "pt",
+  "text": "781"
+ },
+ {
+  "id": "d5d0f0be",
+  "lang": "pt",
+  "text": "782"
+ },
+ {
+  "id": "d6d0f251",
+  "lang": "pt",
+  "text": "783"
+ },
+ {
+  "id": "d7d0f3e4",
+  "lang": "pt",
+  "text": "784"
+ },
+ {
+  "id": "d8d0f577",
+  "lang": "pt",
+  "text": "785"
+ },
+ {
+  "id": "d9d0f70a",
+  "lang": "pt",
+  "text": "786"
+ },
+ {
+  "id": "dad0f89d",
+  "lang": "pt",
+  "text": "787"
+ },
+ {
+  "id": "cbd0e100",
+  "lang": "pt",
+  "text": "788"
+ },
+ {
+  "id": "ccd0e293",
+  "lang": "pt",
+  "text": "789"
+ },
+ {
+  "id": "003c3ccb",
+  "lang": "pt",
+  "text": "79"
+ },
+ {
+  "id": "59d3ff21",
+  "lang": "pt",
+  "text": "790"
+ },
+ {
+  "id": "58d3fd8e",
+  "lang": "pt",
+  "text": "791"
+ },
+ {
+  "id": "57d3fbfb",
+  "lang": "pt",
+  "text": "792"
+ },
+ {
+  "id": "56d3fa68",
+  "lang": "pt",
+  "text": "793"
+ },
+ {
+  "id": "5dd4056d",
+  "lang": "pt",
+  "text": "794"
+ },
+ {
+  "id": "5cd403da",
+  "lang": "pt",
+  "text": "795"
+ },
+ {
+  "id": "5bd40247",
+  "lang": "pt",
+  "text": "796"
+ },
+ {
+  "id": "5ad400b4",
+  "lang": "pt",
+  "text": "797"
+ },
+ {
+  "id": "51d3f289",
+  "lang": "pt",
+  "text": "798"
+ },
+ {
+  "id": "50d3f0f6",
+  "lang": "pt",
+  "text": "799"
+ },
+ {
+  "id": "4652d26d",
+  "lang": "pt",
+  "text": "8"
+ },
+ {
+  "id": "11612867",
+  "lang": "pt",
+  "text": "80"
+ },
+ {
+  "id": "b2f280f5",
+  "lang": "pt",
+  "text": "800"
+ },
+ {
+  "id": "b1f27f62",
+  "lang": "pt",
+  "text": "801"
+ },
+ {
+  "id": "b0f27dcf",
+  "lang": "pt",
+  "text": "802"
+ },
+ {
+  "id": "aff27c3c",
+  "lang": "pt",
+  "text": "803"
+ },
+ {
+  "id": "aef27aa9",
+  "lang": "pt",
+  "text": "804"
+ },
+ {
+  "id": "adf27916",
+  "lang": "pt",
+  "text": "805"
+ },
+ {
+  "id": "acf27783",
+  "lang": "pt",
+  "text": "806"
+ },
+ {
+  "id": "abf275f0",
+  "lang": "pt",
+  "text": "807"
+ },
+ {
+  "id": "baf28d8d",
+  "lang": "pt",
+  "text": "808"
+ },
+ {
+  "id": "b9f28bfa",
+  "lang": "pt",
+  "text": "809"
+ },
+ {
+  "id": "106126d4",
+  "lang": "pt",
+  "text": "81"
+ },
+ {
+  "id": "acf038ec",
+  "lang": "pt",
+  "text": "810"
+ },
+ {
+  "id": "adf03a7f",
+  "lang": "pt",
+  "text": "811"
+ },
+ {
+  "id": "aef03c12",
+  "lang": "pt",
+  "text": "812"
+ },
+ {
+  "id": "aff03da5",
+  "lang": "pt",
+  "text": "813"
+ },
+ {
+  "id": "a8f032a0",
+  "lang": "pt",
+  "text": "814"
+ },
+ {
+  "id": "a9f03433",
+  "lang": "pt",
+  "text": "815"
+ },
+ {
+  "id": "aaf035c6",
+  "lang": "pt",
+  "text": "816"
+ },
+ {
+  "id": "abf03759",
+  "lang": "pt",
+  "text": "817"
+ },
+ {
+  "id": "b4f04584",
+  "lang": "pt",
+  "text": "818"
+ },
+ {
+  "id": "b5f04717",
+  "lang": "pt",
+  "text": "819"
+ },
+ {
+  "id": "13612b8d",
+  "lang": "pt",
+  "text": "82"
+ },
+ {
+  "id": "3ef7da87",
+  "lang": "pt",
+  "text": "820"
+ },
+ {
+  "id": "3df7d8f4",
+  "lang": "pt",
+  "text": "821"
+ },
+ {
+  "id": "40f7ddad",
+  "lang": "pt",
+  "text": "822"
+ },
+ {
+  "id": "3ff7dc1a",
+  "lang": "pt",
+  "text": "823"
+ },
+ {
+  "id": "3af7d43b",
+  "lang": "pt",
+  "text": "824"
+ },
+ {
+  "id": "39f7d2a8",
+  "lang": "pt",
+  "text": "825"
+ },
+ {
+  "id": "3cf7d761",
+  "lang": "pt",
+  "text": "826"
+ },
+ {
+  "id": "3bf7d5ce",
+  "lang": "pt",
+  "text": "827"
+ },
+ {
+  "id": "36f7cdef",
+  "lang": "pt",
+  "text": "828"
+ },
+ {
+  "id": "35f7cc5c",
+  "lang": "pt",
+  "text": "829"
+ },
+ {
+  "id": "126129fa",
+  "lang": "pt",
+  "text": "83"
+ },
+ {
+  "id": "b8f4c8fe",
+  "lang": "pt",
+  "text": "830"
+ },
+ {
+  "id": "b9f4ca91",
+  "lang": "pt",
+  "text": "831"
+ },
+ {
+  "id": "b6f4c5d8",
+  "lang": "pt",
+  "text": "832"
+ },
+ {
+  "id": "b7f4c76b",
+  "lang": "pt",
+  "text": "833"
+ },
+ {
+  "id": "bcf4cf4a",
+  "lang": "pt",
+  "text": "834"
+ },
+ {
+  "id": "bdf4d0dd",
+  "lang": "pt",
+  "text": "835"
+ },
+ {
+  "id": "baf4cc24",
+  "lang": "pt",
+  "text": "836"
+ },
+ {
+  "id": "bbf4cdb7",
+  "lang": "pt",
+  "text": "837"
+ },
+ {
+  "id": "b0f4bc66",
+  "lang": "pt",
+  "text": "838"
+ },
+ {
+  "id": "b1f4bdf9",
+  "lang": "pt",
+  "text": "839"
+ },
+ {
+  "id": "0d61221b",
+  "lang": "pt",
+  "text": "84"
+ },
+ {
+  "id": "3ae8c9b1",
+  "lang": "pt",
+  "text": "840"
+ },
+ {
+  "id": "39e8c81e",
+  "lang": "pt",
+  "text": "841"
+ },
+ {
+  "id": "38e8c68b",
+  "lang": "pt",
+  "text": "842"
+ },
+ {
+  "id": "37e8c4f8",
+  "lang": "pt",
+  "text": "843"
+ },
+ {
+  "id": "3ee8cffd",
+  "lang": "pt",
+  "text": "844"
+ },
+ {
+  "id": "3de8ce6a",
+  "lang": "pt",
+  "text": "845"
+ },
+ {
+  "id": "3ce8ccd7",
+  "lang": "pt",
+  "text": "846"
+ },
+ {
+  "id": "3be8cb44",
+  "lang": "pt",
+  "text": "847"
+ },
+ {
+  "id": "32e8bd19",
+  "lang": "pt",
+  "text": "848"
+ },
+ {
+  "id": "31e8bb86",
+  "lang": "pt",
+  "text": "849"
+ },
+ {
+  "id": "0c612088",
+  "lang": "pt",
+  "text": "85"
+ },
+ {
+  "id": "34e681a8",
+  "lang": "pt",
+  "text": "850"
+ },
+ {
+  "id": "35e6833b",
+  "lang": "pt",
+  "text": "851"
+ },
+ {
+  "id": "36e684ce",
+  "lang": "pt",
+  "text": "852"
+ },
+ {
+  "id": "37e68661",
+  "lang": "pt",
+  "text": "853"
+ },
+ {
+  "id": "38e687f4",
+  "lang": "pt",
+  "text": "854"
+ },
+ {
+  "id": "39e68987",
+  "lang": "pt",
+  "text": "855"
+ },
+ {
+  "id": "3ae68b1a",
+  "lang": "pt",
+  "text": "856"
+ },
+ {
+  "id": "3be68cad",
+  "lang": "pt",
+  "text": "857"
+ },
+ {
+  "id": "2ce67510",
+  "lang": "pt",
+  "text": "858"
+ },
+ {
+  "id": "2de676a3",
+  "lang": "pt",
+  "text": "859"
+ },
+ {
+  "id": "0f612541",
+  "lang": "pt",
+  "text": "86"
+ },
+ {
+  "id": "a6edf0e3",
+  "lang": "pt",
+  "text": "860"
+ },
+ {
+  "id": "a5edef50",
+  "lang": "pt",
+  "text": "861"
+ },
+ {
+  "id": "a8edf409",
+  "lang": "pt",
+  "text": "862"
+ },
+ {
+  "id": "a7edf276",
+  "lang": "pt",
+  "text": "863"
+ },
+ {
+  "id": "aaedf72f",
+  "lang": "pt",
+  "text": "864"
+ },
+ {
+  "id": "a9edf59c",
+  "lang": "pt",
+  "text": "865"
+ },
+ {
+  "id": "acedfa55",
+  "lang": "pt",
+  "text": "866"
+ },
+ {
+  "id": "abedf8c2",
+  "lang": "pt",
+  "text": "867"
+ },
+ {
+  "id": "aeedfd7b",
+  "lang": "pt",
+  "text": "868"
+ },
+ {
+  "id": "adedfbe8",
+  "lang": "pt",
+  "text": "869"
+ },
+ {
+  "id": "0e6123ae",
+  "lang": "pt",
+  "text": "87"
+ },
+ {
+  "id": "40eb11ba",
+  "lang": "pt",
+  "text": "870"
+ },
+ {
+  "id": "41eb134d",
+  "lang": "pt",
+  "text": "871"
+ },
+ {
+  "id": "3eeb0e94",
+  "lang": "pt",
+  "text": "872"
+ },
+ {
+  "id": "3feb1027",
+  "lang": "pt",
+  "text": "873"
+ },
+ {
+  "id": "3ceb0b6e",
+  "lang": "pt",
+  "text": "874"
+ },
+ {
+  "id": "3deb0d01",
+  "lang": "pt",
+  "text": "875"
+ },
+ {
+  "id": "3aeb0848",
+  "lang": "pt",
+  "text": "876"
+ },
+ {
+  "id": "3beb09db",
+  "lang": "pt",
+  "text": "877"
+ },
+ {
+  "id": "38eb0522",
+  "lang": "pt",
+  "text": "878"
+ },
+ {
+  "id": "39eb06b5",
+  "lang": "pt",
+  "text": "879"
+ },
+ {
+  "id": "09611bcf",
+  "lang": "pt",
+  "text": "88"
+ },
+ {
+  "id": "c2df126d",
+  "lang": "pt",
+  "text": "880"
+ },
+ {
+  "id": "c1df10da",
+  "lang": "pt",
+  "text": "881"
+ },
+ {
+  "id": "c0df0f47",
+  "lang": "pt",
+  "text": "882"
+ },
+ {
+  "id": "bfdf0db4",
+  "lang": "pt",
+  "text": "883"
+ },
+ {
+  "id": "bedf0c21",
+  "lang": "pt",
+  "text": "884"
+ },
+ {
+  "id": "bddf0a8e",
+  "lang": "pt",
+  "text": "885"
+ },
+ {
+  "id": "bcdf08fb",
+  "lang": "pt",
+  "text": "886"
+ },
+ {
+  "id": "bbdf0768",
+  "lang": "pt",
+  "text": "887"
+ },
+ {
+  "id": "badf05d5",
+  "lang": "pt",
+  "text": "888"
+ },
+ {
+  "id": "b9df0442",
+  "lang": "pt",
+  "text": "889"
+ },
+ {
+  "id": "08611a3c",
+  "lang": "pt",
+  "text": "89"
+ },
+ {
+  "id": "3cdc00e4",
+  "lang": "pt",
+  "text": "890"
+ },
+ {
+  "id": "3ddc0277",
+  "lang": "pt",
+  "text": "891"
+ },
+ {
+  "id": "3edc040a",
+  "lang": "pt",
+  "text": "892"
+ },
+ {
+  "id": "3fdc059d",
+  "lang": "pt",
+  "text": "893"
+ },
+ {
+  "id": "38dbfa98",
+  "lang": "pt",
+  "text": "894"
+ },
+ {
+  "id": "39dbfc2b",
+  "lang": "pt",
+  "text": "895"
+ },
+ {
+  "id": "3adbfdbe",
+  "lang": "pt",
+  "text": "896"
+ },
+ {
+  "id": "3bdbff51",
+  "lang": "pt",
+  "text": "897"
+ },
+ {
+  "id": "34dbf44c",
+  "lang": "pt",
+  "text": "898"
+ },
+ {
+  "id": "35dbf5df",
+  "lang": "pt",
+  "text": "899"
+ },
+ {
+  "id": "4552d0da",
+  "lang": "pt",
+  "text": "9"
+ },
+ {
+  "id": "0b5ee05e",
+  "lang": "pt",
+  "text": "90"
+ },
+ {
+  "id": "545b4d2a",
+  "lang": "pt",
+  "text": "900"
+ },
+ {
+  "id": "555b4ebd",
+  "lang": "pt",
+  "text": "901"
+ },
+ {
+  "id": "525b4a04",
+  "lang": "pt",
+  "text": "902"
+ },
+ {
+  "id": "535b4b97",
+  "lang": "pt",
+  "text": "903"
+ },
+ {
+  "id": "505b46de",
+  "lang": "pt",
+  "text": "904"
+ },
+ {
+  "id": "515b4871",
+  "lang": "pt",
+  "text": "905"
+ },
+ {
+  "id": "4e5b43b8",
+  "lang": "pt",
+  "text": "906"
+ },
+ {
+  "id": "4f5b454b",
+  "lang": "pt",
+  "text": "907"
+ },
+ {
+  "id": "4c5b4092",
+  "lang": "pt",
+  "text": "908"
+ },
+ {
+  "id": "4d5b4225",
+  "lang": "pt",
+  "text": "909"
+ },
+ {
+  "id": "0c5ee1f1",
+  "lang": "pt",
+  "text": "91"
+ },
+ {
+  "id": "3a5d62d3",
+  "lang": "pt",
+  "text": "910"
+ },
+ {
+  "id": "395d6140",
+  "lang": "pt",
+  "text": "911"
+ },
+ {
+  "id": "3c5d65f9",
+  "lang": "pt",
+  "text": "912"
+ },
+ {
+  "id": "3b5d6466",
+  "lang": "pt",
+  "text": "913"
+ },
+ {
+  "id": "3e5d691f",
+  "lang": "pt",
+  "text": "914"
+ },
+ {
+  "id": "3d5d678c",
+  "lang": "pt",
+  "text": "915"
+ },
+ {
+  "id": "405d6c45",
+  "lang": "pt",
+  "text": "916"
+ },
+ {
+  "id": "3f5d6ab2",
+  "lang": "pt",
+  "text": "917"
+ },
+ {
+  "id": "425d6f6b",
+  "lang": "pt",
+  "text": "918"
+ },
+ {
+  "id": "415d6dd8",
+  "lang": "pt",
+  "text": "919"
+ },
+ {
+  "id": "095edd38",
+  "lang": "pt",
+  "text": "92"
+ },
+ {
+  "id": "c855f398",
+  "lang": "pt",
+  "text": "920"
+ },
+ {
+  "id": "c955f52b",
+  "lang": "pt",
+  "text": "921"
+ },
+ {
+  "id": "ca55f6be",
+  "lang": "pt",
+  "text": "922"
+ },
+ {
+  "id": "cb55f851",
+  "lang": "pt",
+  "text": "923"
+ },
+ {
+  "id": "cc55f9e4",
+  "lang": "pt",
+  "text": "924"
+ },
+ {
+  "id": "cd55fb77",
+  "lang": "pt",
+  "text": "925"
+ },
+ {
+  "id": "ce55fd0a",
+  "lang": "pt",
+  "text": "926"
+ },
+ {
+  "id": "cf55fe9d",
+  "lang": "pt",
+  "text": "927"
+ },
+ {
+  "id": "c055e700",
+  "lang": "pt",
+  "text": "928"
+ },
+ {
+  "id": "c155e893",
+  "lang": "pt",
+  "text": "929"
+ },
+ {
+  "id": "0a5edecb",
+  "lang": "pt",
+  "text": "93"
+ },
+ {
+  "id": "4e590521",
+  "lang": "pt",
+  "text": "930"
+ },
+ {
+  "id": "4d59038e",
+  "lang": "pt",
+  "text": "931"
+ },
+ {
+  "id": "4c5901fb",
+  "lang": "pt",
+  "text": "932"
+ },
+ {
+  "id": "4b590068",
+  "lang": "pt",
+  "text": "933"
+ },
+ {
+  "id": "52590b6d",
+  "lang": "pt",
+  "text": "934"
+ },
+ {
+  "id": "515909da",
+  "lang": "pt",
+  "text": "935"
+ },
+ {
+  "id": "50590847",
+  "lang": "pt",
+  "text": "936"
+ },
+ {
+  "id": "4f5906b4",
+  "lang": "pt",
+  "text": "937"
+ },
+ {
+  "id": "4658f889",
+  "lang": "pt",
+  "text": "938"
+ },
+ {
+  "id": "4558f6f6",
+  "lang": "pt",
+  "text": "939"
+ },
+ {
+  "id": "0f5ee6aa",
+  "lang": "pt",
+  "text": "94"
+ },
+ {
+  "id": "cc65046e",
+  "lang": "pt",
+  "text": "940"
+ },
+ {
+  "id": "cd650601",
+  "lang": "pt",
+  "text": "941"
+ },
+ {
+  "id": "ca650148",
+  "lang": "pt",
+  "text": "942"
+ },
+ {
+  "id": "cb6502db",
+  "lang": "pt",
+  "text": "943"
+ },
+ {
+  "id": "d0650aba",
+  "lang": "pt",
+  "text": "944"
+ },
+ {
+  "id": "d1650c4d",
+  "lang": "pt",
+  "text": "945"
+ },
+ {
+  "id": "ce650794",
+  "lang": "pt",
+  "text": "946"
+ },
+ {
+  "id": "cf650927",
+  "lang": "pt",
+  "text": "947"
+ },
+ {
+  "id": "c464f7d6",
+  "lang": "pt",
+  "text": "948"
+ },
+ {
+  "id": "c564f969",
+  "lang": "pt",
+  "text": "949"
+ },
+ {
+  "id": "105ee83d",
+  "lang": "pt",
+  "text": "95"
+ },
+ {
+  "id": "d2674c77",
+  "lang": "pt",
+  "text": "950"
+ },
+ {
+  "id": "d1674ae4",
+  "lang": "pt",
+  "text": "951"
+ },
+ {
+  "id": "d4674f9d",
+  "lang": "pt",
+  "text": "952"
+ },
+ {
+  "id": "d3674e0a",
+  "lang": "pt",
+  "text": "953"
+ },
+ {
+  "id": "ce67462b",
+  "lang": "pt",
+  "text": "954"
+ },
+ {
+  "id": "cd674498",
+  "lang": "pt",
+  "text": "955"
+ },
+ {
+  "id": "d0674951",
+  "lang": "pt",
+  "text": "956"
+ },
+ {
+  "id": "cf6747be",
+  "lang": "pt",
+  "text": "957"
+ },
+ {
+  "id": "ca673fdf",
+  "lang": "pt",
+  "text": "958"
+ },
+ {
+  "id": "c9673e4c",
+  "lang": "pt",
+  "text": "959"
+ },
+ {
+  "id": "0d5ee384",
+  "lang": "pt",
+  "text": "96"
+ },
+ {
+  "id": "c060745c",
+  "lang": "pt",
+  "text": "960"
+ },
+ {
+  "id": "c16075ef",
+  "lang": "pt",
+  "text": "961"
+ },
+ {
+  "id": "c2607782",
+  "lang": "pt",
+  "text": "962"
+ },
+ {
+  "id": "c3607915",
+  "lang": "pt",
+  "text": "963"
+ },
+ {
+  "id": "bc606e10",
+  "lang": "pt",
+  "text": "964"
+ },
+ {
+  "id": "bd606fa3",
+  "lang": "pt",
+  "text": "965"
+ },
+ {
+  "id": "be607136",
+  "lang": "pt",
+  "text": "966"
+ },
+ {
+  "id": "bf6072c9",
+  "lang": "pt",
+  "text": "967"
+ },
+ {
+  "id": "c86080f4",
+  "lang": "pt",
+  "text": "968"
+ },
+ {
+  "id": "c9608287",
+  "lang": "pt",
+  "text": "969"
+ },
+ {
+  "id": "0e5ee517",
+  "lang": "pt",
+  "text": "97"
+ },
+ {
+  "id": "c662bc65",
+  "lang": "pt",
+  "text": "970"
+ },
+ {
+  "id": "c562bad2",
+  "lang": "pt",
+  "text": "971"
+ },
+ {
+  "id": "c462b93f",
+  "lang": "pt",
+  "text": "972"
+ },
+ {
+  "id": "c362b7ac",
+  "lang": "pt",
+  "text": "973"
+ },
+ {
+  "id": "c262b619",
+  "lang": "pt",
+  "text": "974"
+ },
+ {
+  "id": "c162b486",
+  "lang": "pt",
+  "text": "975"
+ },
+ {
+  "id": "c062b2f3",
+  "lang": "pt",
+  "text": "976"
+ },
+ {
+  "id": "bf62b160",
+  "lang": "pt",
+  "text": "977"
+ },
+ {
+  "id": "ce62c8fd",
+  "lang": "pt",
+  "text": "978"
+ },
+ {
+  "id": "cd62c76a",
+  "lang": "pt",
+  "text": "979"
+ },
+ {
+  "id": "035ed3c6",
+  "lang": "pt",
+  "text": "98"
+ },
+ {
+  "id": "4447ac42",
+  "lang": "pt",
+  "text": "980"
+ },
+ {
+  "id": "4547add5",
+  "lang": "pt",
+  "text": "981"
+ },
+ {
+  "id": "4247a91c",
+  "lang": "pt",
+  "text": "982"
+ },
+ {
+  "id": "4347aaaf",
+  "lang": "pt",
+  "text": "983"
+ },
+ {
+  "id": "4047a5f6",
+  "lang": "pt",
+  "text": "984"
+ },
+ {
+  "id": "4147a789",
+  "lang": "pt",
+  "text": "985"
+ },
+ {
+  "id": "3e47a2d0",
+  "lang": "pt",
+  "text": "986"
+ },
+ {
+  "id": "3f47a463",
+  "lang": "pt",
+  "text": "987"
+ },
+ {
+  "id": "4c47b8da",
+  "lang": "pt",
+  "text": "988"
+ },
+ {
+  "id": "4d47ba6d",
+  "lang": "pt",
+  "text": "989"
+ },
+ {
+  "id": "045ed559",
+  "lang": "pt",
+  "text": "99"
+ },
+ {
+  "id": "4a49f44b",
+  "lang": "pt",
+  "text": "990"
+ },
+ {
+  "id": "4949f2b8",
+  "lang": "pt",
+  "text": "991"
+ },
+ {
+  "id": "4c49f771",
+  "lang": "pt",
+  "text": "992"
+ },
+ {
+  "id": "4b49f5de",
+  "lang": "pt",
+  "text": "993"
+ },
+ {
+  "id": "4e49fa97",
+  "lang": "pt",
+  "text": "994"
+ },
+ {
+  "id": "4d49f904",
+  "lang": "pt",
+  "text": "995"
+ },
+ {
+  "id": "5049fdbd",
+  "lang": "pt",
+  "text": "996"
+ },
+ {
+  "id": "4f49fc2a",
+  "lang": "pt",
+  "text": "997"
+ },
+ {
+  "id": "4249e7b3",
+  "lang": "pt",
+  "text": "998"
+ },
+ {
+  "id": "4149e620",
+  "lang": "pt",
+  "text": "999"
+ },
+ {
+  "id": "cb8012cc",
+  "lang": "pt",
+  "text": "A abelha faz Bzzz."
+ },
+ {
+  "id": "32e5732e",
+  "lang": "pt",
+  "text": "a dividir por"
+ },
+ {
+  "id": "bb0bafc4",
+  "lang": "pt",
+  "text": "A vaca faz Muuu."
+ },
+ {
+  "id": "79ebbb86",
+  "lang": "pt",
+  "text": "Abelha"
+ },
+ {
+  "id": "772a1247",
+  "lang": "pt",
+  "text": "Abelha começa com a letra á."
+ },
+ {
+  "id": "96186978",
+  "lang": "pt",
+  "text": "Abelha."
+ },
+ {
+  "id": "6fd408b1",
+  "lang": "pt",
+  "text": "acontecer"
+ },
+ {
+  "id": "be6c2af7",
+  "lang": "pt",
+  "text": "açúcar"
+ },
+ {
+  "id": "3ea35b56",
+  "lang": "pt",
+  "text": "Ainda não. Tenta outra vez."
+ },
+ {
+  "id": "a2edbb25",
+  "lang": "pt",
+  "text": "Ainda não. Vê de quanto em quanto avança."
+ },
+ {
+  "id": "4da79b49",
+  "lang": "pt",
+  "text": "Ajuda o caracol a chegar ao sol. Arrasta o dedo pelo caminho."
+ },
+ {
+  "id": "7108e174",
+  "lang": "pt",
+  "text": "anos. Escolhe um jogo."
+ },
+ {
+  "id": "9ab65485",
+  "lang": "pt",
+  "text": "Ão ão"
+ },
+ {
+  "id": "be1b718e",
+  "lang": "pt",
+  "text": "Árvore"
+ },
+ {
+  "id": "69b703ef",
+  "lang": "pt",
+  "text": "Árvore começa com a letra á."
+ },
+ {
+  "id": "e533dee0",
+  "lang": "pt",
+  "text": "Árvore."
+ },
+ {
+  "id": "0fd86504",
+  "lang": "pt",
+  "text": "atenção"
+ },
+ {
+  "id": "c7093a5e",
+  "lang": "pt",
+  "text": "Auuuu"
+ },
+ {
+  "id": "63819ffa",
+  "lang": "pt",
+  "text": "bá"
+ },
+ {
+  "id": "1682a574",
+  "lang": "pt",
+  "text": "balão"
+ },
+ {
+  "id": "f30418d4",
+  "lang": "pt",
+  "text": "Balão começa com a letra bê."
+ },
+ {
+  "id": "c9aa4cae",
+  "lang": "pt",
+  "text": "Balão."
+ },
+ {
+  "id": "6b08cf75",
+  "lang": "pt",
+  "text": "balões."
+ },
+ {
+  "id": "d6ac06be",
+  "lang": "pt",
+  "text": "banana"
+ },
+ {
+  "id": "0c6f7b16",
+  "lang": "pt",
+  "text": "Banana começa com a letra bê."
+ },
+ {
+  "id": "80ce54b0",
+  "lang": "pt",
+  "text": "Banana."
+ },
+ {
+  "id": "65664cdb",
+  "lang": "pt",
+  "text": "bananas."
+ },
+ {
+  "id": "5b819362",
+  "lang": "pt",
+  "text": "bé"
+ },
+ {
+  "id": "87646937",
+  "lang": "pt",
+  "text": "bebé"
+ },
+ {
+  "id": "f17a38b0",
+  "lang": "pt",
+  "text": "besouro"
+ },
+ {
+  "id": "db825ce2",
+  "lang": "pt",
+  "text": "bi"
+ },
+ {
+  "id": "506ca9ab",
+  "lang": "pt",
+  "text": "bicicleta"
+ },
+ {
+  "id": "920cf415",
+  "lang": "pt",
+  "text": "Bicicleta começa com a letra bê."
+ },
+ {
+  "id": "200edc5f",
+  "lang": "pt",
+  "text": "Bicicleta."
+ },
+ {
+  "id": "518183a4",
+  "lang": "pt",
+  "text": "bó"
+ },
+ {
+  "id": "042c6e17",
+  "lang": "pt",
+  "text": "Boa."
+ },
+ {
+  "id": "5f82291e",
+  "lang": "pt",
+  "text": "Boa. O caracol chegou ao sol."
+ },
+ {
+  "id": "dd48072f",
+  "lang": "pt",
+  "text": "bola"
+ },
+ {
+  "id": "ce1cf1d1",
+  "lang": "pt",
+  "text": "Bola começa com a letra bê."
+ },
+ {
+  "id": "59630693",
+  "lang": "pt",
+  "text": "Bola."
+ },
+ {
+  "id": "f2c5188e",
+  "lang": "pt",
+  "text": "bolas."
+ },
+ {
+  "id": "888c6691",
+  "lang": "pt",
+  "text": "boneca"
+ },
+ {
+  "id": "0b1219cd",
+  "lang": "pt",
+  "text": "Borboleta"
+ },
+ {
+  "id": "608a4adf",
+  "lang": "pt",
+  "text": "Borboleta começa com a letra bê."
+ },
+ {
+  "id": "507ec059",
+  "lang": "pt",
+  "text": "Borboleta."
+ },
+ {
+  "id": "cf8249fe",
+  "lang": "pt",
+  "text": "bu"
+ },
+ {
+  "id": "769f67b7",
+  "lang": "pt",
+  "text": "burro"
+ },
+ {
+  "id": "2bda9d5f",
+  "lang": "pt",
+  "text": "Bzzz"
+ },
+ {
+  "id": "7409ceee",
+  "lang": "pt",
+  "text": "cabeça"
+ },
+ {
+  "id": "65e78b48",
+  "lang": "pt",
+  "text": "Cada número é o dobro do anterior."
+ },
+ {
+  "id": "cfac3236",
+  "lang": "pt",
+  "text": "Cão"
+ },
+ {
+  "id": "b3d86295",
+  "lang": "pt",
+  "text": "Cão começa com a letra cê."
+ },
+ {
+  "id": "0412dbc8",
+  "lang": "pt",
+  "text": "Cão."
+ },
+ {
+  "id": "e6a21de8",
+  "lang": "pt",
+  "text": "Carro"
+ },
+ {
+  "id": "3e0d7b1f",
+  "lang": "pt",
+  "text": "Carro começa com a letra cê."
+ },
+ {
+  "id": "d734deb2",
+  "lang": "pt",
+  "text": "Carro."
+ },
+ {
+  "id": "e2775e97",
+  "lang": "pt",
+  "text": "Casa"
+ },
+ {
+  "id": "3ff0e482",
+  "lang": "pt",
+  "text": "Casa começa com a letra cê."
+ },
+ {
+  "id": "3aea1d3b",
+  "lang": "pt",
+  "text": "Casa."
+ },
+ {
+  "id": "2ae421a2",
+  "lang": "pt",
+  "text": "cenoura"
+ },
+ {
+  "id": "a3d5bc62",
+  "lang": "pt",
+  "text": "chave"
+ },
+ {
+  "id": "df141d2f",
+  "lang": "pt",
+  "text": "chocolate"
+ },
+ {
+  "id": "c0dd58a2",
+  "lang": "pt",
+  "text": "chuva"
+ },
+ {
+  "id": "5a5efbc6",
+  "lang": "pt",
+  "text": "Cócórócó"
+ },
+ {
+  "id": "1ba58264",
+  "lang": "pt",
+  "text": "Com que letra começa?"
+ },
+ {
+  "id": "3d379058",
+  "lang": "pt",
+  "text": "começa com a letra á."
+ },
+ {
+  "id": "777ec40f",
+  "lang": "pt",
+  "text": "começa com a letra bê."
+ },
+ {
+  "id": "0627e990",
+  "lang": "pt",
+  "text": "começa com a letra cê."
+ },
+ {
+  "id": "82767229",
+  "lang": "pt",
+  "text": "começa com a letra dê."
+ },
+ {
+  "id": "5d4b4a70",
+  "lang": "pt",
+  "text": "começa com a letra é."
+ },
+ {
+  "id": "b780fbfb",
+  "lang": "pt",
+  "text": "começa com a letra éfe."
+ },
+ {
+  "id": "0a04eea5",
+  "lang": "pt",
+  "text": "começa com a letra éle."
+ },
+ {
+  "id": "745b8dfe",
+  "lang": "pt",
+  "text": "começa com a letra éme."
+ },
+ {
+  "id": "30e9e2b3",
+  "lang": "pt",
+  "text": "começa com a letra éne."
+ },
+ {
+  "id": "290baa71",
+  "lang": "pt",
+  "text": "começa com a letra érre."
+ },
+ {
+  "id": "a52d7f3f",
+  "lang": "pt",
+  "text": "começa com a letra ésse."
+ },
+ {
+  "id": "bd52d374",
+  "lang": "pt",
+  "text": "começa com a letra gê."
+ },
+ {
+  "id": "9dbdd9f5",
+  "lang": "pt",
+  "text": "começa com a letra pê."
+ },
+ {
+  "id": "30437159",
+  "lang": "pt",
+  "text": "começa com a letra tê."
+ },
+ {
+  "id": "f6e2a9c3",
+  "lang": "pt",
+  "text": "começa com a letra vê."
+ },
+ {
+  "id": "609c1393",
+  "lang": "pt",
+  "text": "Como se escreve?"
+ },
+ {
+  "id": "028a404c",
+  "lang": "pt",
+  "text": "Conta outra vez."
+ },
+ {
+  "id": "86fca217",
+  "lang": "pt",
+  "text": "Coração"
+ },
+ {
+  "id": "0c25c502",
+  "lang": "pt",
+  "text": "Coração começa com a letra cê."
+ },
+ {
+  "id": "b8b35fbb",
+  "lang": "pt",
+  "text": "Coração."
+ },
+ {
+  "id": "f95d4c55",
+  "lang": "pt",
+  "text": "cozinha"
+ },
+ {
+  "id": "eee12ad8",
+  "lang": "pt",
+  "text": "crescer"
+ },
+ {
+  "id": "e14380d1",
+  "lang": "pt",
+  "text": "Croac croac"
+ },
+ {
+  "id": "577d0fe8",
+  "lang": "pt",
+  "text": "dá"
+ },
+ {
+  "id": "7d2531d1",
+  "lang": "pt",
+  "text": "dado"
+ },
+ {
+  "id": "4f7d0350",
+  "lang": "pt",
+  "text": "dé"
+ },
+ {
+  "id": "51e96ccd",
+  "lang": "pt",
+  "text": "dedo"
+ },
+ {
+  "id": "e0af3a91",
+  "lang": "pt",
+  "text": "dente"
+ },
+ {
+  "id": "cf7dccd0",
+  "lang": "pt",
+  "text": "di"
+ },
+ {
+  "id": "337bc8cc",
+  "lang": "pt",
+  "text": "dinossauro"
+ },
+ {
+  "id": "faac1f36",
+  "lang": "pt",
+  "text": "Dinossauro começa com a letra dê."
+ },
+ {
+  "id": "eddd3bc6",
+  "lang": "pt",
+  "text": "Dinossauro."
+ },
+ {
+  "id": "497cf9de",
+  "lang": "pt",
+  "text": "dó"
+ },
+ {
+  "id": "bde9fb22",
+  "lang": "pt",
+  "text": "doce"
+ },
+ {
+  "id": "a8037066",
+  "lang": "pt",
+  "text": "dois"
+ },
+ {
+  "id": "24a4252e",
+  "lang": "pt",
+  "text": "dois? Conta outra vez."
+ },
+ {
+  "id": "6a7d7a3f",
+  "lang": "pt",
+  "text": "dominó"
+ },
+ {
+  "id": "cb7dc684",
+  "lang": "pt",
+  "text": "du"
+ },
+ {
+  "id": "802900e4",
+  "lang": "pt",
+  "text": "duas"
+ },
+ {
+  "id": "76332ec0",
+  "lang": "pt",
+  "text": "duas? Conta outra vez."
+ },
+ {
+  "id": "91d96454",
+  "lang": "pt",
+  "text": "duende"
+ },
+ {
+  "id": "e9524006",
+  "lang": "pt",
+  "text": "e"
+ },
+ {
+  "id": "7551896a",
+  "lang": "pt",
+  "text": "é"
+ },
+ {
+  "id": "7daebf97",
+  "lang": "pt",
+  "text": "é Abelha"
+ },
+ {
+  "id": "10d1e457",
+  "lang": "pt",
+  "text": "é Árvore"
+ },
+ {
+  "id": "ed687993",
+  "lang": "pt",
+  "text": "é Balão"
+ },
+ {
+  "id": "1307a44b",
+  "lang": "pt",
+  "text": "é Banana"
+ },
+ {
+  "id": "181bdd28",
+  "lang": "pt",
+  "text": "é Bicicleta"
+ },
+ {
+  "id": "0ac452e2",
+  "lang": "pt",
+  "text": "é Bola"
+ },
+ {
+  "id": "3a6af1c6",
+  "lang": "pt",
+  "text": "é Borboleta"
+ },
+ {
+  "id": "628c96d9",
+  "lang": "pt",
+  "text": "é Cão"
+ },
+ {
+  "id": "a4cbb49b",
+  "lang": "pt",
+  "text": "é Carro"
+ },
+ {
+  "id": "1bc5e236",
+  "lang": "pt",
+  "text": "é Casa"
+ },
+ {
+  "id": "069ca618",
+  "lang": "pt",
+  "text": "é Coração"
+ },
+ {
+  "id": "e1ffbab5",
+  "lang": "pt",
+  "text": "é Dinossauro"
+ },
+ {
+  "id": "799b925c",
+  "lang": "pt",
+  "text": "é Estrela"
+ },
+ {
+  "id": "f79b1451",
+  "lang": "pt",
+  "text": "é Flor"
+ },
+ {
+  "id": "3e2ad969",
+  "lang": "pt",
+  "text": "é Foca"
+ },
+ {
+  "id": "e31143f3",
+  "lang": "pt",
+  "text": "é Gato"
+ },
+ {
+  "id": "4eead178",
+  "lang": "pt",
+  "text": "é Gelado"
+ },
+ {
+  "id": "46d8b2a6",
+  "lang": "pt",
+  "text": "é Girafa"
+ },
+ {
+  "id": "7ade0205",
+  "lang": "pt",
+  "text": "é Guitarra"
+ },
+ {
+  "id": "1330df63",
+  "lang": "pt",
+  "text": "é Leão"
+ },
+ {
+  "id": "eb65ccc2",
+  "lang": "pt",
+  "text": "é Limão"
+ },
+ {
+  "id": "9ff3131c",
+  "lang": "pt",
+  "text": "é Lobo"
+ },
+ {
+  "id": "d719e2e8",
+  "lang": "pt",
+  "text": "é Lua"
+ },
+ {
+  "id": "dac9768a",
+  "lang": "pt",
+  "text": "é Maçã"
+ },
+ {
+  "id": "1eeab558",
+  "lang": "pt",
+  "text": "e meia."
+ },
+ {
+  "id": "33b32fbd",
+  "lang": "pt",
+  "text": "é Morango"
+ },
+ {
+  "id": "ea7e9f85",
+  "lang": "pt",
+  "text": "é Nuvem"
+ },
+ {
+  "id": "837eea67",
+  "lang": "pt",
+  "text": "É o balão amarelo."
+ },
+ {
+  "id": "d2a3d7fa",
+  "lang": "pt",
+  "text": "É o balão azul."
+ },
+ {
+  "id": "94d849d7",
+  "lang": "pt",
+  "text": "É o balão branco."
+ },
+ {
+  "id": "8a4214d7",
+  "lang": "pt",
+  "text": "É o balão castanho."
+ },
+ {
+  "id": "3b0d177c",
+  "lang": "pt",
+  "text": "É o balão cor-de-rosa."
+ },
+ {
+  "id": "9a8f73b7",
+  "lang": "pt",
+  "text": "É o balão laranja."
+ },
+ {
+  "id": "5f75d230",
+  "lang": "pt",
+  "text": "É o balão preto."
+ },
+ {
+  "id": "210ea5f2",
+  "lang": "pt",
+  "text": "É o balão roxo."
+ },
+ {
+  "id": "c8c292ba",
+  "lang": "pt",
+  "text": "É o balão verde."
+ },
+ {
+  "id": "aad9794c",
+  "lang": "pt",
+  "text": "É o balão vermelho."
+ },
+ {
+  "id": "4f778310",
+  "lang": "pt",
+  "text": "é Pato"
+ },
+ {
+  "id": "216aeccb",
+  "lang": "pt",
+  "text": "é Peixe"
+ },
+ {
+  "id": "b07b03a7",
+  "lang": "pt",
+  "text": "é Pinguim"
+ },
+ {
+  "id": "ad302169",
+  "lang": "pt",
+  "text": "é Porco"
+ },
+ {
+  "id": "2ea3e47a",
+  "lang": "pt",
+  "text": "é Rato"
+ },
+ {
+  "id": "453ac80e",
+  "lang": "pt",
+  "text": "é Rei"
+ },
+ {
+  "id": "33417a07",
+  "lang": "pt",
+  "text": "é Robô"
+ },
+ {
+  "id": "0ffae2fb",
+  "lang": "pt",
+  "text": "é Sapo"
+ },
+ {
+  "id": "76f980a9",
+  "lang": "pt",
+  "text": "é Sino"
+ },
+ {
+  "id": "912a8a2c",
+  "lang": "pt",
+  "text": "é Sol"
+ },
+ {
+  "id": "6e8c299b",
+  "lang": "pt",
+  "text": "é Tambor"
+ },
+ {
+  "id": "6329826b",
+  "lang": "pt",
+  "text": "é Tigre"
+ },
+ {
+  "id": "56292058",
+  "lang": "pt",
+  "text": "é Tubarão"
+ },
+ {
+  "id": "4e643672",
+  "lang": "pt",
+  "text": "e um quarto."
+ },
+ {
+  "id": "e842ab48",
+  "lang": "pt",
+  "text": "É uma e"
+ },
+ {
+  "id": "fe32c3f6",
+  "lang": "pt",
+  "text": "É uma e meia."
+ },
+ {
+  "id": "714453ec",
+  "lang": "pt",
+  "text": "É uma e um quarto."
+ },
+ {
+  "id": "24fdd721",
+  "lang": "pt",
+  "text": "É uma hora."
+ },
+ {
+  "id": "d4846f8b",
+  "lang": "pt",
+  "text": "é Vaca"
+ },
+ {
+  "id": "b77b6871",
+  "lang": "pt",
+  "text": "em"
+ },
+ {
+  "id": "9bb26bae",
+  "lang": "pt",
+  "text": "Encontra os pares iguais."
+ },
+ {
+  "id": "56ea5cbc",
+  "lang": "pt",
+  "text": "enxada"
+ },
+ {
+  "id": "260e71d2",
+  "lang": "pt",
+  "text": "escola"
+ },
+ {
+  "id": "8f8787b9",
+  "lang": "pt",
+  "text": "Escolhe o nível."
+ },
+ {
+  "id": "5e12df4c",
+  "lang": "pt",
+  "text": "Escreve-se assim: acontecer."
+ },
+ {
+  "id": "b54e21fc",
+  "lang": "pt",
+  "text": "Escreve-se assim: açúcar."
+ },
+ {
+  "id": "256d7ec7",
+  "lang": "pt",
+  "text": "Escreve-se assim: atenção."
+ },
+ {
+  "id": "ca2d59ea",
+  "lang": "pt",
+  "text": "Escreve-se assim: bicicleta."
+ },
+ {
+  "id": "ef4219a7",
+  "lang": "pt",
+  "text": "Escreve-se assim: cabeça."
+ },
+ {
+  "id": "bce41bc0",
+  "lang": "pt",
+  "text": "Escreve-se assim: casa."
+ },
+ {
+  "id": "4c526b89",
+  "lang": "pt",
+  "text": "Escreve-se assim: cenoura."
+ },
+ {
+  "id": "28c239ed",
+  "lang": "pt",
+  "text": "Escreve-se assim: chave."
+ },
+ {
+  "id": "bdabacfe",
+  "lang": "pt",
+  "text": "Escreve-se assim: chocolate."
+ },
+ {
+  "id": "c7899d25",
+  "lang": "pt",
+  "text": "Escreve-se assim: chuva."
+ },
+ {
+  "id": "dc98f4c0",
+  "lang": "pt",
+  "text": "Escreve-se assim: cozinha."
+ },
+ {
+  "id": "93f346c7",
+  "lang": "pt",
+  "text": "Escreve-se assim: crescer."
+ },
+ {
+  "id": "144b35b5",
+  "lang": "pt",
+  "text": "Escreve-se assim: enxada."
+ },
+ {
+  "id": "f617e53b",
+  "lang": "pt",
+  "text": "Escreve-se assim: escola."
+ },
+ {
+  "id": "4fddf7f6",
+  "lang": "pt",
+  "text": "Escreve-se assim: exame."
+ },
+ {
+  "id": "94ac6dfc",
+  "lang": "pt",
+  "text": "Escreve-se assim: exceção."
+ },
+ {
+  "id": "f3654815",
+  "lang": "pt",
+  "text": "Escreve-se assim: exercício."
+ },
+ {
+  "id": "474428a4",
+  "lang": "pt",
+  "text": "Escreve-se assim: êxito."
+ },
+ {
+  "id": "7f3d4710",
+  "lang": "pt",
+  "text": "Escreve-se assim: galinha."
+ },
+ {
+  "id": "a657113a",
+  "lang": "pt",
+  "text": "Escreve-se assim: gelado."
+ },
+ {
+  "id": "0d73ba80",
+  "lang": "pt",
+  "text": "Escreve-se assim: girafa."
+ },
+ {
+  "id": "64e1e6e0",
+  "lang": "pt",
+  "text": "Escreve-se assim: hoje."
+ },
+ {
+  "id": "3bf6af56",
+  "lang": "pt",
+  "text": "Escreve-se assim: homem."
+ },
+ {
+  "id": "ca25ce26",
+  "lang": "pt",
+  "text": "Escreve-se assim: horário."
+ },
+ {
+  "id": "3f08310e",
+  "lang": "pt",
+  "text": "Escreve-se assim: hospital."
+ },
+ {
+  "id": "ab89b533",
+  "lang": "pt",
+  "text": "Escreve-se assim: húmido."
+ },
+ {
+  "id": "a1d9688d",
+  "lang": "pt",
+  "text": "Escreve-se assim: janela."
+ },
+ {
+  "id": "6e8ae7f7",
+  "lang": "pt",
+  "text": "Escreve-se assim: jeito."
+ },
+ {
+  "id": "d6d73d1f",
+  "lang": "pt",
+  "text": "Escreve-se assim: mexer."
+ },
+ {
+  "id": "1518c2ec",
+  "lang": "pt",
+  "text": "Escreve-se assim: nascer."
+ },
+ {
+  "id": "efc217b9",
+  "lang": "pt",
+  "text": "Escreve-se assim: ninguém."
+ },
+ {
+  "id": "259cc8e6",
+  "lang": "pt",
+  "text": "Escreve-se assim: paciência."
+ },
+ {
+  "id": "73f27c60",
+  "lang": "pt",
+  "text": "Escreve-se assim: passarinho."
+ },
+ {
+  "id": "2a2eabc7",
+  "lang": "pt",
+  "text": "Escreve-se assim: peixe."
+ },
+ {
+  "id": "dfc35dc3",
+  "lang": "pt",
+  "text": "Escreve-se assim: pêssego."
+ },
+ {
+  "id": "ebf4ea13",
+  "lang": "pt",
+  "text": "Escreve-se assim: piscina."
+ },
+ {
+  "id": "2e8fb674",
+  "lang": "pt",
+  "text": "Escreve-se assim: próximo."
+ },
+ {
+  "id": "5a9c3bb0",
+  "lang": "pt",
+  "text": "Escreve-se assim: quatro."
+ },
+ {
+  "id": "53911d90",
+  "lang": "pt",
+  "text": "Escreve-se assim: quinze."
+ },
+ {
+  "id": "5877eb16",
+  "lang": "pt",
+  "text": "Escreve-se assim: sapato."
+ },
+ {
+  "id": "b9c65d02",
+  "lang": "pt",
+  "text": "Escreve-se assim: também."
+ },
+ {
+  "id": "4aa4db2c",
+  "lang": "pt",
+  "text": "Escreve-se assim: táxi."
+ },
+ {
+  "id": "311855a1",
+  "lang": "pt",
+  "text": "Escreve-se assim: telhado."
+ },
+ {
+  "id": "43e523a1",
+  "lang": "pt",
+  "text": "Escreve-se assim: viagem."
+ },
+ {
+  "id": "93077cf9",
+  "lang": "pt",
+  "text": "Essa é a estrela."
+ },
+ {
+  "id": "f1ac8632",
+  "lang": "pt",
+  "text": "Esse balão é amarelo."
+ },
+ {
+  "id": "40fbd261",
+  "lang": "pt",
+  "text": "Esse balão é azul."
+ },
+ {
+  "id": "d818fcc4",
+  "lang": "pt",
+  "text": "Esse balão é branco."
+ },
+ {
+  "id": "e293949c",
+  "lang": "pt",
+  "text": "Esse balão é castanho."
+ },
+ {
+  "id": "7615ee95",
+  "lang": "pt",
+  "text": "Esse balão é cor-de-rosa."
+ },
+ {
+  "id": "7755b9b6",
+  "lang": "pt",
+  "text": "Esse balão é laranja."
+ },
+ {
+  "id": "15868519",
+  "lang": "pt",
+  "text": "Esse balão é preto."
+ },
+ {
+  "id": "e4347055",
+  "lang": "pt",
+  "text": "Esse balão é roxo."
+ },
+ {
+  "id": "4abfd2db",
+  "lang": "pt",
+  "text": "Esse balão é verde."
+ },
+ {
+  "id": "3884da8f",
+  "lang": "pt",
+  "text": "Esse balão é vermelho."
+ },
+ {
+  "id": "20ba7e44",
+  "lang": "pt",
+  "text": "Esse é o círculo."
+ },
+ {
+  "id": "634792ab",
+  "lang": "pt",
+  "text": "Esse é o coração."
+ },
+ {
+  "id": "563c8e30",
+  "lang": "pt",
+  "text": "Esse é o hexágono."
+ },
+ {
+  "id": "4ea0cab0",
+  "lang": "pt",
+  "text": "Esse é o losango."
+ },
+ {
+  "id": "bca13366",
+  "lang": "pt",
+  "text": "Esse é o quadrado."
+ },
+ {
+  "id": "30d45d6b",
+  "lang": "pt",
+  "text": "Esse é o retângulo."
+ },
+ {
+  "id": "84438ded",
+  "lang": "pt",
+  "text": "Esse é o triângulo."
+ },
+ {
+  "id": "a02b8a9c",
+  "lang": "pt",
+  "text": "Esta é a estrela."
+ },
+ {
+  "id": "a5bb25e5",
+  "lang": "pt",
+  "text": "Esta palavra diz Abelha."
+ },
+ {
+  "id": "30ce4a51",
+  "lang": "pt",
+  "text": "Esta palavra diz Árvore."
+ },
+ {
+  "id": "b1d389ad",
+  "lang": "pt",
+  "text": "Esta palavra diz Balão."
+ },
+ {
+  "id": "e6997241",
+  "lang": "pt",
+  "text": "Esta palavra diz Banana."
+ },
+ {
+  "id": "033c4d68",
+  "lang": "pt",
+  "text": "Esta palavra diz Bicicleta."
+ },
+ {
+  "id": "8aadbaea",
+  "lang": "pt",
+  "text": "Esta palavra diz Bola."
+ },
+ {
+  "id": "ac3bf96e",
+  "lang": "pt",
+  "text": "Esta palavra diz Borboleta."
+ },
+ {
+  "id": "524092bb",
+  "lang": "pt",
+  "text": "Esta palavra diz Cão."
+ },
+ {
+  "id": "1d9ffc11",
+  "lang": "pt",
+  "text": "Esta palavra diz Carro."
+ },
+ {
+  "id": "d9f0194e",
+  "lang": "pt",
+  "text": "Esta palavra diz Casa."
+ },
+ {
+  "id": "e321c88c",
+  "lang": "pt",
+  "text": "Esta palavra diz Coração."
+ },
+ {
+  "id": "bbaf1917",
+  "lang": "pt",
+  "text": "Esta palavra diz Dinossauro."
+ },
+ {
+  "id": "ca54b3c8",
+  "lang": "pt",
+  "text": "Esta palavra diz Estrela."
+ },
+ {
+  "id": "047da627",
+  "lang": "pt",
+  "text": "Esta palavra diz Flor."
+ },
+ {
+  "id": "24919d1f",
+  "lang": "pt",
+  "text": "Esta palavra diz Foca."
+ },
+ {
+  "id": "07571d2d",
+  "lang": "pt",
+  "text": "Esta palavra diz Gato."
+ },
+ {
+  "id": "d731b498",
+  "lang": "pt",
+  "text": "Esta palavra diz Gelado."
+ },
+ {
+  "id": "4d8357e2",
+  "lang": "pt",
+  "text": "Esta palavra diz Girafa."
+ },
+ {
+  "id": "7f5feb43",
+  "lang": "pt",
+  "text": "Esta palavra diz Guitarra."
+ },
+ {
+  "id": "c6795b45",
+  "lang": "pt",
+  "text": "Esta palavra diz Leão."
+ },
+ {
+  "id": "bcbb9f56",
+  "lang": "pt",
+  "text": "Esta palavra diz Limão."
+ },
+ {
+  "id": "c9b15270",
+  "lang": "pt",
+  "text": "Esta palavra diz Lobo."
+ },
+ {
+  "id": "deafac14",
+  "lang": "pt",
+  "text": "Esta palavra diz Lua."
+ },
+ {
+  "id": "d4d36e42",
+  "lang": "pt",
+  "text": "Esta palavra diz Maçã."
+ },
+ {
+  "id": "4dfe2b37",
+  "lang": "pt",
+  "text": "Esta palavra diz Morango."
+ },
+ {
+  "id": "7a564beb",
+  "lang": "pt",
+  "text": "Esta palavra diz Nuvem."
+ },
+ {
+  "id": "380aa724",
+  "lang": "pt",
+  "text": "Esta palavra diz Pato."
+ },
+ {
+  "id": "d1bbd919",
+  "lang": "pt",
+  "text": "Esta palavra diz Peixe."
+ },
+ {
+  "id": "5d8adf5d",
+  "lang": "pt",
+  "text": "Esta palavra diz Pinguim."
+ },
+ {
+  "id": "d5fd28af",
+  "lang": "pt",
+  "text": "Esta palavra diz Porco."
+ },
+ {
+  "id": "f3063be2",
+  "lang": "pt",
+  "text": "Esta palavra diz Rato."
+ },
+ {
+  "id": "25a3b32e",
+  "lang": "pt",
+  "text": "Esta palavra diz Rei."
+ },
+ {
+  "id": "ed3be6ad",
+  "lang": "pt",
+  "text": "Esta palavra diz Robô."
+ },
+ {
+  "id": "47586abd",
+  "lang": "pt",
+  "text": "Esta palavra diz Sapo."
+ },
+ {
+  "id": "9c9bc497",
+  "lang": "pt",
+  "text": "Esta palavra diz Sino."
+ },
+ {
+  "id": "a555cde8",
+  "lang": "pt",
+  "text": "Esta palavra diz Sol."
+ },
+ {
+  "id": "48c81aa1",
+  "lang": "pt",
+  "text": "Esta palavra diz Tambor."
+ },
+ {
+  "id": "26120b71",
+  "lang": "pt",
+  "text": "Esta palavra diz Tigre."
+ },
+ {
+  "id": "e4e0d534",
+  "lang": "pt",
+  "text": "Esta palavra diz Tubarão."
+ },
+ {
+  "id": "69853345",
+  "lang": "pt",
+  "text": "Esta palavra diz Vaca."
+ },
+ {
+  "id": "09f12921",
+  "lang": "pt",
+  "text": "Este é o círculo."
+ },
+ {
+  "id": "d99b623e",
+  "lang": "pt",
+  "text": "Este é o coração."
+ },
+ {
+  "id": "79594197",
+  "lang": "pt",
+  "text": "Este é o hexágono."
+ },
+ {
+  "id": "081c938d",
+  "lang": "pt",
+  "text": "Este é o losango."
+ },
+ {
+  "id": "16073465",
+  "lang": "pt",
+  "text": "Este é o quadrado."
+ },
+ {
+  "id": "5eb7b9f2",
+  "lang": "pt",
+  "text": "Este é o retângulo."
+ },
+ {
+  "id": "7c90aae4",
+  "lang": "pt",
+  "text": "Este é o triângulo."
+ },
+ {
+  "id": "faf72edb",
+  "lang": "pt",
+  "text": "Estrela"
+ },
+ {
+  "id": "bc109ce2",
+  "lang": "pt",
+  "text": "Estrela começa com a letra é."
+ },
+ {
+  "id": "081eebaf",
+  "lang": "pt",
+  "text": "Estrela."
+ },
+ {
+  "id": "e6edfd62",
+  "lang": "pt",
+  "text": "estrelas."
+ },
+ {
+  "id": "923a5393",
+  "lang": "pt",
+  "text": "exame"
+ },
+ {
+  "id": "d99cca59",
+  "lang": "pt",
+  "text": "exceção"
+ },
+ {
+  "id": "a801e660",
+  "lang": "pt",
+  "text": "Excelente."
+ },
+ {
+  "id": "fc2d478a",
+  "lang": "pt",
+  "text": "exercício"
+ },
+ {
+  "id": "2523a7d5",
+  "lang": "pt",
+  "text": "êxito"
+ },
+ {
+  "id": "4b787fd6",
+  "lang": "pt",
+  "text": "fá"
+ },
+ {
+  "id": "6a58650a",
+  "lang": "pt",
+  "text": "faca"
+ },
+ {
+  "id": "7a51c275",
+  "lang": "pt",
+  "text": "fada"
+ },
+ {
+  "id": "c862dea1",
+  "lang": "pt",
+  "text": "Fantástico."
+ },
+ {
+  "id": "12ec06b9",
+  "lang": "pt",
+  "text": "Fantástico. Ganhaste cinco estrelas."
+ },
+ {
+  "id": "53788c6e",
+  "lang": "pt",
+  "text": "fé"
+ },
+ {
+  "id": "b762252b",
+  "lang": "pt",
+  "text": "feijão"
+ },
+ {
+  "id": "d377c2ee",
+  "lang": "pt",
+  "text": "fi"
+ },
+ {
+  "id": "c2e63b8c",
+  "lang": "pt",
+  "text": "figo"
+ },
+ {
+  "id": "d10f9f9d",
+  "lang": "pt",
+  "text": "fita"
+ },
+ {
+  "id": "eef7fd9c",
+  "lang": "pt",
+  "text": "Flor"
+ },
+ {
+  "id": "43806fde",
+  "lang": "pt",
+  "text": "Flor começa com a letra éfe."
+ },
+ {
+  "id": "e2645f36",
+  "lang": "pt",
+  "text": "Flor."
+ },
+ {
+  "id": "efd5b502",
+  "lang": "pt",
+  "text": "flores."
+ },
+ {
+  "id": "39786380",
+  "lang": "pt",
+  "text": "fó"
+ },
+ {
+  "id": "b8a2e8dc",
+  "lang": "pt",
+  "text": "foca"
+ },
+ {
+  "id": "18648b1e",
+  "lang": "pt",
+  "text": "Foca começa com a letra éfe."
+ },
+ {
+  "id": "9a74b4f6",
+  "lang": "pt",
+  "text": "Foca."
+ },
+ {
+  "id": "99abeb33",
+  "lang": "pt",
+  "text": "folha"
+ },
+ {
+  "id": "bf77a372",
+  "lang": "pt",
+  "text": "fu"
+ },
+ {
+  "id": "8d456631",
+  "lang": "pt",
+  "text": "funil"
+ },
+ {
+  "id": "27747593",
+  "lang": "pt",
+  "text": "gá"
+ },
+ {
+  "id": "96c73d11",
+  "lang": "pt",
+  "text": "galinha"
+ },
+ {
+  "id": "7d56e8a6",
+  "lang": "pt",
+  "text": "galo"
+ },
+ {
+  "id": "7d1c517e",
+  "lang": "pt",
+  "text": "gato"
+ },
+ {
+  "id": "49475f21",
+  "lang": "pt",
+  "text": "Gato começa com a letra gê."
+ },
+ {
+  "id": "439400f0",
+  "lang": "pt",
+  "text": "Gato."
+ },
+ {
+  "id": "2f74822b",
+  "lang": "pt",
+  "text": "gé"
+ },
+ {
+  "id": "b5f4ad21",
+  "lang": "pt",
+  "text": "gelado"
+ },
+ {
+  "id": "d9bdaaf8",
+  "lang": "pt",
+  "text": "Gelado começa com a letra gê."
+ },
+ {
+  "id": "7f2c6e9d",
+  "lang": "pt",
+  "text": "Gelado."
+ },
+ {
+  "id": "2f7978d2",
+  "lang": "pt",
+  "text": "gelo"
+ },
+ {
+  "id": "af754bab",
+  "lang": "pt",
+  "text": "gi"
+ },
+ {
+  "id": "333c361b",
+  "lang": "pt",
+  "text": "girafa"
+ },
+ {
+  "id": "0cb66032",
+  "lang": "pt",
+  "text": "Girafa começa com a letra gê."
+ },
+ {
+  "id": "dcc9556f",
+  "lang": "pt",
+  "text": "Girafa."
+ },
+ {
+  "id": "397491e9",
+  "lang": "pt",
+  "text": "gó"
+ },
+ {
+  "id": "5902fc36",
+  "lang": "pt",
+  "text": "gorro"
+ },
+ {
+  "id": "77a5de1e",
+  "lang": "pt",
+  "text": "gota"
+ },
+ {
+  "id": "bb755e8f",
+  "lang": "pt",
+  "text": "gu"
+ },
+ {
+  "id": "9bf699d8",
+  "lang": "pt",
+  "text": "guitarra"
+ },
+ {
+  "id": "342ebef3",
+  "lang": "pt",
+  "text": "Guitarra começa com a letra gê."
+ },
+ {
+  "id": "7b345e42",
+  "lang": "pt",
+  "text": "Guitarra."
+ },
+ {
+  "id": "5f9b3194",
+  "lang": "pt",
+  "text": "Há"
+ },
+ {
+  "id": "59470bcd",
+  "lang": "pt",
+  "text": "Há dois balões."
+ },
+ {
+  "id": "46850dfb",
+  "lang": "pt",
+  "text": "Há dois morangos."
+ },
+ {
+  "id": "bc715cfc",
+  "lang": "pt",
+  "text": "Há dois patos."
+ },
+ {
+  "id": "9fefcfb9",
+  "lang": "pt",
+  "text": "Há dois peixes."
+ },
+ {
+  "id": "accd9d51",
+  "lang": "pt",
+  "text": "Há duas bananas."
+ },
+ {
+  "id": "50f0ebb0",
+  "lang": "pt",
+  "text": "Há duas bolas."
+ },
+ {
+  "id": "e5c1cf38",
+  "lang": "pt",
+  "text": "Há duas estrelas."
+ },
+ {
+  "id": "c1600c24",
+  "lang": "pt",
+  "text": "Há duas flores."
+ },
+ {
+  "id": "9496ce40",
+  "lang": "pt",
+  "text": "Há duas maçãs."
+ },
+ {
+  "id": "a2715fef",
+  "lang": "pt",
+  "text": "Há um balão."
+ },
+ {
+  "id": "8457ca91",
+  "lang": "pt",
+  "text": "Há um morango."
+ },
+ {
+  "id": "69021182",
+  "lang": "pt",
+  "text": "Há um pato."
+ },
+ {
+  "id": "fe061a27",
+  "lang": "pt",
+  "text": "Há um peixe."
+ },
+ {
+  "id": "fb437a24",
+  "lang": "pt",
+  "text": "Há uma banana."
+ },
+ {
+  "id": "527a9667",
+  "lang": "pt",
+  "text": "Há uma bola."
+ },
+ {
+  "id": "ae49693b",
+  "lang": "pt",
+  "text": "Há uma estrela."
+ },
+ {
+  "id": "fbc59a72",
+  "lang": "pt",
+  "text": "Há uma flor."
+ },
+ {
+  "id": "93baf81f",
+  "lang": "pt",
+  "text": "Há uma maçã."
+ },
+ {
+  "id": "5fd22cc3",
+  "lang": "pt",
+  "text": "hoje"
+ },
+ {
+  "id": "15045e73",
+  "lang": "pt",
+  "text": "homem"
+ },
+ {
+  "id": "6088fed7",
+  "lang": "pt",
+  "text": "horário"
+ },
+ {
+  "id": "b0fe2d06",
+  "lang": "pt",
+  "text": "horas."
+ },
+ {
+  "id": "ec0ac095",
+  "lang": "pt",
+  "text": "hospital"
+ },
+ {
+  "id": "a7d4c4fe",
+  "lang": "pt",
+  "text": "húmido"
+ },
+ {
+  "id": "732d99b1",
+  "lang": "pt",
+  "text": "Ió ió"
+ },
+ {
+  "id": "e6e59934",
+  "lang": "pt",
+  "text": "Isso mesmo."
+ },
+ {
+  "id": "a102b504",
+  "lang": "pt",
+  "text": "janela"
+ },
+ {
+  "id": "c5086b7c",
+  "lang": "pt",
+  "text": "jeito"
+ },
+ {
+  "id": "47921170",
+  "lang": "pt",
+  "text": "lá"
+ },
+ {
+  "id": "e3b21228",
+  "lang": "pt",
+  "text": "lápis"
+ },
+ {
+  "id": "8dfa52e0",
+  "lang": "pt",
+  "text": "laranja"
+ },
+ {
+  "id": "4f921e08",
+  "lang": "pt",
+  "text": "lé"
+ },
+ {
+  "id": "d94b2396",
+  "lang": "pt",
+  "text": "Lê as palavras. Qual é a certa?"
+ },
+ {
+  "id": "caee2546",
+  "lang": "pt",
+  "text": "leão"
+ },
+ {
+  "id": "fd4d5aca",
+  "lang": "pt",
+  "text": "Leão começa com a letra éle."
+ },
+ {
+  "id": "dce4e2b8",
+  "lang": "pt",
+  "text": "Leão."
+ },
+ {
+  "id": "de833f4c",
+  "lang": "pt",
+  "text": "leite"
+ },
+ {
+  "id": "69834d62",
+  "lang": "pt",
+  "text": "letra á"
+ },
+ {
+  "id": "acee12bf",
+  "lang": "pt",
+  "text": "letra bê"
+ },
+ {
+  "id": "caea7062",
+  "lang": "pt",
+  "text": "letra cê"
+ },
+ {
+  "id": "a4e988f9",
+  "lang": "pt",
+  "text": "letra dê"
+ },
+ {
+  "id": "718359fa",
+  "lang": "pt",
+  "text": "letra é"
+ },
+ {
+  "id": "5fccab63",
+  "lang": "pt",
+  "text": "letra éfe"
+ },
+ {
+  "id": "43bd74c5",
+  "lang": "pt",
+  "text": "letra éle"
+ },
+ {
+  "id": "5fbfdf70",
+  "lang": "pt",
+  "text": "letra éme"
+ },
+ {
+  "id": "6fb7a9db",
+  "lang": "pt",
+  "text": "letra éne"
+ },
+ {
+  "id": "83105161",
+  "lang": "pt",
+  "text": "letra érre"
+ },
+ {
+  "id": "cb9c2997",
+  "lang": "pt",
+  "text": "letra ésse"
+ },
+ {
+  "id": "c2e1696e",
+  "lang": "pt",
+  "text": "letra gê"
+ },
+ {
+  "id": "f184237a",
+  "lang": "pt",
+  "text": "letra i"
+ },
+ {
+  "id": "5783310c",
+  "lang": "pt",
+  "text": "letra ó"
+ },
+ {
+  "id": "accb807d",
+  "lang": "pt",
+  "text": "letra pê"
+ },
+ {
+  "id": "c4bf85e9",
+  "lang": "pt",
+  "text": "letra tê"
+ },
+ {
+  "id": "d583f766",
+  "lang": "pt",
+  "text": "letra u"
+ },
+ {
+  "id": "c4bb08bb",
+  "lang": "pt",
+  "text": "letra vê"
+ },
+ {
+  "id": "cf915488",
+  "lang": "pt",
+  "text": "li"
+ },
+ {
+  "id": "def67e21",
+  "lang": "pt",
+  "text": "limão"
+ },
+ {
+  "id": "13f9aa29",
+  "lang": "pt",
+  "text": "Limão começa com a letra éle."
+ },
+ {
+  "id": "0d08719d",
+  "lang": "pt",
+  "text": "Limão."
+ },
+ {
+  "id": "80b8ff35",
+  "lang": "pt",
+  "text": "livro"
+ },
+ {
+  "id": "3991fb66",
+  "lang": "pt",
+  "text": "ló"
+ },
+ {
+  "id": "09699f65",
+  "lang": "pt",
+  "text": "lobo"
+ },
+ {
+  "id": "872a248d",
+  "lang": "pt",
+  "text": "Lobo começa com a letra éle."
+ },
+ {
+  "id": "1c45c311",
+  "lang": "pt",
+  "text": "Lobo."
+ },
+ {
+  "id": "bb91350c",
+  "lang": "pt",
+  "text": "lu"
+ },
+ {
+  "id": "b2971a97",
+  "lang": "pt",
+  "text": "lua"
+ },
+ {
+  "id": "c68e21db",
+  "lang": "pt",
+  "text": "Lua começa com a letra éle."
+ },
+ {
+  "id": "dcdf113b",
+  "lang": "pt",
+  "text": "Lua."
+ },
+ {
+  "id": "09ffabbd",
+  "lang": "pt",
+  "text": "luva"
+ },
+ {
+  "id": "638e6bed",
+  "lang": "pt",
+  "text": "má"
+ },
+ {
+  "id": "1b55b3e7",
+  "lang": "pt",
+  "text": "maçã"
+ },
+ {
+  "id": "b0b0738c",
+  "lang": "pt",
+  "text": "Maçã começa com a letra éme."
+ },
+ {
+  "id": "d0ea056b",
+  "lang": "pt",
+  "text": "Maçã."
+ },
+ {
+  "id": "42e2ed96",
+  "lang": "pt",
+  "text": "maçãs."
+ },
+ {
+  "id": "8a08922d",
+  "lang": "pt",
+  "text": "mais"
+ },
+ {
+  "id": "3b2ec078",
+  "lang": "pt",
+  "text": "mão"
+ },
+ {
+  "id": "5b8e5f55",
+  "lang": "pt",
+  "text": "mé"
+ },
+ {
+  "id": "28b8e929",
+  "lang": "pt",
+  "text": "melão"
+ },
+ {
+  "id": "ec96a11f",
+  "lang": "pt",
+  "text": "menos"
+ },
+ {
+  "id": "d9ec1555",
+  "lang": "pt",
+  "text": "mesa"
+ },
+ {
+  "id": "35f921f8",
+  "lang": "pt",
+  "text": "mexer"
+ },
+ {
+  "id": "db8f28d5",
+  "lang": "pt",
+  "text": "mi"
+ },
+ {
+  "id": "1d85298b",
+  "lang": "pt",
+  "text": "Miau"
+ },
+ {
+  "id": "7ddbf0b2",
+  "lang": "pt",
+  "text": "milho"
+ },
+ {
+  "id": "0d9c3f54",
+  "lang": "pt",
+  "text": "minhoca"
+ },
+ {
+  "id": "518e4f97",
+  "lang": "pt",
+  "text": "mó"
+ },
+ {
+  "id": "25b70e46",
+  "lang": "pt",
+  "text": "morango"
+ },
+ {
+  "id": "874f4641",
+  "lang": "pt",
+  "text": "Morango começa com a letra éme."
+ },
+ {
+  "id": "c72badb8",
+  "lang": "pt",
+  "text": "Morango."
+ },
+ {
+  "id": "8143cd53",
+  "lang": "pt",
+  "text": "morangos."
+ },
+ {
+  "id": "93b2e73c",
+  "lang": "pt",
+  "text": "mota"
+ },
+ {
+  "id": "cf8f15f1",
+  "lang": "pt",
+  "text": "mu"
+ },
+ {
+  "id": "1ad0cbb9",
+  "lang": "pt",
+  "text": "Muito bem."
+ },
+ {
+  "id": "5d78e7b1",
+  "lang": "pt",
+  "text": "Muito bem. Encontraste todos os pares."
+ },
+ {
+  "id": "b330c574",
+  "lang": "pt",
+  "text": "música"
+ },
+ {
+  "id": "01f89d3b",
+  "lang": "pt",
+  "text": "Muuu"
+ },
+ {
+  "id": "3b8d815e",
+  "lang": "pt",
+  "text": "ná"
+ },
+ {
+  "id": "c3224b1a",
+  "lang": "pt",
+  "text": "Não é essa. Tenta outra vez."
+ },
+ {
+  "id": "5947b10d",
+  "lang": "pt",
+  "text": "Não se escreve assim."
+ },
+ {
+  "id": "6ef5d1d7",
+  "lang": "pt",
+  "text": "nariz"
+ },
+ {
+  "id": "f9669beb",
+  "lang": "pt",
+  "text": "nascer"
+ },
+ {
+  "id": "a594e1c4",
+  "lang": "pt",
+  "text": "navio"
+ },
+ {
+  "id": "338d74c6",
+  "lang": "pt",
+  "text": "né"
+ },
+ {
+  "id": "a529b4a3",
+  "lang": "pt",
+  "text": "neve"
+ },
+ {
+  "id": "b38cab46",
+  "lang": "pt",
+  "text": "ni"
+ },
+ {
+  "id": "f8e2dd1a",
+  "lang": "pt",
+  "text": "ninguém"
+ },
+ {
+  "id": "29d1ac0d",
+  "lang": "pt",
+  "text": "ninho"
+ },
+ {
+  "id": "498d9768",
+  "lang": "pt",
+  "text": "nó"
+ },
+ {
+  "id": "b90ffc02",
+  "lang": "pt",
+  "text": "nozes"
+ },
+ {
+  "id": "cf8cd75a",
+  "lang": "pt",
+  "text": "nu"
+ },
+ {
+  "id": "bae78bba",
+  "lang": "pt",
+  "text": "nuvem"
+ },
+ {
+  "id": "e41aa5e4",
+  "lang": "pt",
+  "text": "Nuvem começa com a letra éne."
+ },
+ {
+  "id": "ce80b9fc",
+  "lang": "pt",
+  "text": "Nuvem."
+ },
+ {
+  "id": "607db913",
+  "lang": "pt",
+  "text": "O burro faz Ió ió."
+ },
+ {
+  "id": "724844d4",
+  "lang": "pt",
+  "text": "O cão faz Ão ão."
+ },
+ {
+  "id": "f4480581",
+  "lang": "pt",
+  "text": "O galo faz Cócórócó."
+ },
+ {
+  "id": "4f2ab502",
+  "lang": "pt",
+  "text": "O gato faz Miau."
+ },
+ {
+  "id": "2e6f965e",
+  "lang": "pt",
+  "text": "O leão faz Rrroar."
+ },
+ {
+  "id": "4f46bcbe",
+  "lang": "pt",
+  "text": "O lobo faz Auuuu."
+ },
+ {
+  "id": "23a8c7eb",
+  "lang": "pt",
+  "text": "O padrão repete-se."
+ },
+ {
+  "id": "9ac5185b",
+  "lang": "pt",
+  "text": "O pato faz Quá quá."
+ },
+ {
+  "id": "f6c6fca1",
+  "lang": "pt",
+  "text": "O pombo faz Ru ru ru."
+ },
+ {
+  "id": "adb3ba29",
+  "lang": "pt",
+  "text": "O ponteiro pequeno mostra a hora, o grande os minutos."
+ },
+ {
+  "id": "acdfb236",
+  "lang": "pt",
+  "text": "O porco faz Oinc oinc."
+ },
+ {
+  "id": "7d544bca",
+  "lang": "pt",
+  "text": "O que vem a seguir?"
+ },
+ {
+  "id": "f5a6be72",
+  "lang": "pt",
+  "text": "O sapo faz Croac croac."
+ },
+ {
+  "id": "b93f3bd3",
+  "lang": "pt",
+  "text": "Oinc oinc"
+ },
+ {
+  "id": "58271ac1",
+  "lang": "pt",
+  "text": "Olá. Escolhe um jogo."
+ },
+ {
+  "id": "b4ca6686",
+  "lang": "pt",
+  "text": "Olá. Eu vou brincar contigo e ajudar-te a aprender. Vamos começar?"
+ },
+ {
+  "id": "f8dbb9f5",
+  "lang": "pt",
+  "text": "Olha bem para o padrão."
+ },
+ {
+  "id": "99f4ed42",
+  "lang": "pt",
+  "text": "Onde está a estrela?"
+ },
+ {
+  "id": "bdbc7abf",
+  "lang": "pt",
+  "text": "Onde está o círculo?"
+ },
+ {
+  "id": "52f1dc30",
+  "lang": "pt",
+  "text": "Onde está o coração?"
+ },
+ {
+  "id": "d54ea93b",
+  "lang": "pt",
+  "text": "Onde está o hexágono?"
+ },
+ {
+  "id": "dbad11bb",
+  "lang": "pt",
+  "text": "Onde está o losango?"
+ },
+ {
+  "id": "5c5e82b1",
+  "lang": "pt",
+  "text": "Onde está o quadrado?"
+ },
+ {
+  "id": "2ee27de0",
+  "lang": "pt",
+  "text": "Onde está o retângulo?"
+ },
+ {
+  "id": "e3b5cb72",
+  "lang": "pt",
+  "text": "Onde está o triângulo?"
+ },
+ {
+  "id": "4fb0331c",
+  "lang": "pt",
+  "text": "pá"
+ },
+ {
+  "id": "ee0ffdef",
+  "lang": "pt",
+  "text": "paciência"
+ },
+ {
+  "id": "52ec3e15",
+  "lang": "pt",
+  "text": "panda"
+ },
+ {
+  "id": "94ccfb3b",
+  "lang": "pt",
+  "text": "passarinho"
+ },
+ {
+  "id": "2a3b30f5",
+  "lang": "pt",
+  "text": "pato"
+ },
+ {
+  "id": "47a19e6d",
+  "lang": "pt",
+  "text": "Pato começa com a letra pê."
+ },
+ {
+  "id": "562de8c1",
+  "lang": "pt",
+  "text": "Pato."
+ },
+ {
+  "id": "b672a054",
+  "lang": "pt",
+  "text": "patos."
+ },
+ {
+  "id": "57b03fb4",
+  "lang": "pt",
+  "text": "pé"
+ },
+ {
+  "id": "150c2d94",
+  "lang": "pt",
+  "text": "peixe"
+ },
+ {
+  "id": "37748682",
+  "lang": "pt",
+  "text": "Peixe começa com a letra pê."
+ },
+ {
+  "id": "dc2bfbce",
+  "lang": "pt",
+  "text": "Peixe."
+ },
+ {
+  "id": "fbacc0d1",
+  "lang": "pt",
+  "text": "peixes."
+ },
+ {
+  "id": "8778b3e8",
+  "lang": "pt",
+  "text": "pêssego"
+ },
+ {
+  "id": "d7af7634",
+  "lang": "pt",
+  "text": "pi"
+ },
+ {
+  "id": "fc723e8e",
+  "lang": "pt",
+  "text": "pincel"
+ },
+ {
+  "id": "1fb4f48c",
+  "lang": "pt",
+  "text": "pinguim"
+ },
+ {
+  "id": "70a0239a",
+  "lang": "pt",
+  "text": "Pinguim começa com a letra pê."
+ },
+ {
+  "id": "8bdd1b06",
+  "lang": "pt",
+  "text": "Pinguim."
+ },
+ {
+  "id": "5ce56a34",
+  "lang": "pt",
+  "text": "piscina"
+ },
+ {
+  "id": "41b01d12",
+  "lang": "pt",
+  "text": "pó"
+ },
+ {
+  "id": "25bc2c0a",
+  "lang": "pt",
+  "text": "pombo"
+ },
+ {
+  "id": "e8e4b66e",
+  "lang": "pt",
+  "text": "porco"
+ },
+ {
+  "id": "cc9ab128",
+  "lang": "pt",
+  "text": "Porco começa com a letra pê."
+ },
+ {
+  "id": "e00ae6c0",
+  "lang": "pt",
+  "text": "Porco."
+ },
+ {
+  "id": "65a86375",
+  "lang": "pt",
+  "text": "próximo"
+ },
+ {
+  "id": "bbaf4a20",
+  "lang": "pt",
+  "text": "pu"
+ },
+ {
+  "id": "eee22248",
+  "lang": "pt",
+  "text": "pulga"
+ },
+ {
+  "id": "a5e85c62",
+  "lang": "pt",
+  "text": "puma"
+ },
+ {
+  "id": "2818332d",
+  "lang": "pt",
+  "text": "Quá quá"
+ },
+ {
+  "id": "d908d2ec",
+  "lang": "pt",
+  "text": "Quantas bananas há?"
+ },
+ {
+  "id": "20d49253",
+  "lang": "pt",
+  "text": "Quantas bolas há?"
+ },
+ {
+  "id": "c9f1da69",
+  "lang": "pt",
+  "text": "Quantas estrelas há?"
+ },
+ {
+  "id": "deccd439",
+  "lang": "pt",
+  "text": "Quantas flores há?"
+ },
+ {
+  "id": "bfa1499b",
+  "lang": "pt",
+  "text": "Quantas maçãs há?"
+ },
+ {
+  "id": "73b245a8",
+  "lang": "pt",
+  "text": "Quanto é"
+ },
+ {
+  "id": "0e732714",
+  "lang": "pt",
+  "text": "Quantos anos tens?"
+ },
+ {
+  "id": "2591fc6a",
+  "lang": "pt",
+  "text": "Quantos balões há?"
+ },
+ {
+  "id": "ba96aa50",
+  "lang": "pt",
+  "text": "Quantos morangos há?"
+ },
+ {
+  "id": "8d4b27bf",
+  "lang": "pt",
+  "text": "Quantos patos há?"
+ },
+ {
+  "id": "06c57a4e",
+  "lang": "pt",
+  "text": "Quantos peixes há?"
+ },
+ {
+  "id": "93dc9283",
+  "lang": "pt",
+  "text": "quatro"
+ },
+ {
+  "id": "66ed863b",
+  "lang": "pt",
+  "text": "Que horas são?"
+ },
+ {
+  "id": "b52af4be",
+  "lang": "pt",
+  "text": "Que número vem a seguir?"
+ },
+ {
+  "id": "87b0f2b6",
+  "lang": "pt",
+  "text": "Quem faz"
+ },
+ {
+  "id": "f85342fb",
+  "lang": "pt",
+  "text": "Quem faz Ão ão?"
+ },
+ {
+  "id": "5b67afde",
+  "lang": "pt",
+  "text": "Quem faz Auuuu?"
+ },
+ {
+  "id": "0295bf17",
+  "lang": "pt",
+  "text": "Quem faz Bzzz?"
+ },
+ {
+  "id": "45a8efb4",
+  "lang": "pt",
+  "text": "Quem faz Cócórócó?"
+ },
+ {
+  "id": "95b54867",
+  "lang": "pt",
+  "text": "Quem faz Croac croac?"
+ },
+ {
+  "id": "e833d18b",
+  "lang": "pt",
+  "text": "Quem faz Ió ió?"
+ },
+ {
+  "id": "95635e6b",
+  "lang": "pt",
+  "text": "Quem faz Miau?"
+ },
+ {
+  "id": "04a845db",
+  "lang": "pt",
+  "text": "Quem faz Muuu?"
+ },
+ {
+  "id": "4a482169",
+  "lang": "pt",
+  "text": "Quem faz Oinc oinc?"
+ },
+ {
+  "id": "afdda59b",
+  "lang": "pt",
+  "text": "Quem faz Quá quá?"
+ },
+ {
+  "id": "3d9762f3",
+  "lang": "pt",
+  "text": "Quem faz Rrroar?"
+ },
+ {
+  "id": "a9d72f8a",
+  "lang": "pt",
+  "text": "Quem faz Ru ru ru?"
+ },
+ {
+  "id": "4130c45b",
+  "lang": "pt",
+  "text": "quinze"
+ },
+ {
+  "id": "43a87d0a",
+  "lang": "pt",
+  "text": "rá"
+ },
+ {
+  "id": "093eefef",
+  "lang": "pt",
+  "text": "rato"
+ },
+ {
+  "id": "a5813e9b",
+  "lang": "pt",
+  "text": "Rato começa com a letra érre."
+ },
+ {
+  "id": "4f136cd3",
+  "lang": "pt",
+  "text": "Rato."
+ },
+ {
+  "id": "3ba87072",
+  "lang": "pt",
+  "text": "ré"
+ },
+ {
+  "id": "4d9f47bd",
+  "lang": "pt",
+  "text": "régua"
+ },
+ {
+  "id": "0e7048f5",
+  "lang": "pt",
+  "text": "rei"
+ },
+ {
+  "id": "619f9c09",
+  "lang": "pt",
+  "text": "Rei começa com a letra érre."
+ },
+ {
+  "id": "95c2b0c1",
+  "lang": "pt",
+  "text": "Rei."
+ },
+ {
+  "id": "bba939f2",
+  "lang": "pt",
+  "text": "ri"
+ },
+ {
+  "id": "0865b227",
+  "lang": "pt",
+  "text": "rio"
+ },
+ {
+  "id": "51a89314",
+  "lang": "pt",
+  "text": "ró"
+ },
+ {
+  "id": "7d73d7b6",
+  "lang": "pt",
+  "text": "robô"
+ },
+ {
+  "id": "04cf1adc",
+  "lang": "pt",
+  "text": "Robô começa com a letra érre."
+ },
+ {
+  "id": "155c6448",
+  "lang": "pt",
+  "text": "Robô."
+ },
+ {
+  "id": "fe791ff7",
+  "lang": "pt",
+  "text": "roda"
+ },
+ {
+  "id": "18cc51b3",
+  "lang": "pt",
+  "text": "Rrroar"
+ },
+ {
+  "id": "cfa9596e",
+  "lang": "pt",
+  "text": "ru"
+ },
+ {
+  "id": "cb357ca0",
+  "lang": "pt",
+  "text": "Ru ru ru"
+ },
+ {
+  "id": "f697329d",
+  "lang": "pt",
+  "text": "rua"
+ },
+ {
+  "id": "5fa7fd87",
+  "lang": "pt",
+  "text": "sá"
+ },
+ {
+  "id": "7d793166",
+  "lang": "pt",
+  "text": "São"
+ },
+ {
+  "id": "eca55506",
+  "lang": "pt",
+  "text": "São duas e"
+ },
+ {
+  "id": "7cfd2258",
+  "lang": "pt",
+  "text": "São duas e meia."
+ },
+ {
+  "id": "2da83d72",
+  "lang": "pt",
+  "text": "São duas e um quarto."
+ },
+ {
+  "id": "f71a2c06",
+  "lang": "pt",
+  "text": "São duas horas."
+ },
+ {
+  "id": "ff393235",
+  "lang": "pt",
+  "text": "sapato"
+ },
+ {
+  "id": "6283104e",
+  "lang": "pt",
+  "text": "sapo"
+ },
+ {
+  "id": "3b42c6ae",
+  "lang": "pt",
+  "text": "Sapo começa com a letra ésse."
+ },
+ {
+  "id": "7452c720",
+  "lang": "pt",
+  "text": "Sapo."
+ },
+ {
+  "id": "57a7f0ef",
+  "lang": "pt",
+  "text": "sé"
+ },
+ {
+  "id": "363c0956",
+  "lang": "pt",
+  "text": "Segue as bolinhas amarelas."
+ },
+ {
+  "id": "b8043bf4",
+  "lang": "pt",
+  "text": "seta"
+ },
+ {
+  "id": "b40435a8",
+  "lang": "pt",
+  "text": "sete"
+ },
+ {
+  "id": "d7a7276f",
+  "lang": "pt",
+  "text": "si"
+ },
+ {
+  "id": "f9281eb4",
+  "lang": "pt",
+  "text": "sino"
+ },
+ {
+  "id": "4430a57c",
+  "lang": "pt",
+  "text": "Sino começa com a letra ésse."
+ },
+ {
+  "id": "d4282c6e",
+  "lang": "pt",
+  "text": "Sino."
+ },
+ {
+  "id": "51a7e77d",
+  "lang": "pt",
+  "text": "só"
+ },
+ {
+  "id": "7b1de63f",
+  "lang": "pt",
+  "text": "sol"
+ },
+ {
+  "id": "36af59b9",
+  "lang": "pt",
+  "text": "Sol começa com a letra ésse."
+ },
+ {
+  "id": "e1112cc3",
+  "lang": "pt",
+  "text": "Sol."
+ },
+ {
+  "id": "67b54034",
+  "lang": "pt",
+  "text": "Som ligado."
+ },
+ {
+  "id": "cba7148b",
+  "lang": "pt",
+  "text": "su"
+ },
+ {
+  "id": "e049d6c7",
+  "lang": "pt",
+  "text": "sumo"
+ },
+ {
+  "id": "37a3ecf8",
+  "lang": "pt",
+  "text": "tá"
+ },
+ {
+  "id": "b7d47944",
+  "lang": "pt",
+  "text": "taça"
+ },
+ {
+  "id": "d5d2ec95",
+  "lang": "pt",
+  "text": "também"
+ },
+ {
+  "id": "c800feee",
+  "lang": "pt",
+  "text": "tambor"
+ },
+ {
+  "id": "548e1a4c",
+  "lang": "pt",
+  "text": "Tambor começa com a letra tê."
+ },
+ {
+  "id": "99910840",
+  "lang": "pt",
+  "text": "Tambor."
+ },
+ {
+  "id": "32f1a5cb",
+  "lang": "pt",
+  "text": "táxi"
+ },
+ {
+  "id": "2fa3e060",
+  "lang": "pt",
+  "text": "té"
+ },
+ {
+  "id": "7ed5a102",
+  "lang": "pt",
+  "text": "teia"
+ },
+ {
+  "id": "2821d4fe",
+  "lang": "pt",
+  "text": "telhado"
+ },
+ {
+  "id": "3524e379",
+  "lang": "pt",
+  "text": "Tenta outra vez."
+ },
+ {
+  "id": "b95ed258",
+  "lang": "pt",
+  "text": "tesoura"
+ },
+ {
+  "id": "afa4a9e0",
+  "lang": "pt",
+  "text": "ti"
+ },
+ {
+  "id": "612b5810",
+  "lang": "pt",
+  "text": "tigre"
+ },
+ {
+  "id": "17ccc83a",
+  "lang": "pt",
+  "text": "Tigre começa com a letra tê."
+ },
+ {
+  "id": "353be99a",
+  "lang": "pt",
+  "text": "Tigre."
+ },
+ {
+  "id": "6b7f3d61",
+  "lang": "pt",
+  "text": "tinta"
+ },
+ {
+  "id": "49a4094e",
+  "lang": "pt",
+  "text": "tó"
+ },
+ {
+  "id": "b4dcb8a6",
+  "lang": "pt",
+  "text": "Toca neles para contar."
+ },
+ {
+  "id": "a76dca69",
+  "lang": "pt",
+  "text": "Toca no balão amarelo."
+ },
+ {
+  "id": "339487cc",
+  "lang": "pt",
+  "text": "Toca no balão azul."
+ },
+ {
+  "id": "be84a529",
+  "lang": "pt",
+  "text": "Toca no balão branco."
+ },
+ {
+  "id": "bfc897cd",
+  "lang": "pt",
+  "text": "Toca no balão castanho."
+ },
+ {
+  "id": "67e2cf96",
+  "lang": "pt",
+  "text": "Toca no balão cor-de-rosa."
+ },
+ {
+  "id": "18608235",
+  "lang": "pt",
+  "text": "Toca no balão laranja."
+ },
+ {
+  "id": "0cbd4d9a",
+  "lang": "pt",
+  "text": "Toca no balão preto."
+ },
+ {
+  "id": "0a961d3c",
+  "lang": "pt",
+  "text": "Toca no balão roxo."
+ },
+ {
+  "id": "626b6bac",
+  "lang": "pt",
+  "text": "Toca no balão verde."
+ },
+ {
+  "id": "2ec2c42e",
+  "lang": "pt",
+  "text": "Toca no balão vermelho."
+ },
+ {
+  "id": "e23c990f",
+  "lang": "pt",
+  "text": "tomate"
+ },
+ {
+  "id": "cba4d5f4",
+  "lang": "pt",
+  "text": "tu"
+ },
+ {
+  "id": "0728fb1b",
+  "lang": "pt",
+  "text": "tubarão"
+ },
+ {
+  "id": "e50370a3",
+  "lang": "pt",
+  "text": "Tubarão começa com a letra tê."
+ },
+ {
+  "id": "7a83746f",
+  "lang": "pt",
+  "text": "Tubarão."
+ },
+ {
+  "id": "d7a2aa41",
+  "lang": "pt",
+  "text": "um"
+ },
+ {
+  "id": "ed10b3bd",
+  "lang": "pt",
+  "text": "um? Conta outra vez."
+ },
+ {
+  "id": "9511d060",
+  "lang": "pt",
+  "text": "uma"
+ },
+ {
+  "id": "17e9a5dc",
+  "lang": "pt",
+  "text": "uma? Conta outra vez."
+ },
+ {
+  "id": "2b9f5ce6",
+  "lang": "pt",
+  "text": "vá"
+ },
+ {
+  "id": "9fd7c61a",
+  "lang": "pt",
+  "text": "vaca"
+ },
+ {
+  "id": "f56766f6",
+  "lang": "pt",
+  "text": "Vaca começa com a letra vê."
+ },
+ {
+  "id": "d4ad03dc",
+  "lang": "pt",
+  "text": "Vaca."
+ },
+ {
+  "id": "60feb49f",
+  "lang": "pt",
+  "text": "Vai a descer de"
+ },
+ {
+  "id": "724e7174",
+  "lang": "pt",
+  "text": "Vai de"
+ },
+ {
+  "id": "e4becacc",
+  "lang": "pt",
+  "text": "Vai de um em um."
+ },
+ {
+  "id": "339f697e",
+  "lang": "pt",
+  "text": "vé"
+ },
+ {
+  "id": "4c301588",
+  "lang": "pt",
+  "text": "veado"
+ },
+ {
+  "id": "4ccf9d81",
+  "lang": "pt",
+  "text": "vela"
+ },
+ {
+  "id": "66f62ea8",
+  "lang": "pt",
+  "text": "Vem o"
+ },
+ {
+  "id": "89aab91c",
+  "lang": "pt",
+  "text": "vezes"
+ },
+ {
+  "id": "b3a032fe",
+  "lang": "pt",
+  "text": "vi"
+ },
+ {
+  "id": "1dc8b624",
+  "lang": "pt",
+  "text": "viagem"
+ },
+ {
+  "id": "f988673b",
+  "lang": "pt",
+  "text": "violino"
+ },
+ {
+  "id": "399f72f0",
+  "lang": "pt",
+  "text": "vó"
+ },
+ {
+  "id": "403ea17f",
+  "lang": "pt",
+  "text": "vovó"
+ },
+ {
+  "id": "bfa045e2",
+  "lang": "pt",
+  "text": "vu"
+ },
+ {
+  "id": "42328fb5",
+  "lang": "pt",
+  "text": "vulcão"
+ }
+]

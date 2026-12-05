@@ -84,7 +84,24 @@ dispositivos receberem a nova versão.
 ## Notas
 - **appId** atual: `com.sofy.aprenderabrincar` (em `capacitor.config.json`). Podes mudá-lo,
   mas **só antes da 1ª publicação** — depois fica fixo para sempre.
-- A **voz** usa o motor text-to-speech do dispositivo. Em telemóveis sem voz "Português
-  (Portugal)" instalada, convém sugerir ao utilizador instalá-la nas definições do sistema.
+- A **voz** é áudio gravado (Raquel, ver secção abaixo); a voz do dispositivo só é usada como
+  reserva ou se os pais a escolherem no painel "Som e voz".
 - O mesmo `index.html` continua a servir o site em GitHub Pages **e** a app — mantêm-se
   sincronizados com `npm run sync:web`.
+
+---
+
+# Voz da app (Raquel, Azure Speech)
+
+A app fala com áudio gravado (voz neural **pt-PT-RaquelNeural**; inglês **en-GB-SoniaNeural**),
+guardado em `audio/` e incluído na app — funciona offline e soa igual em todos os aparelhos.
+Se faltar algum pedaço, a app usa a voz do dispositivo para essa frase.
+
+Sempre que mudares ou acrescentares frases:
+```bash
+node scripts/voice/collect.mjs     # lista tudo o que a app diz -> scripts/voice/phrases.json
+AZURE_SPEECH_REGION=westeurope AZURE_SPEECH_KEY=<chave> node scripts/voice/generate.mjs   # gera só o que falta
+npm run sync:web
+```
+A chave está no portal do Azure → recurso Speech → *Keys and Endpoint*. **Nunca a metas no Git.**
+Os pais podem escolher outra voz no painel 🔊 "Som e voz".
