@@ -1,11 +1,18 @@
-// Copia o index.html (fonte, usado também pelo GitHub Pages) para www/,
+// Copia a app web (fonte na raiz, usada também pelo GitHub Pages) para www/,
 // que é a pasta que o Capacitor empacota dentro da app Android.
 // Corre `npm run sync:web` depois de editares o index.html.
-import { copyFileSync, mkdirSync } from 'node:fs';
+import { copyFileSync, mkdirSync, readdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = dirname(dirname(fileURLToPath(import.meta.url)));
-mkdirSync(join(root, 'www'), { recursive: true });
-copyFileSync(join(root, 'index.html'), join(root, 'www', 'index.html'));
-console.log('OK: index.html -> www/index.html');
+const www = join(root, 'www');
+mkdirSync(join(www, 'icons'), { recursive: true });
+for (const f of ['index.html', 'manifest.webmanifest', 'privacy.html']) {
+  copyFileSync(join(root, f), join(www, f));
+  console.log(`OK: ${f} -> www/${f}`);
+}
+for (const f of readdirSync(join(root, 'icons'))) {
+  copyFileSync(join(root, 'icons', f), join(www, 'icons', f));
+}
+console.log('OK: icons/ -> www/icons/');

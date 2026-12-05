@@ -1,0 +1,13 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><defs>
+  <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF8A80"/><stop offset=".55" stop-color="#B07CF0"/><stop offset="1" stop-color="#7B6CF6"/></linearGradient></defs>
+  <rect x="6" y="6" width="188" height="188" rx="54" fill="url(#lg)"/>
+  <ellipse cx="78" cy="40" rx="58" ry="22" fill="#fff" opacity=".16"/>
+  <g font-family="'Baloo 2','Arial Rounded MT Bold','Nunito','Verdana',sans-serif" font-weight="900" text-anchor="middle">
+    <g transform="rotate(-8 100 72)"><rect x="70" y="44" width="60" height="60" rx="14" fill="#C9473F"/><rect x="70" y="38" width="60" height="60" rx="14" fill="#FF6B6B"/>
+      <text x="100" y="87" font-size="46" fill="#fff">c</text></g>
+    <rect x="38" y="104" width="62" height="62" rx="15" fill="#D99A00"/><rect x="38" y="97" width="62" height="62" rx="15" fill="#FFC93C"/>
+    <text x="69" y="146" font-size="48" fill="#fff">A</text>
+    <rect x="104" y="104" width="62" height="62" rx="15" fill="#008C83"/><rect x="104" y="97" width="62" height="62" rx="15" fill="#00BFB2"/>
+    <text x="135" y="146" font-size="48" fill="#fff">b</text></g>
+  <path d="M156 30 l5 12 12 5 -12 5 -5 12 -5 -12 -12 -5 12 -5 z" fill="#fff"/>
+  <circle cx="40" cy="64" r="5" fill="#fff" opacity=".8"/></svg>

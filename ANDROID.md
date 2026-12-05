@@ -46,6 +46,24 @@ npm run sync              # copia para www/ e faz cap sync
 Sobe também a `versionCode`/`versionName` em `android/app/build.gradle` antes de cada
 nova versão publicada.
 
+Se mudares o logótipo (constante `LOGO` no `index.html`), regenera todos os ícones e o splash:
+```bash
+npm run icons             # icons/*.png, icons/logo.svg, resources/icon.png, resources/splash.png
+npm run assets            # ícones/splash nativos do Android
+```
+
+---
+
+# Instalar como app sem loja (PWA)
+
+O site no GitHub Pages já é uma **app instalável** (manifest + service worker, funciona offline):
+- **Android (Chrome):** abre `https://djore4.github.io/Sofy/` → aparece o botão **"Instalar app"**
+  no menu do jogo (ou ⋮ → *Instalar aplicação*).
+- **iPhone/iPad (Safari):** Partilhar → **Adicionar ao ecrã principal**.
+
+Ao publicar alterações, sobe a versão em `sw.js` (`CACHE = 'aprender-a-brincar-vN'`) para os
+dispositivos receberem a nova versão.
+
 ---
 
 # Checklist da Play Console (app para crianças)
