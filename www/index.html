@@ -1731,7 +1731,9 @@ function voiceQuality(v){
   if(/(natural|neural|online|wavenet|studio)/.test(n)) s+=60;        /* ex.: Microsoft Raquel Online (Natural) */
   if(/(premium|enhanced|melhorada|aprimorada)/.test(n)) s+=45;       /* ex.: Joana (Melhorada) no iPhone */
   if(/(google|siri)/.test(n)) s+=20;
-  if(/(raquel|duarte|fernanda|joana|catarina|inês|ines|helena)/.test(n)) s+=12;
+  /* preferência: voz feminina (pedido do produto); masculinas ficam disponíveis no painel */
+  if(/(raquel|fernanda|joana|catarina|inês|ines|helena|female|feminina)/.test(n)) s+=25;
+  if(/(duarte|cristiano|male|masculina)/.test(n) && !/female/.test(n)) s-=15;
   if(/(compact|espeak|e-speak|pico)/.test(n)) s-=60;                 /* vozes antigas, as mais robóticas */
   if(v.localService===false) s+=8;
   return s;
