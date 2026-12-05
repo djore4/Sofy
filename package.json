@@ -1,8 +1,8 @@
 {
   "name": "aprender-a-brincar",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "private": true,
-  "description": "Jogos educativos em português de Portugal para crianças dos 3 aos 5 anos (sílabas, primeiras letras, inglês e labirintos).",
+  "description": "Jogos educativos em português de Portugal para crianças dos 2 aos 10 anos.",
   "scripts": {
     "sync:web": "node scripts/sync-www.mjs",
     "sync": "node scripts/sync-www.mjs && cap sync",
