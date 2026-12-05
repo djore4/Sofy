@@ -1,13 +1,14 @@
 {
   "name": "aprender-a-brincar",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
-  "description": "Jogos educativos em português de Portugal para crianças dos 3 aos 5 anos (sílabas, primeiras letras e inglês).",
+  "description": "Jogos educativos em português de Portugal para crianças dos 3 aos 5 anos (sílabas, primeiras letras, inglês e labirintos).",
   "scripts": {
     "sync:web": "node scripts/sync-www.mjs",
     "sync": "node scripts/sync-www.mjs && cap sync",
     "assets": "capacitor-assets generate --android --iconBackgroundColor '#E9F6FF' --splashBackgroundColor '#E9F6FF'",
-    "open:android": "cap open android"
+    "open:android": "cap open android",
+    "icons": "node scripts/make-icons.mjs"
   },
   "dependencies": {
     "@capacitor/android": "^6.1.2",
