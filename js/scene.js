@@ -91,146 +91,169 @@ function fitPics(box, n, ratio=SW/SH){
 
 /* =========================================================
    JOGO — DIFERENÇAS
-   As duas imagens têm EXATAMENTE os mesmos objetos nos mesmos sítios.
-   As diferenças são pormenores do próprio objeto, como nos livros de
-   "descobre as diferenças": uma parte muda de cor, uma parte desaparece
-   (um olho, uma mancha, uma pétala), aparece um enfeite (laço, estrela),
-   o objeto fica inclinado ou um pouco mais pequeno.
-   Para saber que partes existem, cada desenho é medido no próprio
-   browser: tamanho e quanto de cada parte está visível (não tapada).
+   As duas imagens têm os mesmos objetos, nos mesmos sítios e com as
+   mesmas cores. Cada diferença é UMA PARTE QUE FALTA num objeto:
+   uma orelha, uma pata, um olho, uma pétala, uma roda, uma janela...
+   Como se descobre o que se pode tirar (sem desenhar nada à mão):
+   1. cada parte do desenho (e cada grupo de partes) é candidata;
+   2. tira-se a parte + o que está desenhado por cima dela (ex.: a
+      orelha e o interior da orelha), para não ficarem bocados soltos;
+   3. desenha-se o objeto com e sem essa parte e comparam-se os píxeis:
+      só ficam remoções que mudam uma zona pequena mas bem visível.
+   O resultado fica guardado (cache) para as rondas seguintes.
    ========================================================= */
 const DIFF_LEVELS=[
-  {n:4, d:3, size:150, kinds:['cor','falta','enfeite'],                 area:[.035,.30], tol:16, per:1, acc:.26, whole:0},
-  {n:5, d:5, size:140, kinds:['cor','falta','enfeite','roda'],          area:[.02,.22],  tol:12, per:2, acc:.21, whole:1},
-  {n:6, d:7, size:130, kinds:['cor','falta','enfeite','roda','tamanho'],area:[.012,.16], tol:9,  per:2, acc:.17, whole:1},
-  {n:7, d:9, size:120, kinds:['cor','falta','enfeite','roda','tamanho'],area:[.006,.11], tol:7,  per:2, acc:.14, whole:2}
+  {n:4, d:3, size:150, band:[.04,.16],  tol:16, per:1},
+  {n:5, d:5, size:140, band:[.03,.15],  tol:12, per:2},
+  {n:6, d:7, size:130, band:[.018,.10], tol:9,  per:2},
+  {n:7, d:9, size:120, band:[.009,.065],tol:7,  per:2}
 ];
-const SHAPES_SEL='path,circle,ellipse,rect,polygon,polyline';
-const PARTS={};
-/* mede as partes de um desenho (uma vez por desenho; síncrono, nunca chega a ser pintado no ecrã) */
-function partsOf(k){
+const DIFF_CACHE_KEY='diffParts.v4';
+try{ localStorage.removeItem('ab.diffParts.v3'); }catch(e){}
+const PARTS=Object.assign({}, store.get(DIFF_CACHE_KEY,{}));
+const SHAPES_SEL='path,circle,ellipse,rect,polygon,polyline,line,g';
+const RAST=120;                                   /* píxeis da comparação */
+/* desenho com cada parte numerada (data-p), na mesma ordem usada na análise */
+const IDX={};
+function indexedHTML(k){
+  if(IDX[k]) return IDX[k];
+  const t=document.createElement('template'); t.innerHTML=ART[k].replace(BG_RE,'');
+  const sv=t.content.firstElementChild;
+  [...sv.querySelectorAll(SHAPES_SEL)].filter(e=>!e.closest('defs,clipPath,mask,pattern')).forEach((e,i)=>e.setAttribute('data-p',i));
+  return IDX[k]=sv.outerHTML;
+}
+const svgDoc=h=>h.replace('<svg ','<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" ');
+function raster(html){
+  return new Promise(res=>{
+    const img=new Image();
+    img.onload=()=>{ try{ const c=raster.c||(raster.c=document.createElement('canvas')); c.width=c.height=RAST;
+      const x=c.getContext('2d',{willReadFrequently:true}); x.clearRect(0,0,RAST,RAST); x.drawImage(img,0,0,RAST,RAST);
+      res(x.getImageData(0,0,RAST,RAST).data); }catch(e){ res(null); } };
+    img.onerror=()=>res(null);
+    img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svgDoc(html));
+  });
+}
+/* analisa um desenho: devolve {html com data-p, cands:[{ids, f, cx, cy, r}]} */
+async function analyze(k){
   if(PARTS[k]) return PARTS[k];
   const box=document.createElement('div');
-  box.style.cssText='position:fixed;left:0;top:0;width:200px;height:200px;opacity:0;z-index:99999;';
+  box.style.cssText='position:fixed;left:0;top:0;width:200px;height:200px;opacity:0;pointer-events:none;z-index:-1;';
   box.innerHTML=ART[k].replace(BG_RE,'').replace('<svg ','<svg width="200" height="200" ');
   document.body.appendChild(box);
-  const svg=box.querySelector('svg'), R=svg.getBoundingClientRect(), parts=[];
-  [...svg.querySelectorAll(SHAPES_SEL)].forEach((e,i)=>{
-    e.setAttribute('data-p',i);
-    if(e.closest('defs,clipPath,mask,pattern')) return;
-    const b=e.getBoundingClientRect(); if(b.width<3||b.height<3) return;
-    /* amostra 6x6 pontos: quantos mostram mesmo esta parte (não tapada por outras)? */
-    let hit=0;
-    for(let u=0;u<6;u++) for(let v=0;v<6;v++){
-      const el=document.elementFromPoint(b.left+(u+.5)*b.width/6, b.top+(v+.5)*b.height/6);
-      if(el===e) hit++;
+  const svg=box.querySelector('svg'), R=svg.getBoundingClientRect();
+  const els=[...svg.querySelectorAll(SHAPES_SEL)].filter(e=>!e.closest('defs,clipPath,mask,pattern'));
+  const info=els.map((e,i)=>{ e.setAttribute('data-p',i); const b=e.getBoundingClientRect();
+    return {e, i, x0:b.left-R.left, y0:b.top-R.top, x1:b.right-R.left, y1:b.bottom-R.top, a:b.width*b.height}; });
+  const order=new Map(els.map((e,i)=>[e,i]));
+  /* conjuntos a remover: a parte + o que está por cima dela e dentro dela */
+  const sets=[], seen=new Set();
+  for(const c of info){
+    if(c.a<16 || c.a>200*200*.4) continue;
+    const ids=new Set([c.i]);
+    for(const o of info){
+      if(o.i<=c.i || c.e.contains(o.e)) continue;
+      const cx=(o.x0+o.x1)/2, cy=(o.y0+o.y1)/2;
+      if(o.a<=c.a && cx>c.x0 && cx<c.x1 && cy>c.y0 && cy<c.y1) ids.add(o.i);
     }
-    const cs=getComputedStyle(e), vis=hit/36*(b.width*b.height)/40000;
-    const op=parseFloat(cs.opacity)*(parseFloat(cs.fillOpacity)||1);
-    if(hit<4 || op<.6) return;
-    parts.push({p:i, cx:b.left-R.left+b.width/2, cy:b.top-R.top+b.height/2, rr:Math.max(b.width,b.height)/2,
-      vis, paint: cs.fill && cs.fill!=='none', fill:cs.fill});
-  });
-  const html=svg.outerHTML.replace(' width="200" height="200"','');
-  box.remove();
-  return PARTS[k]={html, parts};
-}
-/* cor nova bem diferente da original */
-const RECOLOR=['#FF4D4D','#3B82F6','#34C759','#FFD23F','#8E5CF7','#FF7AB6','#FF9F1C','#1FB5C9'];
-function hueOf(c){
-  const m=/rgb\((\d+), ?(\d+), ?(\d+)/.exec(c||''); if(!m) return null;
-  const [r,g,b]=[m[1],m[2],m[3]].map(x=>x/255), mx=Math.max(r,g,b), mn=Math.min(r,g,b), d=mx-mn;
-  if(d<.12) return -1;                                   /* cinzento/branco/preto */
-  const h= mx===r? ((g-b)/d)%6 : mx===g? (b-r)/d+2 : (r-g)/d+4;
-  return (h*60+360)%360;
-}
-function hexHue(x){ const n=parseInt(x.slice(1),16); return hueOf(`rgb(${n>>16}, ${(n>>8)&255}, ${n&255})`); }
-function newColor(fill){
-  const h=hueOf(fill);
-  const ok=RECOLOR.filter(c=>{ if(h==null||h<0) return true; const d=Math.abs(hexHue(c)-h); return Math.min(d,360-d)>75; });
-  return pick(ok.length? ok : RECOLOR);
-}
-/* enfeites pequenos (desenhados numa caixa -20..20) */
-const ACC={
-  laco:`<path d="M0 0 L-18 -11 L-18 11Z M0 0 L18 -11 L18 11Z" fill="#FF4D6D" stroke="#C9184A" stroke-width="2.5" stroke-linejoin="round"/><circle r="5" fill="#C9184A"/>`,
-  estrela:`<polygon points="0,-18 5,-6 18,-6 8,2 12,16 0,8 -12,16 -8,2 -18,-6 -5,-6" fill="#FFD23F" stroke="#E6A100" stroke-width="2.5" stroke-linejoin="round"/>`,
-  coracao:`<path d="M0 16 C-14 6 -18 -2 -14 -9 C-10 -16 -2 -14 0 -7 C2 -14 10 -16 14 -9 C18 -2 14 6 0 16Z" fill="#FF7AB6" stroke="#D9548A" stroke-width="2.5"/>`,
-  flor:`<g fill="#8E5CF7">${[0,72,144,216,288].map(a=>`<circle cx="${(9*Math.sin(a*Math.PI/180)).toFixed(1)}" cy="${(-9*Math.cos(a*Math.PI/180)).toFixed(1)}" r="7"/>`).join('')}</g><circle r="6" fill="#FFD23F"/>`,
-  mancha:`<circle r="12" fill="#3B82F6" stroke="#1E5BC6" stroke-width="2.5"/>`
-};
-/* aplica alterações a um desenho e devolve o SVG final */
-function variantSVG(k, ops){
-  if(!ops.length) return bare(k);
-  const t=document.createElement('template'); t.innerHTML=partsOf(k).html;
-  const svg=t.content.firstElementChild;
-  for(const op of ops){
-    const e=svg.querySelector(`[data-p="${op.p}"]`);
-    if(op.t==='falta'&&e) e.remove();
-    if(op.t==='cor'&&e){ e.setAttribute('fill',op.c); e.style.fill=op.c; }
+    /* não duplicar: um grupo com um só filho = esse filho */
+    const key=[...ids].filter(i=>!info.some(p=>ids.has(p.i)&&p.i!==i&&p.e.contains(info[i].e))).sort((a,b)=>a-b).join(',');
+    if(seen.has(key)) continue; seen.add(key); sets.push([...ids]);
   }
-  let html=svg.outerHTML;
-  const acc=ops.filter(o=>o.t==='enfeite').map(o=>`<g transform="translate(${o.x.toFixed(1)} ${o.y.toFixed(1)}) scale(${o.k.toFixed(2)})">${ACC[o.a]}</g>`).join('');
-  if(acc) html=html.replace(/<\/svg>\s*$/, acc+'</svg>');
-  return uniq(html);
+  box.remove();
+  const html=indexedHTML(k);
+  const base=await raster(html), cands=[];
+  if(base){
+    let opaque=0; for(let i=3;i<base.length;i+=4) if(base[i]>20) opaque++;
+    const tests=await Promise.all(sets.map(ids=>{
+      const t=document.createElement('template'); t.innerHTML=html;
+      const sv=t.content.firstElementChild;
+      ids.forEach(i=>{ const e=sv.querySelector(`[data-p="${i}"]`); if(e) e.remove(); });
+      return raster(sv.outerHTML).then(px=>({ids, px}));
+    }));
+    for(const {ids,px} of tests){
+      if(!px) continue;
+      let n=0, gone=0, sum=0, x0=RAST, y0=RAST, x1=0, y1=0;
+      for(let y=0;y<RAST;y++) for(let x=0;x<RAST;x++){
+        const j=(y*RAST+x)*4;
+        const d=Math.max(Math.abs(px[j]-base[j]),Math.abs(px[j+1]-base[j+1]),Math.abs(px[j+2]-base[j+2]),Math.abs(px[j+3]-base[j+3]));
+        if(d>48){ n++; sum+=d; if(px[j+3]<40) gone++; if(x<x0)x0=x; if(x>x1)x1=x; if(y<y0)y0=y; if(y>y1)y1=y; }
+      }
+      if(!n) continue;
+      const f=n/Math.max(1,opaque), w=x1-x0+1, h=y1-y0+1;
+      if(f<.006 || f>.16) continue;
+      if(n/(w*h)<.25) continue;                      /* zona compacta (uma parte, não riscos espalhados) */
+      if(Math.max(w,h)>RAST*.42) continue;           /* não pode ser metade do desenho */
+      if(sum/n<75) continue;                         /* tem de se ver bem (cor diferente do que fica por baixo) */
+      /* buraco: a zona ficou transparente mas está toda rodeada de desenho -> parece estragado, não "falta uma parte" */
+      if(gone/n>.5){
+        let ring=0, op=0;
+        const X0=Math.max(0,x0-2), X1=Math.min(RAST-1,x1+2), Y0=Math.max(0,y0-2), Y1=Math.min(RAST-1,y1+2);
+        for(let x=X0;x<=X1;x++) for(const y of [Y0,Y1]){ ring++; if(px[(y*RAST+x)*4+3]>40) op++; }
+        for(let y=Y0;y<=Y1;y++) for(const x of [X0,X1]){ ring++; if(px[(y*RAST+x)*4+3]>40) op++; }
+        if(op/ring>.8) continue;
+      }
+      const u=200/RAST;
+      cands.push({ids, f:+f.toFixed(4), cx:+((x0+x1+1)/2*u).toFixed(1), cy:+((y0+y1+1)/2*u).toFixed(1), r:+(Math.max(w,h)/2*u).toFixed(1)});
+    }
+  }
+  PARTS[k]={cands};
+  store.set(DIFF_CACHE_KEY, PARTS);
+  return PARTS[k];
 }
-const df={lvl:0, objs:[], diffs:[], found:0, won:false, miss:0, theme:'campo'};
+/* prepara os desenhos em segundo plano, para o jogo abrir logo */
+(function prewarm(){
+  const todo=[...new Set(Object.values(THEME_ITEMS).flat())].filter(k=>ART[k]&&!PARTS[k]);
+  const next=()=>{ const k=todo.shift(); if(!k) return; analyze(k).then(()=>setTimeout(next,60)); };
+  setTimeout(next, 2500);
+})();
+function withoutParts(k, ids){
+  if(!ids.length) return bare(k);
+  const t=document.createElement('template'); t.innerHTML=indexedHTML(k);
+  const sv=t.content.firstElementChild;
+  ids.forEach(i=>{ const e=sv.querySelector(`[data-p="${i}"]`); if(e) e.remove(); });
+  return uniq(sv.outerHTML);
+}
+const df={lvl:0, objs:[], diffs:[], found:0, won:false, miss:0, theme:'campo', tok:0};
 const dSvgA=document.getElementById('diff-a'), dSvgB=document.getElementById('diff-b');
 
-/* escolhe uma diferença para o objeto o (ou null se não houver nenhuma possível) */
-function planDiff(o, L, taken, wholeOk){
-  const P_=partsOf(o.k), toScene=(ax,ay)=>({x:o.x-o.s/2+(ax-16)/168*o.s, y:o.y-o.s/2+(ay-16)/168*o.s});
-  const far=pt=>taken.every(t=>Math.hypot(t.cx-pt.cx,t.cy-pt.cy)>45);     /* longe de outra diferença no mesmo objeto */
-  /* pormenores primeiro; rodar/encolher o objeto inteiro só de vez em quando */
-  const kinds=shuffle(L.kinds.filter(k=>k!=='roda'&&k!=='tamanho'));
-  const wholes=shuffle(L.kinds.filter(k=>k==='roda'||k==='tamanho'));
-  const order= wholeOk && Math.random()<.35? wholes.concat(kinds) : kinds.concat(wholeOk? wholes : []);
-  for(const kind of order){
-    if((kind==='roda'||kind==='tamanho') && (taken.length || o.whole)) continue;
-    if(kind==='cor'||kind==='falta'){
-      const c=P_.parts.filter(p=>p.vis>=L.area[0] && p.vis<=L.area[1] && far(p) && (kind==='falta' || p.paint));
-      if(!c.length) continue;
-      const p=pick(c), at=toScene(p.cx,p.cy);
-      return {kind, op: kind==='cor'? {t:'cor',p:p.p,c:newColor(p.fill)} : {t:'falta',p:p.p},
-        cx:p.cx, cy:p.cy, x:at.x, y:at.y, r:Math.max(14, p.rr*o.s/168)+L.tol};
-    }
-    if(kind==='enfeite'){
-      const body=P_.parts.filter(p=>p.paint && p.vis>.04 && far(p)).sort((a,b)=>b.vis-a.vis)[0]; if(!body) continue;
-      const ax=body.cx+(Math.random()-.5)*body.rr*.8, ay=body.cy+(Math.random()-.5)*body.rr*.8, k=L.acc*200/40;
-      const at=toScene(ax,ay);
-      return {kind, op:{t:'enfeite', a:pick(Object.keys(ACC)), x:ax, y:ay, k}, cx:ax, cy:ay, x:at.x, y:at.y, r:Math.max(14, 20*k*o.s/168)+L.tol};
-    }
-    if(kind==='roda') return {kind, whole:{rot:pick([-1,1])*(L.tol>12? 28 : 20)}, x:o.x, y:o.y, r:o.s*.42+L.tol};
-    if(kind==='tamanho') return {kind, whole:{scale:.76}, x:o.x, y:o.y, r:o.s*.42+L.tol};
-  }
-  return null;
-}
-function newDiff(lvl=df.lvl, talk=true){
-  const L=DIFF_LEVELS[lvl]; df.lvl=lvl; df.found=0; df.won=false; df.miss=0;
+async function newDiff(lvl=df.lvl, talk=true){
+  const L=DIFF_LEVELS[lvl], tok=++df.tok; df.lvl=lvl; df.found=0; df.won=true; df.miss=0; df.diffs=[];
   document.getElementById('diff-lvl-chip').innerText=LVL_NAMES[lvl]+' ▾';
-  const theme=pick(Object.keys(THEME_ITEMS)); df.theme=theme;
-  const pool=shuffle(THEME_ITEMS[theme].filter(k=>ART[k]));
-  const pos=layoutScene(L.n, L.size, SW, SH, false);
-  const objs=pos.map((p,i)=>({...p, i, k:pool[i%pool.length], opsA:[], opsB:[], taken:[]}));
-  let wholeLeft=L.whole;
+  const theme=pick(Object.keys(THEME_ITEMS));
+  const keys=shuffle(THEME_ITEMS[theme].filter(k=>ART[k]));
+  if(keys.some(k=>!PARTS[k])){ document.getElementById('diff-found').innerHTML='<span>A preparar as imagens…</span>'; }
+  /* escolhe objetos que tenham partes removíveis no tamanho certo para o nível */
+  const okC=c=>c.f>=L.band[0] && c.f<=L.band[1];
+  const chosen=[];
+  for(const k of keys){
+    if(chosen.length>=L.n) break;
+    const a=await analyze(k); if(tok!==df.tok) return;
+    if(a.cands.some(okC)) chosen.push(k);
+  }
+  for(const k of keys) if(chosen.length<L.n && !chosen.includes(k)) chosen.push(k);
+  const pos=layoutScene(chosen.length, L.size, SW, SH, false);
+  const objs=pos.map((p,i)=>({...p, i, k:chosen[i], A:[], B:[], taken:[]}));
   const diffs=[];
-  /* distribui as diferenças pelos objetos (até L.per por objeto) */
   for(let round=0; round<L.per && diffs.length<L.d; round++){
     for(const o of shuffle(objs)){
       if(diffs.length>=L.d) break;
-      if(o.whole) continue;
-      const d=planDiff(o, L, o.taken, wholeLeft>0); if(!d) continue;
-      if(d.whole){ wholeLeft--; o.whole=d.whole; o.wholeSide=Math.random()<.5? 'A':'B'; }
-      else { (Math.random()<.5? o.opsA : o.opsB).push(d.op); o.taken.push({cx:d.cx,cy:d.cy}); }
-      diffs.push({i:o.i, x:d.x, y:d.y, r:d.r, kind:d.kind, found:false});
+      const cs=(PARTS[o.k]? PARTS[o.k].cands : []).filter(c=>okC(c)
+        && o.taken.every(t=>Math.hypot(t.cx-c.cx,t.cy-c.cy)>t.r+c.r+6)            /* longe de outra diferença */
+        && !c.ids.some(i=>o.A.includes(i)||o.B.includes(i)));
+      if(!cs.length) continue;
+      const c=pick(cs);
+      (Math.random()<.5? o.A : o.B).push(...c.ids);                             /* falta numa das imagens */
+      o.taken.push(c);
+      diffs.push({i:o.i, x:o.x-o.s/2+(c.cx-16)/168*o.s, y:o.y-o.s/2+(c.cy-16)/168*o.s, r:Math.max(13, c.r*o.s/168)+L.tol, found:false});
     }
   }
-  const side=(o,S)=>({...o, html:variantSVG(o.k, S==='A'? o.opsA : o.opsB), ...(o.whole&&o.wholeSide===S? o.whole : {})});
-  df.objs=objs; df.diffs=diffs;
-  dSvgA.innerHTML=sceneSVG(theme, objs.map(o=>side(o,'A')));
-  dSvgB.innerHTML=sceneSVG(theme, objs.map(o=>side(o,'B')));
+  if(tok!==df.tok) return;
+  df.theme=theme; df.objs=objs; df.diffs=diffs; df.won=false;
+  dSvgA.innerHTML=sceneSVG(theme, objs.map(o=>({...o, html:withoutParts(o.k,o.A)})));
+  dSvgB.innerHTML=sceneSVG(theme, objs.map(o=>({...o, html:withoutParts(o.k,o.B)})));
   renderFound();
   layoutDiff();
-  if(talk){ stopSpeech(); speak(`Descobre as ${diffs.length} diferenças entre as duas imagens.`); }
+  if(talk){ stopSpeech(); speak(`Descobre as ${diffs.length} diferenças. Falta qualquer coisa em cada uma!`); }
 }
 function renderFound(){
   const el=document.getElementById('diff-found');
