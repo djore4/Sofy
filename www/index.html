@@ -29,21 +29,27 @@
     <button class="parent-link" data-parents aria-label="Área dos pais">🔒 Área dos pais</button>
 </section>
 
-<!-- ============ IDADE ============ -->
-<section id="age" class="screen">
+<!-- ============ LOGIN: QUEM VAI BRINCAR? ============ -->
+<section id="who" class="screen">
     <div class="logo" data-logo style="width:84px;height:84px"></div>
-    <h1>Quantos anos tens?</h1>
-    <p>Os jogos e os níveis adaptam-se à idade.</p>
-    <div class="ages" id="ages"></div>
-    <div class="bands" id="bands"></div>
+    <h1>Quem vai brincar?</h1>
+    <div class="who-list" id="who-list"></div>
+    <button class="parent-link big" data-parents>🔒 Pais</button>
+</section>
+
+<!-- ============ 1.ª UTILIZAÇÃO ============ -->
+<section id="welcome" class="screen">
+    <div class="logo" data-logo style="width:110px;height:110px"></div>
+    <h1>Bem-vindos!</h1>
+    <p>Antes de entregar o dispositivo à criança, um adulto cria um <b>PIN</b> e o <b>perfil</b> de cada criança
+       (nome, idade e regras). Depois cada criança escolhe o seu perfil para brincar.</p>
+    <button class="play-btn small" id="welcome-go">🔒 Configurar (adulto)</button>
 </section>
 
 <!-- ============ MENU ============ -->
 <section id="menu" class="screen">
     <div class="menu-head">
-        <div class="logo" data-logo></div>
-        <div class="brand"><b id="hello">Olá! 👋</b><span>Aprender a Brincar</span></div>
-        <button class="pill age-chip" id="age-chip" aria-label="Idade">🎂 <span id="age-label">4 anos</span></button>
+        <button class="me" id="me-btn" aria-label="Trocar de perfil"><span class="me-av" id="me-av"></span><span class="brand"><b id="hello">Olá! 👋</b><span id="age-label">4 anos</span></span></button>
         <div class="pill" aria-label="Estrelas ganhas"><span data-star></span><span id="star-total">0</span></div>
         <button class="icon-btn" id="sound-btn" aria-label="Som ligado ou desligado">🔊</button>
         <button class="icon-btn lock" data-parents aria-label="Área dos pais">🔒</button>
@@ -196,12 +202,41 @@
         <span class="p-sp"></span>
     </div>
     <div class="tabs" role="tablist">
-        <button data-tab="ctrl" class="on" role="tab">🛡️ Controlos</button>
+        <button data-tab="kids" class="on" role="tab">👧 Perfis</button>
+        <button data-tab="ctrl" role="tab">🛡️ Regras</button>
         <button data-tab="set" role="tab">⚙️ Definições</button>
         <button data-tab="prog" role="tab">📈 Progresso</button>
     </div>
 
-    <div class="tab-body" id="tab-ctrl">
+    <div class="tab-body" id="tab-kids">
+        <div class="box">
+            <h3>Crianças</h3>
+            <p class="note">Cada criança tem o seu perfil, progresso e regras. Os perfis aparecem no ecrã "Quem vai brincar?".</p>
+            <div id="kid-list"></div>
+            <button class="btn primary small" id="kid-add">+ Novo perfil</button>
+        </div>
+        <div class="box" id="kid-edit" hidden>
+            <h3 id="kid-edit-title">Novo perfil</h3>
+            <label class="field"><span>Nome</span><input type="text" id="kid-name" maxlength="20" autocomplete="off" placeholder="Ex.: Sofia"></label>
+            <span class="lbl">Idade</span>
+            <div class="age-row" id="kid-ages"></div>
+            <span class="lbl">Avatar</span>
+            <div class="av-row" id="kid-avs"></div>
+            <div class="row-btns" style="justify-content:flex-start;margin-top:16px">
+                <button class="btn primary small" id="kid-save">Guardar</button>
+                <button class="btn ghost small" id="kid-cancel">Cancelar</button>
+                <button class="btn ghost small danger" id="kid-reset">Apagar progresso</button>
+                <button class="btn ghost small danger" id="kid-del">Eliminar perfil</button>
+            </div>
+        </div>
+        <div class="box">
+            <h3>Modo seguro</h3>
+            <label class="sw"><span>Manter a criança no seu perfil<small>Depois de escolher o perfil, só um adulto (com PIN) pode trocar de criança ou sair. Fechar e abrir a app volta ao mesmo perfil.</small></span><input type="checkbox" id="opt-safe"><i></i></label>
+        </div>
+    </div>
+
+    <div class="tab-body" id="tab-ctrl" hidden>
+        <div class="pf-chips" id="ctrl-who"></div>
         <div class="box">
             <h3>Tempo de jogo por dia</h3>
             <div class="seg six" id="limit-seg">
@@ -212,8 +247,7 @@
             <button class="btn ghost small" id="limit-extra">+15 minutos só hoje</button>
         </div>
         <div class="box">
-            <h3>Idade e catálogo</h3>
-            <label class="sw"><span>Bloquear a idade<small>A criança não consegue mudar a idade no menu.</small></span><input type="checkbox" id="opt-lockage"><i></i></label>
+            <h3>Catálogo</h3>
             <label class="sw"><span>Mostrar jogos de outras idades<small>Se desligado, a criança só vê os jogos da sua idade.</small></span><input type="checkbox" id="opt-other"><i></i></label>
         </div>
         <div class="box">
@@ -221,19 +255,13 @@
             <p class="note">Desliga os jogos que não queres que apareçam.</p>
             <div id="game-toggles"></div>
         </div>
-        <div class="box">
-            <h3>PIN dos pais</h3>
-            <p class="note">O PIN protege esta área. Não o digas à criança.</p>
-            <button class="btn ghost small" id="pin-change">Mudar PIN</button>
-        </div>
     </div>
 
     <div class="tab-body" id="tab-set" hidden>
         <div class="box">
-            <h3>Perfil da criança</h3>
-            <label class="field"><span>Nome (opcional)</span><input type="text" id="opt-name" maxlength="20" autocomplete="off" placeholder="Ex.: Sofia"></label>
-            <span class="lbl">Idade</span>
-            <div class="age-row" id="opt-ages"></div>
+            <h3>PIN dos pais</h3>
+            <p class="note">O PIN protege esta área. Não o digas à criança.</p>
+            <button class="btn ghost small" id="pin-change">Mudar PIN</button>
         </div>
         <div class="box">
             <h3>Som e voz</h3>
@@ -266,13 +294,13 @@
             <h3>Dados</h3>
             <p class="note">Tudo fica guardado só neste dispositivo. Nada é enviado para a Internet.</p>
             <div class="row-btns">
-                <button class="btn ghost small danger" id="reset-progress">Apagar progresso</button>
                 <a class="btn ghost small" href="privacy.html">Política de privacidade</a>
             </div>
         </div>
     </div>
 
     <div class="tab-body" id="tab-prog" hidden>
+        <div class="pf-chips" id="prog-who"></div>
         <div class="box">
             <h3>Tempo de jogo</h3>
             <div class="bars" id="time-bars"></div>

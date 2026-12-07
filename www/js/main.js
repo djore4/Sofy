@@ -1,12 +1,15 @@
 /* =========================================================
    ARQUITETURA DE UTILIZAÇÃO
-   Arranque ─► (1.ª vez) Idade ─► Início da criança ─► Jogo ─► Nível
-                                     │
-                                     └─🔒─► PIN ─► Área dos pais
-                                                    (Controlos · Definições · Progresso)
-   - A criança só vê o que é para ela: jogos da sua idade, por categoria.
-   - Tudo o que é configuração está atrás do PIN.
-   - Limite de tempo -> ecrã "Hora de descansar" (só os pais desbloqueiam).
+   Arranque ─► (1.ª vez) Boas-vindas ─🔒─► PIN + perfis (adulto)
+          └─► Quem vai brincar? (perfis) ─► Início da criança ─► Jogo ─► Nível
+                                               │
+                                               └─🔒─► PIN ─► Área dos pais
+                                    (Perfis · Regras · Definições · Progresso)
+   - Os pais criam os perfis; a criança escolhe o seu (ou os pais "entregam").
+   - Modo seguro: a sessão fica no perfil até um adulto a terminar com o PIN
+     (mesmo que a app seja fechada e aberta).
+   - A criança só vê os jogos permitidos para si, por categoria.
+   - Limite de tempo por criança -> "Hora de descansar" (só os pais desbloqueiam).
    - Botão "voltar" do Android/navegador: fecha painéis e volta ao início.
    ========================================================= */
 
@@ -47,12 +50,12 @@ const GAMES=[
 ];
 const gameById=id=>GAMES.find(g=>g.id===id);
 const fitsAge=g=>AGE>=g.ages[0]&&AGE<=g.ages[1];
-const allowed=g=>!parental.hidden[g.id];
+const allowed=g=>!(P&&P.hidden[g.id]);
 Object.assign(NO_METER,{diff:1, sons:1});
 
 /* "Novo" nos jogos ainda não abertos */
-const seen=store.get('seen',{}); if(store.get('mazeSeen',false)) seen.maze=1;
-function markSeen(id){ if(!seen[id]){ seen[id]=1; store.set('seen',seen); } }
+const isSeen=id=>!!pstore.get('seen',{})[id];
+function markSeen(id){ const m=pstore.get('seen',{}); if(!m[id]){ m[id]=1; pstore.set('seen',m); } }
 
 /* ---------- navegação ---------- */
 function showScreen(id){
@@ -60,6 +63,7 @@ function showScreen(id){
   document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));
   document.getElementById(id).classList.add('active');
   if(id==='menu') renderMenu();
+  if(id==='who') renderLogin();
   if(id!=='menu' && id!=='start') pushNav();
 }
 /* histórico: um único passo "para dentro", para o botão voltar trazer ao menu */
@@ -70,7 +74,7 @@ window.addEventListener('popstate', ()=>{
   if(!cur || cur.id==='menu' || cur.id==='start') return;
   if(cur.id==='rest'){ pushNav(); return; }                     /* da pausa não se foge com o "voltar" */
   if(cur.id==='parents'){ leaveParents(); return; }
-  if(cur.id==='age' && !AGE){ showScreen('start'); return; }
+  if(cur.id==='who' || cur.id==='welcome'){ showScreen('start'); return; }
   showScreen('menu');
 });
 function goHome(){
@@ -91,7 +95,7 @@ function openGame(id){
 /* ---------- início da criança ---------- */
 let menuCat='all';
 function cardHTML(g){
-  const n=stars[g.id]||0, isNew=(g.isNew||g.id==='maze') && !seen[g.id];
+  const n=stars[g.id]||0, isNew=(g.isNew||g.id==='maze') && !isSeen(g.id);
   return `<button class="card" data-game="${g.id}" style="--tint:${g.tint}">
     ${isNew? '<span class="badge new">Novo</span>' : ''}${n? `<span class="badge">★ ${n}</span>` : ''}
     <div class="art">${art(g.art)}</div>
@@ -99,8 +103,9 @@ function cardHTML(g){
     <span class="ages-tag">${g.levels? '4 níveis · ' : ''}${g.ages[0]}–${g.ages[1]} anos</span></button>`;
 }
 function renderMenu(){
+  if(!P) return;
   const mine=GAMES.filter(g=>allowed(g)&&fitsAge(g));
-  const rest=parental.showOther? GAMES.filter(g=>allowed(g)&&!fitsAge(g)) : [];
+  const rest=P.showOther? GAMES.filter(g=>allowed(g)&&!fitsAge(g)) : [];
   const cats=CATS.filter(c=>mine.some(g=>g.cat===c.id));
   if(menuCat!=='all' && !cats.some(c=>c.id===menuCat)) menuCat='all';
   /* separadores por categoria (só aparecem se houver mais de uma) */
@@ -115,8 +120,8 @@ function renderMenu(){
   document.getElementById('more-btn').style.display = rest.length? '' : 'none';
   if(!rest.length) document.getElementById('more-wrap').classList.remove('show');
   document.getElementById('age-label').innerText=AGE+' anos';
-  document.getElementById('age-chip').classList.toggle('locked', parental.lockAge);
-  document.getElementById('hello').innerText = profile.name? `Olá, ${profile.name}! 👋` : 'Olá! 👋';
+  const av=document.getElementById('me-av'); av.innerHTML=art(P.av); av.style.background=P.bg;
+  document.getElementById('hello').innerText = `Olá, ${pname(P)}! 👋`;
   document.getElementById('menu-title').innerText='Jogos para '+AGE+' anos';
   document.getElementById('menu-sub').innerText=BANDS[bandOf(AGE)].name;
   document.querySelectorAll('#menu [data-game]').forEach(c=>c.addEventListener('click', ()=>openGame(c.dataset.game)));
@@ -134,23 +139,25 @@ function renderSound(){ soundBtn.innerText = muted? '🔇' : '🔊'; }
 function setMuted(m){ muted=m; localStorage.setItem('ab.muted', m?'1':'0'); stopSpeech(); renderSound(); }
 soundBtn.addEventListener('click', ()=>{ setMuted(!muted); if(!muted) speak('Som ligado.'); });
 
-/* ---------- idade ---------- */
-(function buildAges(){
-  document.getElementById('ages').innerHTML=AGES.map(a=>`<button class="age-btn band${bandOf(a)}" data-age="${a}">${a}<small>anos</small></button>`).join('');
-  document.getElementById('bands').innerHTML=BANDS.map((b,i)=>`<span class="band${i}">${b.from}–${b.to}: ${b.name}</span>`).join('');
-  document.querySelectorAll('[data-age]').forEach(b=>b.addEventListener('click', ()=>{
-    setAge(+b.dataset.age);
-    showScreen('menu'); speak(AGE+' anos! Escolhe um jogo.');
+/* ---------- login: "Quem vai brincar?" ---------- */
+function renderLogin(){
+  const box=document.getElementById('who-list');
+  box.innerHTML=profiles.map(x=>{ const out=limitLeftSec(x)<=0;
+    return `<button class="who-card${out?' out':''}" data-login="${x.id}" style="--tint:${x.bg}">
+      <span class="av big" style="background:${x.bg}">${art(x.av)}</span><b>${esc(pname(x))}</b><small>${out? 'A descansar 🌙' : x.age+' anos'}</small></button>`; }).join('');
+  box.querySelectorAll('[data-login]').forEach(b=>b.addEventListener('click', ()=>{
+    usarPerfil(b.dataset.login);
+    if(limitLeftSec()<=0) return goRest();
+    showScreen('menu'); speak(`Olá, ${pname(P)}! Escolhe um jogo.`);
   }));
-})();
-function showAges(){
-  document.querySelectorAll('[data-age]').forEach(b=>b.classList.toggle('sel', +b.dataset.age===AGE));
-  showScreen('age'); speak('Quantos anos tens?');
+  setTimeout(()=>{ if(onScreen('who')) speak('Quem vai brincar?'); }, 300);
 }
-document.getElementById('age-chip').addEventListener('click', ()=>{
-  if(parental.lockAge){ openParents('set'); return; }           /* idade bloqueada: só os pais mudam */
-  showAges();
+/* trocar de criança: em modo seguro só com o PIN */
+document.getElementById('me-btn').addEventListener('click', ()=>{
+  const out=()=>{ usarPerfil(null); showScreen(profiles.length? 'who' : 'welcome'); };
+  if(parental.safe) openGate(out); else out();
 });
+document.getElementById('welcome-go').addEventListener('click', ()=>openParents('kids'));
 
 /* ---------- arranque ---------- */
 document.querySelectorAll('[data-art]').forEach(el=>{ el.innerHTML = art(el.dataset.art); });
@@ -160,10 +167,11 @@ document.querySelectorAll('[data-star]').forEach(el=>{ el.style.cssText='width:2
 let greeted=false;
 document.getElementById('start-btn').addEventListener('click', ()=>{
   Sfx.ensure();
-  if(!AGE){ greeted=true; showAges(); return; }
+  if(!profiles.length) return showScreen('welcome');
+  if(!P) return showScreen('who');                    /* sem sessão ativa: login */
   if(limitLeftSec()<=0) return goRest();
   showScreen('menu');
-  if(!greeted){ greeted=true; speak(profile.name? `Olá, ${profile.name}! Escolhe um jogo.` : 'Olá! Escolhe um jogo.'); }
+  if(!greeted){ greeted=true; speak(`Olá, ${pname(P)}! Escolhe um jogo.`); }
 });
 applySettings(); renderSound(); renderStars();
 
