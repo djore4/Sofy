@@ -1,8 +1,9 @@
 // Service worker: guarda a app no dispositivo para funcionar sem Internet.
 // Sobe a versão sempre que publicares alterações, para os telemóveis receberem a nova.
-const CACHE = 'aprender-a-brincar-v4';
+const CACHE = 'aprender-a-brincar-v5';
 const FILES = [
   './', 'index.html', 'manifest.webmanifest', 'privacy.html',
+  'css/app.css', 'js/art.js', 'js/core.js', 'js/games.js', 'js/scene.js', 'js/parents.js', 'js/main.js',
   'icons/logo.svg', 'icons/icon-192.png', 'icons/icon-512.png',
   'icons/icon-maskable-512.png', 'icons/apple-touch-icon.png'
 ];
