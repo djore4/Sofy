@@ -131,7 +131,7 @@ const store = {
   get(k,d){ try{ const v=localStorage.getItem('ab.'+k); return v==null? d : JSON.parse(v); }catch(e){ return d; } },
   set(k,v){ try{ localStorage.setItem('ab.'+k, JSON.stringify(v)); }catch(e){} }
 };
-const stars = Object.assign({}, store.get('stars',{}));
+const stars = {};                 /* estrelas do perfil ativo (ver usarPerfil) */
 const METER_MAX = 5;
 const meter = {};
 const NO_METER = {maze:1, mem:1};   /* estes jogos já têm o seu próprio fim/prémio */
@@ -145,7 +145,7 @@ function renderMeter(g){
 }
 /* soma uma estrela; devolve true quando completa o medidor (hora do prémio) */
 function addStar(g){
-  stars[g]=(stars[g]||0)+1; store.set('stars',stars); renderStars();
+  stars[g]=(stars[g]||0)+1; pstore.set('stars',stars); renderStars();
   if(NO_METER[g]) return false;
   meter[g]=(meter[g]||0)+1; renderMeter(g);
   if(meter[g]>=METER_MAX){ meter[g]=0; return true; }
@@ -200,23 +200,66 @@ const pick=a=>a[(Math.random()*a.length)|0];
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
 /* =========================================================
-   PERFIL E PREFERÊNCIAS
-   - perfil da criança: nome e idade (a idade adapta todos os jogos)
-   - controlos parentais: PIN, tempo diário, jogos escondidos, idade bloqueada
+   PERFIS DAS CRIANÇAS E PREFERÊNCIAS
+   - Os pais criam um perfil por criança (nome, idade, avatar) e as
+     regras de cada uma (tempo diário, jogos visíveis).
+   - Cada perfil guarda o seu progresso em chaves próprias: p.<id>.*
+   - "Sessão" = perfil que está a jogar. Em modo seguro a sessão só
+     termina com o PIN: fechar e abrir a app volta ao mesmo perfil.
    Tudo fica só no dispositivo (localStorage); nada sai do aparelho.
    ========================================================= */
-let AGE=store.get('age',null);
-const profile=Object.assign({name:''}, store.get('profile',{}));
-const parental=Object.assign({pin:null, limit:0, lockAge:false, showOther:true, hidden:{}}, store.get('parental',{}));
+const parental=Object.assign({pin:null, safe:true}, store.get('parental',{}));
 const settings=Object.assign({calm:false}, store.get('settings',{}));
-function saveProfile(){ store.set('profile',profile); }
+const profiles=store.get('profiles',[]);
+let P=null, AGE=null;                         /* perfil ativo e a sua idade */
+const pstore={
+  get(k,d,id=P&&P.id){ return id? store.get('p.'+id+'.'+k,d) : d; },
+  set(k,v,id=P&&P.id){ if(id) store.set('p.'+id+'.'+k,v); }
+};
+const AVATARS=['gato','cao','leao','panda','pinguim','girafa','tigre','foca','sapo','borboleta','dino','robo'];
+const AV_BG=['#FFE5E2','#DDF8F5','#ECE8FF','#FFF3D1','#FFE5EF','#E4F1FF','#E4F7D6'];
+function newProfile(name='', age=4){
+  const id='k'+Date.now().toString(36)+((Math.random()*1e4)|0);
+  const used=new Set(profiles.map(x=>x.av)), av=AVATARS.find(a=>!used.has(a))||AVATARS[0];
+  return {id, name, age, av, bg:AV_BG[profiles.length%AV_BG.length], limit:0, hidden:{}, showOther:true};
+}
+function saveProfiles(){ store.set('profiles',profiles); }
 function saveParental(){ store.set('parental',parental); }
 function saveSettings(){ store.set('settings',settings); applySettings(); }
 function applySettings(){ document.body.classList.toggle('calm', !!settings.calm); }
-function setAge(a){
-  AGE=a; store.set('age',a);
-  store.set('lvl',{});               /* níveis voltam ao recomendado para a nova idade */
+const profileById=id=>profiles.find(x=>x.id===id)||null;
+const pname=x=>x&&x.name? x.name : 'Criança';
+function usarPerfil(id){
+  P=profileById(id); AGE=P? P.age : null;
+  store.set('session', P? P.id : null);
+  Object.keys(stars).forEach(k=>delete stars[k]); Object.assign(stars, pstore.get('stars',{}));
+  Object.keys(meter).forEach(k=>delete meter[k]);
 }
+function setProfileAge(x,a){
+  x.age=a; saveProfiles();
+  pstore.set('lvl',{},x.id);            /* níveis voltam ao recomendado para a nova idade */
+  if(P&&P.id===x.id) AGE=a;
+}
+/* migração: antes havia uma só criança (chaves 'age', 'stars', ...) */
+(function migrate(){
+  const md=store.get('mazeDone',null), ml=store.get('mazeLvl',null);
+  if(md){ const m=store.get('lvlDone',{}); m.maze=Object.assign({},md,m.maze||{}); store.set('lvlDone',m); localStorage.removeItem('ab.mazeDone'); }
+  if(ml!=null){ const m=store.get('lvl',{}); m.maze=ml; store.set('lvl',m); localStorage.removeItem('ab.mazeLvl'); }
+  const oldAge=store.get('age',null);
+  if(!profiles.length && oldAge){
+    const old=store.get('profile',{}), op=store.get('parental',{});
+    const x=newProfile(old.name||'', oldAge);
+    if(op.limit) x.limit=op.limit; if(op.hidden) x.hidden=op.hidden; if(op.showOther===false) x.showOther=false;
+    profiles.push(x); saveProfiles();
+    for(const k of ['stars','lvl','lvlDone','seen','usage','extra']){ const v=store.get(k,null); if(v!=null){ pstore.set(k,v,x.id); localStorage.removeItem('ab.'+k); } }
+    if(store.get('mazeSeen',false)){ const sn=pstore.get('seen',{},x.id); sn.maze=1; pstore.set('seen',sn,x.id); }
+    ['age','profile','mazeSeen'].forEach(k=>localStorage.removeItem('ab.'+k));
+    delete parental.limit; delete parental.hidden; delete parental.showOther; delete parental.lockAge; saveParental();
+    store.set('session', x.id);         /* quem já usava a app continua no seu perfil */
+  }
+  const sid=store.get('session',null);
+  if(sid && profileById(sid)) usarPerfil(sid);
+})();
 /* opções por pergunta conforme a idade (2 anos: só duas, para não frustrar) */
 const nOpts=(a=AGE)=> a<=2? 2 : a<=6? 3 : 4;
 
@@ -229,18 +272,11 @@ const LVL_NAMES=['Fácil','Médio','Difícil','Mestre'], LVL_CLS=['easy','mid','
 const recLevel=(a=AGE)=> !a||a<=4? 0 : a<=6? 1 : a<=8? 2 : 3;
 const Levels={
   rec(id){ const g=typeof gameById==='function'&&gameById(id); return g&&g.rec? g.rec(AGE||4) : recLevel(); },
-  cur(id){ const v=store.get('lvl',{})[id]; return v==null? this.rec(id) : v; },
-  set(id,i){ const m=store.get('lvl',{}); m[id]=i; store.set('lvl',m); },
-  done(id){ return store.get('lvlDone',{})[id]||{}; },
-  win(id,i){ const m=store.get('lvlDone',{}); m[id]=m[id]||{}; m[id][i]=(m[id][i]||0)+1; store.set('lvlDone',m); }
+  cur(id){ const v=pstore.get('lvl',{})[id]; return v==null? this.rec(id) : v; },
+  set(id,i){ const m=pstore.get('lvl',{}); m[id]=i; pstore.set('lvl',m); },
+  done(id,pid){ return pstore.get('lvlDone',{},pid)[id]||{}; },
+  win(id,i){ const m=pstore.get('lvlDone',{}); m[id]=m[id]||{}; m[id][i]=(m[id][i]||0)+1; pstore.set('lvlDone',m); }
 };
-/* migração: o labirinto guardava os níveis em chaves próprias */
-(function migrate(){
-  const md=store.get('mazeDone',null);
-  if(md){ const m=store.get('lvlDone',{}); m.maze=Object.assign({},md,m.maze||{}); store.set('lvlDone',m); localStorage.removeItem('ab.mazeDone'); }
-  const ml=store.get('mazeLvl',null);
-  if(ml!=null){ Levels.set('maze',ml); localStorage.removeItem('ab.mazeLvl'); }
-})();
 /* painel genérico "Escolhe o nível" */
 let lvlPick=null, lvlClose=null;
 function openLevelSheet(id, {title='Escolhe o nível', sub='', mini=null, onPick, onClose=null}){
