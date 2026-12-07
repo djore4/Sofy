@@ -7,12 +7,12 @@ import { fileURLToPath } from 'node:url';
 
 const root = dirname(dirname(fileURLToPath(import.meta.url)));
 const www = join(root, 'www');
-mkdirSync(join(www, 'icons'), { recursive: true });
 for (const f of ['index.html', 'manifest.webmanifest', 'privacy.html']) {
   copyFileSync(join(root, f), join(www, f));
   console.log(`OK: ${f} -> www/${f}`);
 }
-for (const f of readdirSync(join(root, 'icons'))) {
-  copyFileSync(join(root, 'icons', f), join(www, 'icons', f));
+for (const dir of ['icons', 'css', 'js']) {
+  mkdirSync(join(www, dir), { recursive: true });
+  for (const f of readdirSync(join(root, dir))) copyFileSync(join(root, dir, f), join(www, dir, f));
+  console.log(`OK: ${dir}/ -> www/${dir}/`);
 }
-console.log('OK: icons/ -> www/icons/');

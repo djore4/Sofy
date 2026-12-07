@@ -1,7 +1,7 @@
 # Publicar na Google Play (app Android com Capacitor)
 
-A app é um único `index.html` autónomo. Com o Capacitor, esse ficheiro é **empacotado
-dentro** da app e funciona 100% offline. Este guia leva-te do zero ao `.aab` pronto a
+A app é web pura (`index.html` + `css/` + `js/`), sem dependências externas. Com o Capacitor, esses ficheiros são **empacotados
+dentro** da app e funcionam 100% offline. Este guia leva-te do zero ao `.aab` pronto a
 enviar para a Play Console.
 
 > O código já tem a estrutura pronta: `capacitor.config.json`, `package.json`,
